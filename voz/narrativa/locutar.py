@@ -411,9 +411,13 @@ class MotorGemini(Motor):
         # quedaban sus reintentos por defecto, que respetan el Retry-After de Google y dormían horas en
         # _gaos/utils/retries.py sin decir nada. Con attempts=0 el error (429, 5xx…) llega al momento a
         # locuta_bloque, que sabe si esperar un minuto o parar hasta mañana y lo deja en el registro.
+        # API v1beta fija (30-11-2026). google-genai 3.x llama por defecto a la v1, y desde el 14-11-2026 la v1
+        # rechaza la voz («Unknown name "speechConfig" at 'generation_config'»): 50 ejecuciones seguidas fallaron
+        # sin locutar nada. La v1beta sí la acepta (comprobado con 3.3.0 y la clave gratuita).
         self.types = types
         self.intentos = {}
-        opciones = types.HttpOptions(timeout=TIEMPO_MAX_S * 1000, retry_options=types.HttpRetryOptions(attempts=0))
+        opciones = types.HttpOptions(api_version="v1beta", timeout=TIEMPO_MAX_S * 1000,
+                                     retry_options=types.HttpRetryOptions(attempts=0))
         self.clientes = [genai.Client(api_key=c, http_options=opciones) for c in claves]
         self.client = self.clientes[0]
         self.agotadas, self.turno_cliente = set(), 0
