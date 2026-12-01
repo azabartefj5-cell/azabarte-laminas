@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 95,
- "total_caracteres": 568432,
+ "total_caracteres": 575631,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -27,7 +27,7 @@
     },
     {
      "k": "cl",
-     "x": "Cinco generaciones tienen ya papeles firmes, de padre a hijo: Pedro Azabarte, que se casó en el pueblo en 1798; su hijo Pablo, nacido en 1809; Francisco, casado con Vicenta Navarro; Venus, y los hijos de Venus. Los padres de Pedro eran del pueblo según unas partidas y de Belmonte según otra."
+     "x": "Cinco generaciones tienen ya papeles firmes, de padre a hijo: Pedro Azabarte, que se casó en el pueblo en 1798; su hijo Pablo, nacido en 1809; Francisco, casado con Vicenta Navarro; Venus, y los hijos de Venus. El padre de Pedro, Francisco Azabarte, era natural de Belmonte, y su madre, del pueblo."
     },
     {
      "k": "cl",
@@ -99,7 +99,7 @@
     },
     {
      "k": "p",
-     "x": "Las partidas de Pedro guardan además un dato que mira fuera del pueblo. Sus padres se llamaban Francisco y María Mateo Cantero, y en 1798 ya habían muerto. Las bodas de sus hijos los dan por vecinos y naturales de Las Pedroñeras, pero el bautizo de su nieto, once años después, los hace naturales de Belmonte, la villa del castillo, a doce kilómetros al norte. Pedro tuvo al menos una hermana, María, que también se casó en 1798. La historia de esas bodas y de aquel bautizo se cuenta en el capítulo «Pedro, el primer Azabarte conocido del pueblo»."
+     "x": "Las partidas de Pedro guardan además un dato que mira fuera del pueblo. Sus padres se llamaban Francisco Azabarte y María Mateo Cantero, y en 1798 ya habían muerto. Siete partidas más, de 1775 a 1798, deshacen la duda que dejaban las primeras: él era natural de Belmonte, la villa del castillo, a doce kilómetros al norte, y ella, de Las Pedroñeras. Tuvieron al menos seis hijos, Francisco, Dámaso, Antonio, Pedro, Josefa y María, y el primero de ellos se casó en el pueblo ya en 1775. La historia de esas bodas y bautizos se cuenta en el capítulo «Pedro Azabarte y la casa de sus padres»."
     },
     {
      "k": "h",
@@ -158,8 +158,8 @@
      "x": "Un nombre repetido en un papel viejo no convierte a nadie en pariente."
     }
    ],
-   "huella": "4c18c9f38115cc452f23639596fb2f80787183933c302679541a8493ee5ff7a5",
-   "chars": 10933
+   "huella": "634a7cc3ffadc08bff5b6cd4a735c0cd683fe8c15d51cc79cf0ec38ff3edce73",
+   "chars": 10980
   },
   {
    "clave": "cap:pueblo",
@@ -192,7 +192,7 @@
     },
     {
      "k": "cl",
-     "x": "Belmonte, a doce kilómetros, es el pueblo del que eran naturales los padres de Pedro según una partida de 1809; las bodas de 1798 los hacen del propio pueblo."
+     "x": "Belmonte, a doce kilómetros, es el pueblo del que era natural Francisco Azabarte, el padre de Pedro; su mujer, María Mateo, era del propio Las Pedroñeras."
     },
     {
      "k": "cl",
@@ -228,7 +228,7 @@
     },
     {
      "k": "p",
-     "x": "Hasta 1900 se llamó calle de Belmonte, y así la escribe todavía, en abril de aquel año, el acta del juzgado que cuenta la muerte de un niño de Venus. Ese año el Ayuntamiento le dio el nombre de fray Luis de León, el poeta y fraile agustino del siglo dieciséis, y no por azar: el acuerdo, según ha publicado Ángel Carrasco Sotos, que ha escrito sobre la historia del pueblo, lo tenía por nacido «en este término municipal», en el paraje de San Blas. Las biografías lo hacen nacer en Belmonte, en 1527 o 1528, y él mismo se declaró ante la Inquisición «natural de Belmonte», pero en Las Pedroñeras se sostiene desde hace más de un siglo que era del pueblo, y la cuestión sigue abierta. Nada de eso toca a la familia, pero la calle ata sin querer los dos pueblos de esta historia: en Belmonte, según una partida de 1809, habían nacido los padres de Pedro Azabarte, aunque las bodas de 1798 los hacen naturales de Las Pedroñeras."
+     "x": "Hasta 1900 se llamó calle de Belmonte, y así la escribe todavía, en abril de aquel año, el acta del juzgado que cuenta la muerte de un niño de Venus. Ese año el Ayuntamiento le dio el nombre de fray Luis de León, el poeta y fraile agustino del siglo dieciséis, y no por azar: el acuerdo, según ha publicado Ángel Carrasco Sotos, que ha escrito sobre la historia del pueblo, lo tenía por nacido «en este término municipal», en el paraje de San Blas. Las biografías lo hacen nacer en Belmonte, en 1527 o 1528, y él mismo se declaró ante la Inquisición «natural de Belmonte», pero en Las Pedroñeras se sostiene desde hace más de un siglo que era del pueblo, y la cuestión sigue abierta. Nada de eso toca a la familia, pero la calle ata sin querer los dos pueblos de esta historia: en Belmonte había nacido Francisco Azabarte, el padre de Pedro, que hizo su casa en Las Pedroñeras."
     },
     {
      "k": "h",
@@ -296,7 +296,7 @@
     },
     {
      "k": "p",
-     "x": "A doce kilómetros al norte de Las Pedroñeras está Belmonte, una villa con castillo, murallas y colegiata que fue durante siglos de los marqueses de Villena, los grandes señores de esta parte de La Mancha. De allí se declaraba natural fray Luis de León, aunque Las Pedroñeras lo tiene por nacido en su término, y allí, según el bautizo de Pablo Pascasio de 1809, habían nacido Francisco y María Mateo Cantero, los padres de Pedro Azabarte."
+     "x": "A doce kilómetros al norte de Las Pedroñeras está Belmonte, una villa con castillo, murallas y colegiata que fue durante siglos de los marqueses de Villena, los grandes señores de esta parte de La Mancha. De allí se declaraba natural fray Luis de León, aunque Las Pedroñeras lo tiene por nacido en su término, y allí había nacido Francisco Azabarte, el padre de Pedro, como repiten siete partidas de la parroquia."
     },
     {
      "k": "p",
@@ -323,8 +323,8 @@
      "x": "La otra mitad de la historia transcurre en Álava y Gipuzkoa: la aldea de Ondategi con su iglesia de San Lorenzo y su lavadero, una casa-torre del tipo que poblaba los valles alaveses, y Vitoria, la ciudad del archivo donde se guardan los libros. Están dibujados con el mismo estilo, para que las dos orillas de la historia se parezcan, y se cuentan despacio en los dos capítulos dedicados a Álava."
     }
    ],
-   "huella": "e3f9f3c4e35ff63b0d8a7416c4cb7a8a5004b95da9e0ba8a0bdd2c47a8b2c0e1",
-   "chars": 11626
+   "huella": "7f5c4ccb411e1d1fe7bb185ab4ebfbbcd8ae147d20df27436dccb1c2329dfa9b",
+   "chars": 11549
   },
   {
    "clave": "cap:hipotesis",
@@ -646,16 +646,16 @@
   },
   {
    "clave": "cap:cronologia",
-   "titulo": "Pedro, el primer Azabarte conocido del pueblo",
+   "titulo": "Pedro Azabarte y la casa de sus padres",
    "tipo": "cap",
    "bloques": [
     {
      "k": "t",
-     "x": "Pedro, el primer Azabarte conocido del pueblo"
+     "x": "Pedro Azabarte y la casa de sus padres"
     },
     {
      "k": "lede",
-     "x": "Un día de enero de 1798, en la iglesia de Nuestra Señora de la Asunción de Las Pedroñeras, un cura escribió en el libro de matrimonios un apellido que no sale en ningún papel más antiguo del pueblo que se conozca: Azabarte. El novio se llamaba Pedro. Tres hojas de los libros de la parroquia cuentan su vida a saltos, con dos bodas y un bautizo, y dejan escrita de pasada la pista que ha llevado la búsqueda fuera del pueblo, hacia Belmonte."
+     "x": "Un día de enero de 1798, en la iglesia de Nuestra Señora de la Asunción de Las Pedroñeras, un cura casó a un Azabarte llamado Pedro. No era el primero de su apellido en aquellos libros: su hermano Francisco se había casado en la misma iglesia en 1775. Las hojas de la parroquia cuentan la vida de Pedro a saltos, con dos bodas y un bautizo, y alrededor de ellas las de sus padres y sus hermanos, que llevan la búsqueda fuera del pueblo, hacia Belmonte."
     },
     {
      "k": "ch",
@@ -671,7 +671,7 @@
     },
     {
      "k": "cl",
-     "x": "Belmonte o Las Pedroñeras: las bodas de 1798 dan a los padres de Pedro, Francisco y María Mateo Cantero, por naturales del pueblo, y el bautizo de 1809, por naturales de Belmonte, a doce kilómetros. Es la primera vez que un papel de la familia mira fuera del pueblo."
+     "x": "Belmonte y Las Pedroñeras: Francisco Azabarte, el padre de Pedro, era natural de Belmonte, a doce kilómetros, y su mujer, María Mateo Cantero, del propio pueblo. Lo repiten siete partidas de 1775 a 1798, que deshacen la duda que dejaban las bodas de 1798 y el bautizo de 1809."
     },
     {
      "k": "cl",
@@ -683,15 +683,15 @@
     },
     {
      "k": "p",
-     "x": "El cura de Las Pedroñeras, don Damián Fernández, acababa de morir, y la parroquia estaba vacante. Fue su teniente, el sacerdote que le ayudaba, quien el 8 de enero de 1798 casó y veló a Pedro Azabarte con María Parrilla, «naturales de esta villa». La partida dice de él que era hijo legítimo de Francisco y de María Mateo, ya difuntos los dos, y de ella, que era hija de Cristóbal Parrilla y de Francisca Guijarro. Es la primera vez que se conoce el apellido escrito en el pueblo, y aparece con todas sus letras, la A incluida."
+     "x": "El cura de Las Pedroñeras, don Damián Fernández, acababa de morir, y la parroquia estaba vacante. Fue su teniente, el sacerdote que le ayudaba, quien el 8 de enero de 1798 casó y veló a Pedro Azabarte con María Parrilla, «naturales de esta villa». La partida dice de él que era hijo legítimo de Francisco y de María Mateo, ya difuntos los dos, y de ella, que era hija de Cristóbal Parrilla y de Francisca Guijarro. El apellido va escrito con todas sus letras, la A incluida, como ya lo había escrito otro cura en 1775, en la boda de su hermano Francisco."
     },
     {
      "k": "p",
-     "x": "Un mes más tarde, el 11 de febrero, en la misma hoja abierta del libro, se casó una hermana de Pedro, María Azabarte, con un viudo del pueblo, Antonio García Cañizares, que había perdido a su primera mujer, Felipa Ramírez. Su partida termina en la cara de atrás de la hoja, y allí dejó escrito el cura que los padres difuntos habían sido «vecinos y naturales» de la villa. Fueron testigos el sacristán, Nicolás Gómez, y un Agustín García. Dos hermanos que se casan con un mes de diferencia, huérfanos los dos de padre y de madre: así entra el apellido en la historia del pueblo."
+     "x": "Un mes más tarde, el 11 de febrero, en la misma hoja abierta del libro, se casó una hermana de Pedro, María Azabarte, con un viudo del pueblo, Antonio García Cañizares, que había perdido a su primera mujer, Felipa Ramírez. Su partida termina en la cara de atrás de la hoja, y allí dejó escrito el cura que los padres difuntos habían sido «vecinos y naturales» de la villa. Fueron testigos el sacristán, Nicolás Gómez, y un Agustín García. Dos hermanos que se casan con un mes de diferencia, huérfanos los dos de padre y de madre."
     },
     {
      "k": "pull",
-     "x": "El apellido entra en los papeles del pueblo con dos bodas y dos huérfanos, en el invierno de 1798."
+     "x": "Dos hermanos huérfanos se casan con un mes de diferencia en el invierno de 1798."
     },
     {
      "k": "ct",
@@ -715,7 +715,7 @@
     },
     {
      "k": "p",
-     "x": "En esa misma página del libro hay otro detalle. En la boda anterior a la de Pedro, la de Mariano de Haro y María García, figura como testigo un Dámaso Azabarte. Es otro hombre adulto con el apellido, en el mismo pueblo y el mismo año, del que no se sabe nada más. Pudo ser pariente de Pedro; ningún papel lo dice todavía."
+     "x": "En esa misma página del libro hay otro detalle. En la boda anterior a la de Pedro, la de Mariano de Haro y María García, figura como testigo su hermano Dámaso Azabarte, que tenía hijas bautizadas en el pueblo desde 1784."
     },
     {
      "k": "ct",
@@ -755,15 +755,35 @@
     },
     {
      "k": "p",
-     "x": "Esa línea sobre Belmonte es la pista de más peso que han dado los libros de Cuenca. Hasta que apareció, el apellido parecía nacer y morir dentro de Las Pedroñeras; desde ella se sabe que la generación anterior a Pedro pudo nacer en otro pueblo, a doce kilómetros al norte. No todos los papeles dicen lo mismo, y conviene contarlo: las dos bodas de 1798 dan a los padres por vecinos y naturales de Las Pedroñeras, con una fórmula que el cura aplicaba a todos los de la partida a la vez, mientras que el bautizo de 1809 los hace de Belmonte con todas las letras. Fueron vecinos del pueblo; dónde nacieron lo dirán los libros de Belmonte."
+     "x": "Esa línea sobre Belmonte fue la primera pista que sacó la búsqueda del pueblo, y otras siete partidas de la parroquia, de 1775 a 1798, la han confirmado y precisado. Las dos bodas de 1798 daban a los padres por vecinos y naturales de Las Pedroñeras, con una fórmula que el cura aplicaba a todos los de la partida a la vez, y el bautizo de 1809 los hacía de Belmonte a los dos. Ninguno acertaba del todo. La boda de su hijo Francisco, los bautizos de cuatro nietas y el entierro de su hija Josefa dicen siempre lo mismo: él era natural de Belmonte, y ella, de Las Pedroñeras. El entierro de Josefa lo resume en una línea: «naturales el Francisco de Belmonte y los demás de esta villa»."
     },
     {
      "k": "p",
-     "x": "Belmonte era entonces una villa con más nombre que Las Pedroñeras. Tenía castillo, el de los marqueses de Villena, murallas y colegiata, que es una iglesia servida por un cabildo de canónigos. De allí se declaraba natural fray Luis de León, el poeta y catedrático de Salamanca, nacido en 1527 o 1528. Las Pedroñeras lo tiene por nacido en su término, y por eso en 1900 dio su nombre a la calle de Belmonte, donde vivieron casi todos los de esta familia. La parroquia de Belmonte conserva sus libros desde 1547, y en ellos pueden estar la boda de Francisco con María Mateo Cantero y, quizá, el bautizo de Pedro."
+     "x": "Belmonte era entonces una villa con más nombre que Las Pedroñeras. Tenía castillo, el de los marqueses de Villena, murallas y colegiata, que es una iglesia servida por un cabildo de canónigos. De allí se declaraba natural fray Luis de León, el poeta y catedrático de Salamanca, nacido en 1527 o 1528. Las Pedroñeras lo tiene por nacido en su término, y por eso en 1900 dio su nombre a la calle de Belmonte, donde vivieron casi todos los de esta familia. La parroquia de Belmonte conserva sus libros desde 1547, y en ellos deben estar el bautizo de Francisco y el de su hijo Antonio, que también nació allí."
     },
     {
      "k": "p",
-     "x": "Quién era aquel Francisco y de dónde venía de verdad es la pregunta mayor de toda esta historia. En los mismos años vivía a pocas leguas una familia Zabarte, la de Cañada Juncosa, que tiene su propio capítulo, y entre las dos casas se repite un apellido, Cantero. Nada las une todavía en un papel, y por eso Francisco se queda, de momento, en el umbral: es el primer hombre de la familia con nombre, pero sin un apellido escrito."
+     "x": "Quién era aquel Francisco y de dónde venía su familia antes de Belmonte es la pregunta mayor de toda esta historia. En los mismos años vivía a pocas leguas una familia Zabarte, la de Cañada Juncosa, que tiene su propio capítulo, y entre las dos casas se repite un apellido, Cantero. Nada las une todavía en un papel. Francisco ya tiene apellido escrito, Azabarte o Azavarte, un pueblo y seis hijos con nombre; lo que falta son sus padres."
+    },
+    {
+     "k": "h",
+     "x": "Seis hermanos"
+    },
+    {
+     "k": "p",
+     "x": "El papel más antiguo de la familia en Las Pedroñeras es una boda. El 20 de noviembre de 1775 se casó en la parroquia Francisco Azabarte, hijo de Francisco Azabarte y de María Cantero, con Isabel María Albendea, hija de un natural de San Clemente. Fue veintitrés años antes que la de Pedro, y la partida escribe ya el apellido con su A. Entre los testigos había un Andrés Mateos, que lleva el apellido de la madre del novio y pudo ser pariente suyo."
+    },
+    {
+     "k": "p",
+     "x": "Entre 1784 y 1789 se bautizaron en el pueblo cuatro nietas de Francisco y de María Mateo. Juliana y María Antonia eran hijas de Dámaso Azabarte y de Isabel Galindo; María Cipriana y Romana Manuela, de Antonio Azabarte, natural de Belmonte, y de María Javiera Gallardo. En la partida de Romana Manuela el cura anotó que sus padres, que se habían dado palabra de casamiento, esperaban todavía la dispensa de un parentesco que había entre ellos. Cuatro años antes, al bautizar a su hermana, otro cura había escrito que María Javiera era la legítima mujer de Antonio. Los dos papeles no casan, y lo que pasó lo dirá el expediente de aquella dispensa, que contaría además qué parentesco unía a las dos familias."
+    },
+    {
+     "k": "p",
+     "x": "María Mateo se enterró el 13 de enero de 1796, viuda ya de Francisco. La partida la dice natural y vecina de la villa e hija de Antonio y de María de Ávila, y cuenta que pocos días antes había hecho testamento ante el escribano y que dejaba por herederos a sus seis hijos: Francisco, Dámaso, Antonio, Pedro, Josefa y María. Dos años después, el 3 de diciembre de 1798, murió soltera Josefa, y la enterraron sus hermanos."
+    },
+    {
+     "k": "p",
+     "x": "Pedro no fue, pues, un hijo único llegado de fuera, sino uno de seis hermanos de una casa que estaba en el pueblo por lo menos desde mediados del siglo dieciocho, y que había vivido también en Belmonte: allí nació Antonio, y en Las Pedroñeras, Francisco, el hijo."
     },
     {
      "k": "h",
@@ -826,8 +846,8 @@
      "x": "Al mirarlos juntos se ve lo que esta historia tiene resuelto y lo que no. El apellido hizo muy pronto el viaje del norte a Cuenca, hacia 1535, y en el siglo dieciocho había Zabarte a pocas leguas de Las Pedroñeras. Lo que ningún papel ha cruzado todavía son los tramos que unen a unos Zabarte con otros y a todos ellos con la casa de Francisco, el padre de Pedro. En la línea, esos tramos se ven vacíos: es el hueco que queda por llenar."
     }
    ],
-   "huella": "e275ba7a8f26a5f2dd5460363d7832da1102548eb6acd6b9013b4fc2ad88a532",
-   "chars": 13734
+   "huella": "655daaf5dd075daab57f90761563c0e74fa46dd33157ad0ae5fdd3d1a263caff",
+   "chars": 15511
   },
   {
    "clave": "cap:alava",
@@ -1903,7 +1923,7 @@
     },
     {
      "k": "cl",
-     "x": "Cinco hojas de la parroquia, de 1798 a 1854, llevan la historia hasta Pedro Azabarte y sus padres, que unas hacen del pueblo y otra, de Belmonte."
+     "x": "Doce hojas de la parroquia, de 1775 a 1854, llevan la historia hasta Pedro Azabarte, sus hermanos y sus padres: él, natural de Belmonte; ella, del pueblo."
     },
     {
      "k": "cl",
@@ -1955,11 +1975,15 @@
     },
     {
      "k": "p",
-     "x": "La boda de 1805, en el mismo libro, es la segunda de Pedro: viudo de María Parrilla, se casa con Manuela de Cardos, a la que este cura escribe «de Carlos», viuda de Manuel Cavera, después de tres amonestaciones. En la boda anterior de la misma página figura como testigo un Dámaso Azabarte. El bautizo de 1809, en el libro de bautismos que empieza en 1789, es el de Pablo Pascasio, nacido el 22 de febrero: nombra a sus padres y a sus cuatro abuelos, escribe el apellido de dos maneras y dice que los abuelos paternos eran naturales de Belmonte."
+     "x": "La boda de 1805, en el mismo libro, es la segunda de Pedro: viudo de María Parrilla, se casa con Manuela de Cardos, a la que este cura escribe «de Carlos», viuda de Manuel Cavera, después de tres amonestaciones. En la boda anterior de la misma página figura como testigo Dámaso Azabarte, hermano de Pedro. El bautizo de 1809, en el libro de bautismos que empieza en 1789, es el de Pablo Pascasio, nacido el 22 de febrero: nombra a sus padres y a sus cuatro abuelos, escribe el apellido de dos maneras y dice que los abuelos paternos eran naturales de Belmonte."
     },
     {
      "k": "p",
      "x": "Las otras dos hojas son del libro de entierros de 1851 a 1857. La del 18 de agosto de 1854 es la de Manuel Azabarte, marido de Vicenta López, de cuarenta y ocho años, muerto de una intermitente perniciosa. La otra, de febrero de 1853, se pidió para comprobar una lectura y no trae a ningún Azabarte: en ella consta que una María Campos, a la que una primera lectura había tomado por mujer de un Azabarte, era en realidad la mujer de Pablo Mauro Yzquierdo."
+    },
+    {
+     "k": "p",
+     "x": "Siete hojas más completan la casa: la boda de Francisco, el hermano de Pedro, en 1775; los bautizos de cuatro nietas de Francisco y María Mateo, de 1784 a 1789; el entierro de María Mateo, en 1796, con la lista de sus seis hijos, y el de su hija Josefa, en 1798. Las imágenes, como las de las demás partidas de Cuenca, solo se muestran en la edición restringida."
     },
     {
      "k": "pull",
@@ -2018,8 +2042,8 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "6dfc5043df6e3dcb2b83213bf0d42c33fe5121aeb40e1ac82ff4590a7bba7ced",
-   "chars": 9222
+   "huella": "ddc27dd41ce9779927b639581a1decfa9f7ad64f222d93b29f12f58fd7515991",
+   "chars": 9608
   },
   {
    "clave": "cap:barchin",
@@ -2317,7 +2341,7 @@
     },
     {
      "k": "p",
-     "x": "También hay razones para no dar el paso. Ningún papel nombra a un Francisco entre los hermanos de Rodrigo. La partida de 1809 dice Belmonte, no Cañada Juncosa, y las bodas de 1798 dicen Las Pedroñeras. Cantero es un apellido corriente en La Mancha, y en Cañada Juncosa nadie escribió nunca la A. Hasta el apellido Parrilla, que se repite —la primera mujer de Pedro y la mujer de Antonio Zabarte se llamaban las dos María Parrilla—, resulta ser de dos mujeres distintas, hijas de padres distintos."
+     "x": "También hay razones para no dar el paso. Ningún papel nombra a un Francisco entre los hermanos de Rodrigo. Siete partidas dicen que Francisco era natural de Belmonte, y ninguna nombra Cañada Juncosa; su mujer era de Las Pedroñeras, hija de Antonio y de María de Ávila, así que el Cantero no le venía de la madre. Cantero es un apellido corriente en La Mancha, y en Cañada Juncosa nadie escribió nunca la A. Hasta el apellido Parrilla, que se repite —la primera mujer de Pedro y la mujer de Antonio Zabarte se llamaban las dos María Parrilla—, resulta ser de dos mujeres distintas, hijas de padres distintos."
     },
     {
      "k": "p",
@@ -2328,8 +2352,8 @@
      "x": "Un Cantero a cada lado no hace un parentesco, pero dice dónde hay que buscarlo."
     }
    ],
-   "huella": "75537824a6979fce9fc74daf6bbfd63cbf341056b3a58235308a0dd8ea4da990",
-   "chars": 10026
+   "huella": "c48878fd878747f6f74f271090bcb4822878d1220a25196fc5b2a5e5a74426b7",
+   "chars": 10137
   },
   {
    "clave": "cap:camino",
@@ -2418,7 +2442,7 @@
     },
     {
      "k": "p",
-     "x": "El último tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y también el que más importa. Del padre de Pedro, Francisco, se sabe poco: que murió antes de 1798, que su mujer fue María Mateo Cantero y que los papeles no se ponen de acuerdo sobre su pueblo. Las bodas de sus hijos, en 1798, los dan a los dos por naturales de Las Pedroñeras, y el bautizo de un nieto, en 1809, por naturales de Belmonte. Entre él y los Zabarte de Cañada Juncosa no hay ninguna persona en común, pero sí un apellido, una comarca, unas fechas y un Cantero a cada lado, como se contó en el capítulo anterior."
+     "x": "El último tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y también el que más importa. Del padre de Pedro, Francisco Azabarte, se sabe ya bastante: que era natural de Belmonte, que se casó con María Mateo Cantero, de Las Pedroñeras, que tuvieron al menos seis hijos y que murió antes de enero de 1796. Entre él y los Zabarte de Cañada Juncosa no hay ninguna persona en común, pero sí un apellido, una comarca, unas fechas y un Cantero a cada lado, como se contó en el capítulo anterior."
     },
     {
      "k": "p",
@@ -2481,8 +2505,8 @@
      "x": "Quinientos años después el caserío sigue en su sitio, y la calle Fray Luis de León también. Entre uno y otra quedan dos tramos sin papel, y cada documento que llegue puede andar uno de ellos o demostrar que el camino era otro."
     }
    ],
-   "huella": "525f0e16211ad7c8d43de9b6378c200780ece22062a90451b874e586a9172878",
-   "chars": 10557
+   "huella": "e3ff961832445504ee4f81d82f64b1cef0c5be47afcaa116ae1491787c5b4034",
+   "chars": 10461
   },
   {
    "clave": "cap:marcharon",
@@ -2676,7 +2700,11 @@
     },
     {
      "k": "p",
-     "x": "La pregunta mayor es de dónde venía Francisco, el padre de Pedro, el primer hombre de la familia con nombre. Murió antes de 1798 y estaba casado con María Mateo Cantero, y los papeles no se ponen de acuerdo sobre su pueblo: las bodas de sus hijos los hacen naturales de Las Pedroñeras, y el bautizo de un nieto, de Belmonte. Ningún documento escribe su apellido completo ni dice quiénes fueron sus padres."
+     "x": "La pregunta mayor es de dónde venía la familia de Francisco Azabarte, el padre de Pedro, el primer hombre de la familia con nombre. Era natural de Belmonte, se casó con María Mateo Cantero, de Las Pedroñeras, y murió antes de enero de 1796. Los papeles ya escriben su apellido, Azabarte o Azavarte, pero ninguno dice todavía quiénes fueron sus padres: lo dirá su bautizo, en los libros de Belmonte."
+    },
+    {
+     "k": "p",
+     "x": "Hay además dos papeles nuevos que buscar. María Mateo hizo testamento ante el escribano del pueblo en enero de 1796, y los testamentos de entonces nombran a hijos, nietos y bienes. Y su hijo Antonio esperaba en 1789 la dispensa de un parentesco para casarse con María Javiera Gallardo: aquel expediente dibujaría el árbol de los dos hasta el antepasado que compartían."
     },
     {
      "k": "p",
@@ -2795,8 +2823,8 @@
      "x": "A los más pequeños de la casa se les puede proponer un juego: preguntar a sus abuelos cómo se llamaban los abuelos de ellos, y apuntarlo en un papel con la fecha. Preguntas como esa, hechas a tiempo, son las que pusieron en marcha esta historia."
     }
    ],
-   "huella": "538166416ab58674a3f257800dcc29a65ce86f687c6ea6b02d09f323529ae12f",
-   "chars": 11228
+   "huella": "8f72b37061dd09a386c6690ee24e944a5b6a3fdf778970787ed25ac1f740b00c",
+   "chars": 11589
   },
   {
    "clave": "cap:glosario",
@@ -3518,7 +3546,7 @@
     },
     {
      "k": "p",
-     "x": "También hay razones para no dar el paso. Ningún papel nombra a un Francisco entre los hermanos de Rodrigo. Las partidas dan al padre de Pedro por natural de Las Pedroñeras o de Belmonte, nunca de Cañada Juncosa. Cantero es un apellido corriente en La Mancha, y en la aldea nadie escribió la A. Hasta el apellido Parrilla, que parecía otra pista porque la primera mujer de Pedro y la mujer de Antonio Zabarte se llamaban las dos María Parrilla, resulta ser de dos mujeres distintas, hijas de padres distintos."
+     "x": "También hay razones para no dar el paso. Ningún papel nombra a un Francisco entre los hermanos de Rodrigo. Siete partidas dan al padre de Pedro por natural de Belmonte, y ninguna de Cañada Juncosa; su mujer era de Las Pedroñeras, y su madre se llamaba María de Ávila, no Cantero. Cantero es un apellido corriente en La Mancha, y en la aldea nadie escribió la A. Hasta el apellido Parrilla, que parecía otra pista porque la primera mujer de Pedro y la mujer de Antonio Zabarte se llamaban las dos María Parrilla, resulta ser de dos mujeres distintas, hijas de padres distintos."
     },
     {
      "k": "pull",
@@ -3530,11 +3558,11 @@
     },
     {
      "k": "p",
-     "x": "Rodrigo firmó su «Zabarte y Cantero» en 1797. Pocos meses después, en enero de 1798, a treinta y ocho kilómetros de su aldea, un cura de Las Pedroñeras escribió en el libro de matrimonios un apellido que no sale en ningún papel más antiguo del pueblo: casi igual al suyo, con una letra más. Antes de entrar en aquella iglesia conviene mirar el camino entero, y el trozo que todavía no se puede andar."
+     "x": "Rodrigo firmó su «Zabarte y Cantero» en 1797. Pocos meses después, en enero de 1798, a treinta y ocho kilómetros de su aldea, un cura de Las Pedroñeras escribió en el libro de matrimonios un apellido casi igual al suyo, con una letra más. Antes de entrar en aquella iglesia conviene mirar el camino entero, y el trozo que todavía no se puede andar."
     }
    ],
-   "huella": "bab5ae0100ca712e6ea8445423a2c00e6565fd163851cf425e02d1ef5dc6ddd0",
-   "chars": 11725
+   "huella": "2c2e24d5f4a0a5a8a64702bd2248fbef2b34a87c11312f7a866eedee62ad819c",
+   "chars": 11741
   },
   {
    "clave": "lib:puente",
@@ -3587,7 +3615,7 @@
     },
     {
      "k": "p",
-     "x": "El tercer tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y el que más importa. Del padre de Pedro, Francisco, se sabe poco: que murió antes de 1798, que su mujer fue María Mateo Cantero y que los papeles no se ponen de acuerdo sobre su pueblo, porque las bodas de sus hijos lo dan por natural de Las Pedroñeras y el bautizo de un nieto, de Belmonte. Entre él y los Zabarte de Cañada Juncosa no hay ninguna persona en común. Hay un apellido, una comarca, unas fechas y un Cantero a cada lado."
+     "x": "El tercer tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y el que más importa. Del padre de Pedro, Francisco Azabarte, se sabe ya bastante: que era natural de Belmonte, que su mujer, María Mateo Cantero, era de Las Pedroñeras, que tuvieron al menos seis hijos y que murió antes de enero de 1796. Entre él y los Zabarte de Cañada Juncosa no hay ninguna persona en común. Hay un apellido, una comarca, unas fechas y un Cantero a cada lado."
     },
     {
      "k": "pull",
@@ -3654,8 +3682,8 @@
      "x": "Con el mapa a la vista y el trozo sin papel bien señalado, la historia puede por fin llegar a Las Pedroñeras. Allí, en la iglesia de la Asunción, en enero de 1798, con la parroquia sin cura propio, un teniente de cura iba a casar a un hombre llamado Pedro, y la A iba a quedar escrita desde el primer día."
     }
    ],
-   "huella": "41fd110b2b903d79b5bc2f90cccc12abd246be85e0d2482a58d7628f28c0bf80",
-   "chars": 8121
+   "huella": "c99a11c9a29a4af77532595f41c82928089847e2181273cc0b0db610d86a1475",
+   "chars": 8067
   },
   {
    "clave": "lib:boda",
@@ -3672,7 +3700,7 @@
     },
     {
      "k": "lede",
-     "x": "En el invierno de 1798 dos hermanos huérfanos se casaron en la iglesia de Las Pedroñeras con cinco semanas de diferencia. En la partida del primero, un cura escribió por primera vez en aquel pueblo un apellido con todas sus letras: Azabarte."
+     "x": "En el invierno de 1798 dos hermanos huérfanos se casaron en la iglesia de Las Pedroñeras con cinco semanas de diferencia. Sus partidas escriben el apellido con todas sus letras, Azabarte, y nombran a unos padres que dejaban seis hijos."
     },
     {
      "k": "pull",
@@ -3716,11 +3744,11 @@
     },
     {
      "k": "pull",
-     "x": "Es la primera vez que se conoce el apellido escrito en el pueblo, y aparece con todas sus letras, la A incluida."
+     "x": "En Las Pedroñeras el apellido lleva la A desde el primer papel que se conoce."
     },
     {
      "k": "p",
-     "x": "Nadie la escribió en el valle del caserío, ni en Barchín, ni en Cañada Juncosa; en Las Pedroñeras está desde el primer papel, y así, con A, lo seguirán escribiendo los libros del pueblo, con una b o con una v según la mano. Pedro Azabarte es el primer Azabarte de Las Pedroñeras que se conoce con nombre, apellido y fecha."
+     "x": "Nadie la escribió en el valle del caserío, ni en Barchín, ni en Cañada Juncosa; en Las Pedroñeras está desde el primer papel, y así, con A, lo seguirán escribiendo los libros del pueblo, con una b o con una v según la mano. Pedro no era, con todo, el primero: veintitrés años antes, en 1775, otro cura había escrito el mismo apellido en la boda de su hermano Francisco."
     },
     {
      "k": "ct",
@@ -3740,15 +3768,43 @@
     },
     {
      "k": "pull",
-     "x": "Dos hermanos que se casan con un mes de diferencia, huérfanos los dos de padre y de madre: así entra el apellido en la historia del pueblo."
+     "x": "Dos hermanos que se casan con un mes de diferencia, huérfanos los dos de padre y de madre."
     },
     {
      "k": "p",
-     "x": "No se sabe cuándo habían muerto Francisco y María Mateo, ni cuántos hijos dejaron. A Pedro y a María los unen en los papeles los nombres de sus padres, y poco más. Pero aquel invierno deja algo claro: los dos hermanos eran del pueblo, y del pueblo, según el cura, habían sido sus padres."
+     "x": "Francisco y María Mateo habían muerto antes de aquel invierno: él, antes de enero de 1796, y ella, ese mismo mes, cuando la enterraron viuda. Dejaron seis hijos, a los que la madre nombró herederos en su testamento. Las bodas de 1798 dicen que los padres habían sido vecinos y naturales del pueblo, con una fórmula que el cura aplicaba a todos a la vez; otros papeles precisan que la madre era de Las Pedroñeras, y el padre, de Belmonte."
     },
     {
      "k": "p",
      "x": "Aquel mismo año, el 25 de septiembre, unas órdenes del rey mandaron vender, para pagar las deudas de la Corona, las tierras y las casas de los hospitales, las cofradías y las obras pías, los bienes que los vecinos dejaban para que se dijeran misas o se hiciera caridad y que hasta entonces no se podían vender. Fue la primera desamortización. Las mismas órdenes animaron a los obispos a vender también los bienes de las capellanías, como la que gozaba en Hontecillas Rodrigo Zabarte, el cura de los Carabancheles, hijo de aquella familia de Cañada Juncosa que ya se ha contado."
+    },
+    {
+     "k": "h",
+     "x": "Seis hermanos"
+    },
+    {
+     "k": "p",
+     "x": "El papel más antiguo de la familia en Las Pedroñeras es otra boda, veintitrés años anterior a la de Pedro. El 20 de noviembre de 1775 se casó en la misma iglesia su hermano Francisco con Isabel María Albendea, hija de un natural de San Clemente. Las amonestaciones se habían leído tres domingos de octubre, y los novios salieron casados y velados. El cura escribió que el novio era hijo de «Francisco Azabarte, este natural de Belmonte, y de María Cantero, naturales de esta villa»: el padre era de Belmonte, y la madre y el hijo, del pueblo. Es la primera vez que se lee escrito el apellido del padre de Pedro, y ya con la A."
+    },
+    {
+     "k": "p",
+     "x": "Dos hermanos más bautizaron hijas en el pueblo. Dámaso, casado con Isabel Galindo, llevó a la pila a Juliana en febrero de 1784 y a María Antonia en junio de 1785. Antonio, que había nacido en Belmonte, tuvo con María Javiera Gallardo a María Cipriana en septiembre de 1785 y a Romana Manuela en marzo de 1789. En las cuatro partidas los abuelos son los mismos, Francisco Azabarte, o Azavarte, natural de Belmonte, y María Mateo Cantero."
+    },
+    {
+     "k": "p",
+     "x": "La de Romana Manuela trae una nota del cura. Antonio y María Javiera se habían dado palabra de casamiento, pero entre ellos había un parentesco conocido en el pueblo y esperaban la dispensa del Papa para casarse; mientras no llegara, la niña se asentó como hija ilegítima. Cuatro años antes, otro cura había escrito que María Javiera era la legítima mujer de Antonio. Los dos papeles no casan, y el expediente de aquella dispensa, si se conserva, dirá qué pasó y qué parentesco unía a las dos familias."
+    },
+    {
+     "k": "p",
+     "x": "El 13 de enero de 1796 se enterró María Mateo, viuda ya de Francisco. La partida la dice natural y vecina de la villa e hija de Antonio y de María de Ávila, y cuenta que los días 9 y 10 había hecho testamento y codicilo ante el escribano Rafael de Mora y que dejaba por herederos a sus seis hijos: Francisco, Dámaso, Antonio, Pedro, Josefa y María. Josefa murió soltera y sin testar el 3 de diciembre de 1798, y sus hermanos le dieron un entierro llano. Su partida resolvió la duda de los pueblos en una línea: los padres eran naturales «el Francisco de Belmonte y los demás de esta villa»."
+    },
+    {
+     "k": "pull",
+     "x": "Un padre de Belmonte, una madre del pueblo y seis hijos con nombre: así empieza la casa."
+    },
+    {
+     "k": "p",
+     "x": "Pedro no fue, pues, un hijo único llegado de fuera, sino uno de seis hermanos de una casa que estaba en el pueblo por lo menos desde mediados del siglo dieciocho, y que había vivido también en Belmonte."
     },
     {
      "k": "h",
@@ -3784,11 +3840,11 @@
     },
     {
      "k": "p",
-     "x": "En la misma página del libro, unas líneas más arriba, hay otro detalle. En la boda anterior a la de Pedro, la de Mariano de Haro y María García, figura como testigo un Dámaso Azabarte. Es otro hombre adulto del apellido, en el mismo pueblo y en el mismo año, del que no se sabe nada más. Pudo ser pariente de Pedro; ningún papel lo dice todavía."
+     "x": "En la misma página del libro, unas líneas más arriba, hay otro detalle. En la boda anterior a la de Pedro, la de Mariano de Haro y María García, figura como testigo Dámaso Azabarte, su hermano, que tenía hijas bautizadas en el pueblo desde 1784."
     },
     {
      "k": "p",
-     "x": "Estas bodas bastan para resolver una de las leyendas de la familia. En casa se contaba que los Azabarte habían venido del norte, de Navarra o del País Vasco, y que el primero sería un carlista o un soldado que desertó de aquellas guerras. La mitad del norte no está lejos de lo que dicen los papeles del apellido, que nació en una casa de Gipuzkoa. La fecha, en cambio, no encaja: la primera de aquellas guerras empezó en 1833, al morir el rey Fernando VII, y Pedro ya se casaba en Las Pedroñeras en 1798, treinta y cinco años antes, con sus padres difuntos y tenidos por vecinos de la villa."
+     "x": "Estas bodas bastan para resolver una de las leyendas de la familia. En casa se contaba que los Azabarte habían venido del norte, de Navarra o del País Vasco, y que el primero sería un carlista o un soldado que desertó de aquellas guerras. La mitad del norte no está lejos de lo que dicen los papeles del apellido, que nació en una casa de Gipuzkoa. La fecha, en cambio, no encaja: la primera de aquellas guerras empezó en 1833, al morir el rey Fernando VII, y la familia ya estaba en Las Pedroñeras en 1775, casi sesenta años antes, con un padre natural de Belmonte."
     },
     {
      "k": "pull",
@@ -3800,15 +3856,15 @@
     },
     {
      "k": "p",
-     "x": "En la rama de Venus se ha llegado a suponer, además, que el apellido lo trajo un guardia civil de Bilbao o de San Sebastián «hace cinco generaciones», porque «suena a vasco». Es una suposición, no un recuerdo heredado, y las fechas no le dejan sitio: la Guardia Civil se fundó en 1844, cuando los Azabarte llevaban casi medio siglo en el pueblo. El norte, con todo, no se descarta. Se aleja en el tiempo, porque el apellido Zabarte ya había bajado a tierras de Cuenca dos siglos y medio antes de la boda de Pedro. Lo que no dice ningún papel es si la familia de Pedro desciende de aquellos Zabarte o llegó por otro camino."
+     "x": "En la rama de Venus se ha llegado a suponer, además, que el apellido lo trajo un guardia civil de Bilbao o de San Sebastián «hace cinco generaciones», porque «suena a vasco». Es una suposición, no un recuerdo heredado, y las fechas no le dejan sitio: la Guardia Civil se fundó en 1844, cuando los Azabarte llevaban casi un siglo en el pueblo. El norte, con todo, no se descarta. Se aleja en el tiempo, porque el apellido Zabarte ya había bajado a tierras de Cuenca dos siglos y medio antes de la boda de Pedro. Lo que no dice ningún papel es si la familia de Pedro desciende de aquellos Zabarte o llegó por otro camino."
     },
     {
      "k": "p",
      "x": "Pedro y Manuela tuvieron, que se sepa, un solo hijo. Nació en febrero de 1809, en plena guerra contra los ejércitos de Napoleón, y el cura que lo bautizó se tomó el trabajo de apuntar a sus cuatro abuelos. En uno de aquellos renglones hay una línea que, por primera vez, mira fuera del pueblo."
     }
    ],
-   "huella": "d1c59f5cfa2ae80d1abe1ebc5f2fd0f7a80e8be7453e3086d0dde19f1a991fa7",
-   "chars": 10877
+   "huella": "b7cde4e73c5cc36e0919cb94c4618d4daf869d243c33d9021d6cc706e497e974",
+   "chars": 13313
   },
   {
    "clave": "lib:pascasio",
@@ -3853,11 +3909,11 @@
     },
     {
      "k": "pull",
-     "x": "Es la primera vez que un papel de la familia mira fuera del pueblo, y no dice lo mismo que los anteriores."
+     "x": "Un papel que miraba fuera del pueblo, y que otros siete acabaron por explicar."
     },
     {
      "k": "p",
-     "x": "Las bodas de 1798 daban a Francisco y a María Mateo por vecinos y naturales de Las Pedroñeras, con una fórmula que el cura aplicaba a todos los de la partida a la vez. El bautizo de 1809 los hace de Belmonte con todas las letras. Que fueron vecinos del pueblo es seguro. Dónde nacieron, lo dirán los libros de Belmonte, que se conservan desde 1547 y donde nadie los ha buscado todavía."
+     "x": "Las bodas de 1798 daban a Francisco y a María Mateo por vecinos y naturales de Las Pedroñeras, con una fórmula que el cura aplicaba a todos los de la partida a la vez. El bautizo de 1809 los hace de Belmonte, también a los dos. Durante un tiempo no se supo a cuál creer, hasta que aparecieron otras siete partidas de la familia, de 1775 a 1798, que se cuentan en el capítulo anterior. Todas dicen lo mismo: él era natural de Belmonte, y ella, de Las Pedroñeras. El cura de 1809 acertó con el abuelo y se equivocó con la abuela."
     },
     {
      "k": "p",
@@ -3865,7 +3921,7 @@
     },
     {
      "k": "p",
-     "x": "En los libros de Belmonte puede estar la boda de Francisco con María Mateo Cantero, y quizá el bautizo de Pedro. Quién era aquel Francisco y de dónde venía de verdad es la pregunta mayor de esta historia. A pocas leguas vivía entonces la familia Zabarte de Cañada Juncosa, y entre las dos casas se repite un apellido, Cantero, pero nada las une todavía en un papel. Francisco se queda, de momento, en el umbral: es el primer hombre de la familia con nombre, pero sin un apellido escrito."
+     "x": "En los libros de Belmonte deben estar el bautizo de Francisco y el de su hijo Antonio, que también nació allí. Quién era aquel Francisco y de dónde venía su familia antes de Belmonte es la pregunta mayor de esta historia. A pocas leguas vivía entonces la familia Zabarte de Cañada Juncosa, y entre las dos casas se repite un apellido, Cantero, pero nada las une todavía en un papel. Francisco ha salido ya del umbral: tiene apellido, pueblo y seis hijos con nombre. Le faltan sus padres."
     },
     {
      "k": "h",
@@ -3972,8 +4028,8 @@
      "x": "En aquel pueblo de jornaleros había crecido, entretanto, Francisco, el hijo de Pablo y de María. Y en el mismo pueblo, casi de su misma edad, se había criado una muchacha de la casa de los Navarro. Su madre llevaba un apellido que la familia creyó siempre venido de Valencia: Fides."
     }
    ],
-   "huella": "1d1081d7d089f48a0fa370c989a1a5d7316e431a6c0b1a8825f6aeea92dfb50e",
-   "chars": 12298
+   "huella": "f190012599538d385d8853a276df2bc5290149199f20c3debae7c71f165f0f84",
+   "chars": 12412
   },
   {
    "clave": "lib:fides",
@@ -5533,12 +5589,32 @@
      "x": "El árbol de esa rama le da a Isidora por marido a Rufino Araque Monedero; si acierta, «los Cabreros» llevaban el apellido Araque y él fue el cuñado del entierro de 1914. Habrá que verlo en el Registro Civil, empezando por el acta de 1907, que nombrará al viudo. Y hay que leerlo con una cautela: en un pueblo donde las familias llevan siglos casándose entre sí, dos primos pueden serlo por más de un camino, y la madre del bisnieto de Venus desciende también de otras casas del pueblo. El parentesco por Isidora no depende de eso, pero para saber si el trozo compartido es de los Azabarte hará falta la prueba de otro descendiente de Venus que no lleve esas otras casas."
     },
     {
+     "k": "h",
+     "x": "Los hermanos de Pedro"
+    },
+    {
      "k": "p",
-     "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá cómo se apellidaba su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
+     "x": "Siete partidas de la parroquia de Las Pedroñeras, de 1775 a 1798, han dado a la familia una generación entera que no tenía. La más antigua es la boda de Francisco Azabarte, hermano de Pedro, el 20 de noviembre de 1775: veintitrés años antes que la de Pedro, y con el apellido ya escrito con su A. Su padre era «Francisco Azabarte, este natural de Belmonte», y su madre, María Cantero, del pueblo."
+    },
+    {
+     "k": "p",
+     "x": "Las demás completan la casa. Dámaso y Antonio, otros dos hermanos, bautizaron cuatro hijas entre 1784 y 1789, y en las cuatro partidas el abuelo es Francisco Azabarte, o Azavarte, natural de Belmonte; Antonio había nacido allí. María Mateo, la madre, se enterró el 13 de enero de 1796, viuda; era natural del pueblo, hija de Antonio y de María de Ávila, y había testado ante el escribano dejando por herederos a seis hijos: Francisco, Dámaso, Antonio, Pedro, Josefa y María. Josefa murió soltera en 1798."
+    },
+    {
+     "k": "pull",
+     "x": "El padre de Pedro ya tiene apellido escrito, pueblo y seis hijos con nombre."
+    },
+    {
+     "k": "p",
+     "x": "Con ellas se resuelve la duda que dejaban las bodas de 1798 y el bautizo de 1809: el padre de Pedro era de Belmonte, y la madre, de Las Pedroñeras. La Josefa Azabarte que fue abuela en Caudete en 1839 resulta ser otra persona, probablemente una nieta. Y en Belmonte queda el papel que puede decir de dónde venía Francisco: su propio bautizo."
+    },
+    {
+     "k": "p",
+     "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá cómo se apellidaba su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte esperan el bautizo de Francisco Azabarte y el de su hijo Antonio; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "0bcd9751e352501aa0064b8197d3303e79191c0ef0c3c3dc6a8e63b0d4df1797",
-   "chars": 14215
+   "huella": "53649ccf2fed2e51310166395c3f3dd904e9ac785dac31256f0fa07be19062fc",
+   "chars": 15724
   },
   {
    "clave": "lib:epilogo",
@@ -5960,11 +6036,11 @@
     },
     {
      "k": "lede",
-     "x": "Pedro Azabarte es el primer Azabarte de Las Pedroñeras que se conoce con nombre, apellido y fecha. Se casó dos veces, en 1798 y en 1805, y en el invierno de guerra de 1809 bautizó a su hijo Pablo Pascasio."
+     "x": "Pedro Azabarte es el antepasado por el que desciende toda la familia de hoy, uno de los seis hijos de Francisco Azabarte, natural de Belmonte, y de María Mateo, de Las Pedroñeras. Se casó dos veces, en 1798 y en 1805, y en el invierno de guerra de 1809 bautizó a su hijo Pablo Pascasio."
     },
     {
      "k": "p",
-     "x": "Pedro era hijo de Francisco y de María Mateo, que ya habían muerto cuando él se casó por primera vez, y sus dos bodas lo dan por natural del pueblo. Dónde habían nacido sus padres es otra cuestión. Las partidas de 1798 los hacen vecinos y naturales de Las Pedroñeras; la de 1809, en cambio, dice con todas las letras que eran de Belmonte, la villa del castillo, a unos doce kilómetros al norte. Pedro tenía al menos una hermana, María, y los dos salieron de casa el mismo invierno: él se casó el 8 de enero de 1798, y ella, cinco semanas más tarde, con Antonio García Cañizares, un viudo del pueblo."
+     "x": "Pedro era hijo de Francisco Azabarte y de María Mateo, que ya habían muerto cuando él se casó por primera vez, y sus dos bodas lo dan por natural del pueblo. Su padre era natural de Belmonte, la villa del castillo, a unos doce kilómetros al norte, y su madre, de Las Pedroñeras: así lo dicen siete partidas de la parroquia, de 1775 a 1798. Tenía al menos cinco hermanos: Francisco, que se casó en 1775; Dámaso y Antonio, que bautizaron hijas en el pueblo entre 1784 y 1789; Josefa, que murió soltera en 1798, y María. Pedro y María salieron de casa el mismo invierno: él se casó el 8 de enero de 1798, y ella, cinco semanas más tarde, con Antonio García Cañizares, un viudo del pueblo."
     },
     {
      "k": "p",
@@ -5972,7 +6048,7 @@
     },
     {
      "k": "p",
-     "x": "Aquel matrimonio duró poco. María Parrilla murió antes de 1805, y de aquellos años no se conoce ningún hijo. El 5 de octubre de 1805 Pedro, viudo, se casó por segunda vez con Manuela de Cardos, a la que este cura escribe «de Carlos», viuda a su vez de Manuel Cavera y natural también de la villa. El cura anotó que esta vez no hubo consentimiento de los padres: quien ya había estado casado no lo necesitaba. Fueron testigos Juan Gilbert y Rufino de Haro. En la misma hoja del libro, unas líneas más arriba, figura como testigo de otra boda de aquellos días un Dámaso Azabarte, otro hombre del apellido en el pueblo, que pudo ser pariente suyo, aunque ningún papel dice qué eran."
+     "x": "Aquel matrimonio duró poco. María Parrilla murió antes de 1805, y de aquellos años no se conoce ningún hijo. El 5 de octubre de 1805 Pedro, viudo, se casó por segunda vez con Manuela de Cardos, a la que este cura escribe «de Carlos», viuda a su vez de Manuel Cavera y natural también de la villa. El cura anotó que esta vez no hubo consentimiento de los padres: quien ya había estado casado no lo necesitaba. Fueron testigos Juan Gilbert y Rufino de Haro. En la misma hoja del libro, unas líneas más arriba, figura como testigo de otra boda de aquellos días su hermano Dámaso."
     },
     {
      "k": "p",
@@ -5980,15 +6056,15 @@
     },
     {
      "k": "p",
-     "x": "No era el único de su apellido en el pueblo. Además de aquel Dámaso, vivió en Las Pedroñeras un Manuel Azabarte, marido de Vicenta López, que murió en 1854 con cuarenta y ocho años, y todo apunta a que era el padre de la María Azabarte, natural del pueblo, que se casó en 1868 en tierras de Valencia. Y una Josefa Azabarte del pueblo, casada con Pedro Beltrán, era ya abuela en 1839, cuando bautizaron a un nieto suyo en Caudete. Por las fechas, Manuel pudo ser hijo de Pedro o pariente cercano, pero de ninguno de los tres dice un papel qué eran de él. Y el apellido, escrito sin la A, llevaba ya mucho tiempo en tierras de Cuenca: en 1535 vivía en Barchín del Hoyo un hidalgo de familia de Elgeta, en Gipuzkoa, y durante todo el siglo dieciocho hubo una familia Zabarte en Cañada Juncosa, en la comarca de San Clemente, a menos de cuarenta kilómetros del pueblo. Si la casa de Pedro venía de alguna de ellas es una pista abierta, que se cuenta en la página de su padre."
+     "x": "No era el único de su apellido en el pueblo. Además de sus hermanos, vivió en Las Pedroñeras un Manuel Azabarte, marido de Vicenta López, que murió en 1854 con cuarenta y ocho años, y todo apunta a que era el padre de la María Azabarte, natural del pueblo, que se casó en 1868 en tierras de Valencia. Y una Josefa Azabarte del pueblo, casada con Pedro Beltrán, era ya abuela en 1839, cuando bautizaron a un nieto suyo en Caudete; no era su hermana Josefa, que murió soltera. Por las fechas, Manuel pudo ser hijo de Pedro o pariente cercano, pero de ninguno de los tres dice un papel qué eran de él. Y el apellido, escrito sin la A, llevaba ya mucho tiempo en tierras de Cuenca: en 1535 vivía en Barchín del Hoyo un hidalgo de familia de Elgeta, en Gipuzkoa, y durante todo el siglo dieciocho hubo una familia Zabarte en Cañada Juncosa, en la comarca de San Clemente, a menos de cuarenta kilómetros del pueblo. Si la casa de Pedro venía de alguna de ellas es una pista abierta, que se cuenta en la página de su padre."
     },
     {
      "k": "p",
-     "x": "No se sabe cuándo nació ni cuándo murió. Pero con él empieza en el pueblo la cadena de nombres de la familia. Su hijo Pablo Pascasio es el padre de Francisco Azabarte Galindo, y Pedro es, por tanto, el tatarabuelo de Emiliano y de sus hermanos, y el primero de la casa cuyo apellido quedó escrito, con una letra y con otra, en los libros de su parroquia."
+     "x": "No se sabe cuándo nació ni cuándo murió. Pero con él empieza en el pueblo la cadena de nombres de la familia. Su hijo Pablo Pascasio es el padre de Francisco Azabarte Galindo, y Pedro es, por tanto, el tatarabuelo de Emiliano y de sus hermanos, y su apellido quedó escrito, con una letra y con otra, en los libros de su parroquia."
     }
    ],
-   "huella": "c13c702ac1615c9254e4c7e0ca80a2df92e00d58c157b035fe840cfc82058226",
-   "chars": 4229
+   "huella": "63552ef7462533f6f0fcdb2f5c673ee2a4e736fe2dbfc152f4a206c3f4082db0",
+   "chars": 4314
   },
   {
    "clave": "pj:P140",
@@ -7380,19 +7456,19 @@
     },
     {
      "k": "lede",
-     "x": "Francisco fue el padre de Pedro y de María Azabarte, y había muerto ya en 1798. Los papeles solo lo llaman por su nombre de pila; dos lo hacen natural de Las Pedroñeras y uno, de Belmonte: es, con toda probabilidad, uno de los antepasados más antiguos de la familia con nombre propio, y el más buscado."
+     "x": "Francisco Azabarte fue el padre de Pedro y de otros cinco hijos, y había muerto ya en enero de 1796. Era natural de Belmonte y vivió en Las Pedroñeras, donde hizo su casa con María Mateo: es el antepasado más antiguo de la familia con nombre, apellido y pueblo, y el más buscado."
     },
     {
      "k": "p",
-     "x": "Francisco había muerto antes del 8 de enero de 1798, el día en que se casó su hijo Pedro, y su mujer, María Mateo, también. Cinco semanas más tarde se casó su hija María. Las dos bodas lo nombran solo como Francisco, difunto, que era como se nombraba entonces a los padres que ya no vivían, y ninguna escribe su apellido. El que aquí lleva, Azabarte, es el que usaron sus hijos."
+     "x": "Francisco había muerto antes del 13 de enero de 1796, el día en que enterraron a su mujer, ya viuda. Las bodas de sus hijos Pedro y María, en el invierno de 1798, lo nombran solo como Francisco, difunto, como se nombraba entonces a los padres que ya no vivían. Otras partidas sí escriben su apellido. La boda de su hijo Francisco, en 1775, lo llama «Francisco Azabarte»; los bautizos de sus nietas, entre 1784 y 1789, Azabarte o Azavarte, con b o con v según la mano, y el entierro de su mujer, «viuda de Francisco Azabarte». Tuvo al menos seis hijos: Francisco, Dámaso, Antonio, Pedro, Josefa y María."
     },
     {
      "k": "p",
-     "x": "Dónde había nacido es la gran incógnita de su vida. Las dos bodas de 1798 lo dan, a él y a su mujer, por vecinos y naturales de Las Pedroñeras, y la de su hija lo dice de los difuntos con todas las letras. Once años más tarde, al bautizar a su nieto Pablo Pascasio, otro cura escribió con palabras expresas que los dos eran naturales de Belmonte. Que fueron vecinos de Las Pedroñeras es seguro; dónde nacieron está todavía por decidir, y el papel que puede decidirlo es su propia boda."
+     "x": "Dónde había nacido fue durante un tiempo la gran incógnita de su vida, porque las bodas de 1798 lo daban por natural de Las Pedroñeras y el bautizo de su nieto Pablo Pascasio, en 1809, de Belmonte. Ya no lo es. Cinco partidas, de 1775 a 1798, dicen con todas las letras que era natural de Belmonte, y ninguna lo hace del pueblo; su mujer, en cambio, era de Las Pedroñeras. Los curas de 1798 aplicaron a los dos la fórmula del pueblo, y el de 1809, la de Belmonte: cada uno acertó a medias."
     },
     {
      "k": "p",
-     "x": "Belmonte está a unos doce kilómetros al norte de Las Pedroñeras. Era una villa de señorío, con murallas, colegiata y el castillo que había levantado en el siglo quince el marqués de Villena, y dos siglos antes de que naciera Francisco había nacido allí, según sus biografías, fray Luis de León, el poeta que da nombre a la calle de Las Pedroñeras donde vivió la familia, que hasta 1900 se llamó, precisamente, calle de Belmonte. Con toda probabilidad se casó en Belmonte o en Las Pedroñeras, y en los libros de una de las dos parroquias puede estar su boda con María Mateo Cantero, con el apellido escrito como lo oyera aquel cura —Azabarte, Azavarte, Zabarte o Sabarte, que son la misma palabra— y con los nombres de sus padres."
+     "x": "Belmonte está a unos doce kilómetros al norte de Las Pedroñeras. Era una villa de señorío, con murallas, colegiata y el castillo que había levantado en el siglo quince el marqués de Villena, y dos siglos antes de que naciera Francisco había nacido allí, según sus biografías, fray Luis de León, el poeta que da nombre a la calle de Las Pedroñeras donde vivió la familia, que hasta 1900 se llamó, precisamente, calle de Belmonte. Su bautizo estará en los libros de aquella parroquia, que se conservan desde 1547, con los nombres de sus padres. Allí nació también su hijo Antonio, de modo que la familia vivió unos años en Belmonte; Francisco, el hijo que se casó en 1775, nació en cambio en Las Pedroñeras. Su boda con María Mateo, de mediados de siglo, puede estar en cualquiera de los dos pueblos."
     },
     {
      "k": "p",
@@ -7404,15 +7480,15 @@
     },
     {
      "k": "p",
-     "x": "Es una pista, y se cuenta como tal. Tiene a su favor el apellido, que aquella familia escribía Zabarte, Zavarte o Sabarte con la misma vacilación que la de Pedro, la cercanía, las fechas y ese Cantero, el del tío que fundó la capellanía, junto al que Rodrigo llegó a firmar una vez, en 1797, «Zabarte y Cantero», quizá para hacer valer su parentesco con el fundador. Tiene en contra que ningún papel hace a Francisco de Cañada Juncosa, que los de allí no escribieron nunca la A y que Cantero era un apellido corriente en La Mancha. Los papeles de la capellanía y de la ordenación de Rodrigo, donde suelen figurar los parientes, y el libro de bautismos de la aldea, que iba de 1715 a 1750, pueden decir algún día si Francisco era de aquella casa."
+     "x": "Es una pista, y se cuenta como tal. Tiene a su favor el apellido, que aquella familia escribía Zabarte, Zavarte o Sabarte con la misma vacilación que la de Pedro, la cercanía, las fechas y ese Cantero, el del tío que fundó la capellanía, junto al que Rodrigo llegó a firmar una vez, en 1797, «Zabarte y Cantero», quizá para hacer valer su parentesco con el fundador. Tiene en contra que siete partidas hacen a Francisco natural de Belmonte y ninguna de Cañada Juncosa, que el Cantero de su mujer no le venía de la madre, que los de allí no escribieron nunca la A y que Cantero era un apellido corriente en La Mancha. Los papeles de la capellanía y de la ordenación de Rodrigo, donde suelen figurar los parientes, y el libro de bautismos de la aldea, que iba de 1715 a 1750, pueden decir algún día si Francisco era de aquella casa."
     },
     {
      "k": "p",
-     "x": "Su nombre de pila, escrito en tres partidas cuando él ya no vivía, es el hilo del que tiran hoy sus descendientes. De Pedro es antepasado seguro, y como la cadena que baja de él a Pablo Pascasio y a Francisco Azabarte Galindo está ya probada entera, es la raíz documentada de toda la familia: el primer hombre de la casa con nombre, aunque todavía sin un apellido escrito."
+     "x": "Su nombre, escrito ya con apellido en siete partidas, es el hilo del que tiran hoy sus descendientes. De Pedro es padre seguro, y como la cadena que baja de él a Pablo Pascasio y a Francisco Azabarte Galindo está probada entera, es la raíz documentada de toda la familia: el primer hombre de la casa con nombre, apellido y pueblo."
     }
    ],
-   "huella": "35f0bdca2dfcc88b6a86b144f26ea735726093d8d13baac2842d173d3addce1d",
-   "chars": 4568
+   "huella": "c51928ef1e974637a73c2d0b98f1f5313a7e31238432bbfaca10627179ffefad",
+   "chars": 4885
   },
   {
    "clave": "pj:P150",
@@ -7425,15 +7501,15 @@
     },
     {
      "k": "lede",
-     "x": "María Mateo Cantero fue la madre de Pedro y de María Azabarte, y había muerto antes de 1798. Su segundo apellido, que un cura se tomó el trabajo de escribir cuando ella ya no vivía, es una de las pistas más útiles de toda esta historia."
+     "x": "María Mateo Cantero fue la madre de Pedro Azabarte y de sus cinco hermanos. Era natural de Las Pedroñeras, hija de Antonio y de María de Ávila, y se enterró en enero de 1796, viuda ya de Francisco."
     },
     {
      "k": "p",
-     "x": "María era la mujer de Francisco. Los dos habían muerto cuando sus hijos Pedro y María se casaron, con cinco semanas de diferencia, en el invierno de 1798, y las dos bodas la nombran como difunta. La de Pedro la llama sencillamente María Mateo. Once años más tarde, al bautizar a su nieto Pablo Pascasio, otro cura le dio su nombre completo, María Mateo Cantero, y escribió que era natural de Belmonte, igual que su marido."
+     "x": "María era la mujer de Francisco Azabarte. Los papeles la llaman de cuatro maneras: María Cantero en la boda de su hijo Francisco, en 1775; María Mateos en el bautizo de una nieta y en su propio entierro; María Matheo en el de su hija Josefa, y María Mateo Cantero, con sus dos apellidos, en los bautizos de 1785, 1789 y 1809. Es siempre la misma mujer, porque en todos va junto a Francisco y a los mismos hijos."
     },
     {
      "k": "p",
-     "x": "Las bodas de sus hijos, en cambio, la dan por vecina y natural de Las Pedroñeras. Que fue vecina del pueblo es seguro; dónde nació, no tanto. Si el bautizo de 1809 acierta, María salió de Belmonte, una villa de castillo y colegiata a doce kilómetros al norte, para hacer su casa en Las Pedroñeras, y allí nació, al menos, su hijo Pedro."
+     "x": "Era de Las Pedroñeras. Lo dicen la boda de su hijo en 1775, su propio entierro, que la llama natural y vecina de la villa, y el de su hija Josefa, en 1798. Solo el bautizo de 1809 la hacía de Belmonte, junto a su marido, que sí lo era. Murió en enero de 1796. Pocos días antes había hecho testamento y codicilo ante el escribano del pueblo, Rafael de Mora; pidió un entierro llano con misa de cuerpo presente, misas por su alma y dos a San Cayetano, y dejó por herederos a sus seis hijos. La enterraron el día 13."
     },
     {
      "k": "p",
@@ -7441,15 +7517,15 @@
     },
     {
      "k": "p",
-     "x": "Que María fuera de la familia de aquel Cantero, y que por ese camino se hubieran unido su casa y la de los Zabarte, es solo una posibilidad. Cantero es apellido frecuente en La Mancha, y ningún papel la nombra en aquella familia. Los papeles de la capellanía, donde suelen figurar los parientes con derecho a disfrutarla, podrían decirlo algún día; y su boda, en Belmonte o en Las Pedroñeras, diría al menos de quién era hija."
+     "x": "Que María fuera de la familia de aquel Cantero, y que por ese camino se hubieran unido su casa y la de los Zabarte, es solo una posibilidad, y desde diciembre de 2026 algo más lejana. Cantero es apellido frecuente en La Mancha, ningún papel la nombra en aquella familia, y su entierro dice que su madre se llamaba María de Ávila, de modo que el Cantero no le venía de ella; quizá fuera el segundo apellido de su padre, Antonio. Los papeles de la capellanía, donde suelen figurar los parientes con derecho a disfrutarla, podrían decirlo algún día, y también su testamento."
     },
     {
      "k": "p",
-     "x": "De María no se conoce una sola fecha propia: ni su bautismo, ni su boda, ni su entierro. Queda de ella un nombre entero, escrito en 1809 cuando ya nadie lo necesitaba. Es la mujer más antigua de la rama de Pedro de la que se conocen dos apellidos, y es ese segundo apellido, Cantero, el que tiende hoy un hilo, todavía por probar, entre su casa y la de los Zabarte de Cañada Juncosa."
+     "x": "De María se conoce ya una fecha propia, la de su entierro, y los nombres de sus padres, Antonio y María de Ávila, que son los antepasados más antiguos de la familia de los que se sabe algo. Es la mujer más antigua de la rama de Pedro de la que se conocen dos apellidos, y su segundo apellido, Cantero, sigue tendiendo un hilo, todavía por probar, entre su casa y la de los Zabarte de Cañada Juncosa."
     }
    ],
-   "huella": "9325dbe178d01b28c675d437163c3d367b1a7a52dd2fca28abe5a972e4684039",
-   "chars": 2586
+   "huella": "46ddf95683799147e9d892e6a5aae1a761a837d7ecb7edb810f911a1c8f451e9",
+   "chars": 2874
   },
   {
    "clave": "pj:P154",
@@ -7474,15 +7550,15 @@
     },
     {
      "k": "p",
-     "x": "Conviene no confundirlo con otros. En pocas generaciones esta historia reúne varios hombres llamados Francisco: el padre de Pedro, al que un papel hace natural de Belmonte; este Francisco de Cardos; Francisco Navarro, el padre de la abuela Vicenta; y Francisco Azabarte Galindo, el marido de Vicenta. Era un nombre muy extendido, y en los libros de la parroquia cada uno se distingue solo por su mujer y por sus hijos."
+     "x": "Conviene no confundirlo con otros. En pocas generaciones esta historia reúne varios hombres llamados Francisco: el padre de Pedro, natural de Belmonte; este Francisco de Cardos; Francisco Navarro, el padre de la abuela Vicenta; y Francisco Azabarte Galindo, el marido de Vicenta. Era un nombre muy extendido, y en los libros de la parroquia cada uno se distingue solo por su mujer y por sus hijos."
     },
     {
      "k": "p",
      "x": "Pablo Pascasio es el padre de Francisco Azabarte Galindo, y por eso este Francisco es antepasado directo de toda la familia, cinco generaciones por encima de Emiliano. De su vida no queda más que su nombre al pie de la partida de un nieto; y de ese renglón, con el de su mujer, cuelga toda una rama de la familia."
     }
    ],
-   "huella": "afc05aa8a95b2b078a38e5c1509a05b089f268a8fcdd4b442171b9fc0e329126",
-   "chars": 1778
+   "huella": "b40fbc6d27860b9ea6e790f08f7d4a039d16bb7a1964d6e167e9798e0af54b42",
+   "chars": 1757
   },
   {
    "clave": "pj:P155",
