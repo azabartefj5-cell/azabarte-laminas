@@ -24,7 +24,25 @@ printf '%s' 'sk-ant-...' > ~/.config/anthropic/claude-code.key
 chmod 600 ~/.config/anthropic/claude-code.key
 ```
 
-Y pon los lanzadores en el PATH:
+### Windows (PowerShell)
+
+Usa los `.ps1`: `claude-sub.ps1`, `claude-api.ps1`, `check-credits.ps1`.
+Si PowerShell se niega a ejecutarlos:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+La key va en `%USERPROFILE%\.config\anthropic\claude-code.key`:
+
+```powershell
+New-Item -ItemType Directory -Force -Path "$HOME\.config\anthropic"
+Set-Content -NoNewline -Path "$HOME\.config\anthropic\claude-code.key" -Value 'sk-ant-...'
+```
+
+### macOS / Linux / WSL / Git Bash
+
+Pon los lanzadores en el PATH:
 
 ```bash
 ln -s "$PWD/tools/claude-billing/claude-sub" ~/.local/bin/claude-sub
