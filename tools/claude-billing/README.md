@@ -9,7 +9,21 @@ pisan y puedes alternar sin volver a hacer login.
 > Estos scripts sólo sirven para Claude Code **local** (CLI).
 > Claude Code en la web (claude.ai/code) siempre va contra la suscripción.
 
-## Instalación
+## Instalación en un comando
+
+```powershell
+.\tools\claude-billing\bootstrap.ps1
+```
+
+```bash
+./tools/claude-billing/bootstrap.sh
+```
+
+Comprueba Node, instala Claude Code, te pide la API key (oculta, no queda en el
+historial del shell) y comprueba el saldo. **Nunca pegues la key en un chat ni
+la guardes en el repo**: si se expone, anúlala en la Console y crea otra.
+
+## Instalación manual
 
 ```bash
 npm install -g @anthropic-ai/claude-code
