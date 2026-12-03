@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Lanza Claude Code facturando contra los CREDITOS DE API de la Console.
+# La key se lee de un fichero fuera del repo (nunca se commitea).
+set -euo pipefail
+
+KEY_FILE="${ANTHROPIC_KEY_FILE:-$HOME/.config/anthropic/claude-code.key}"
+
+if [[ -z "${ANTHROPIC_API_KEY:-}" ]]; then
+  if [[ ! -r "$KEY_FILE" ]]; then
+    cat >&2 <<MSG
+[claude-api] No encuentro la API key.
+  Crea una en https://platform.claude.com/settings/keys y guardala asi:
+
+    mkdir -p "$(dirname "$KEY_FILE")"
+    printf '%s' 'sk-ant-...' > "$KEY_FILE"
+    chmod 600 "$KEY_FILE"
+
+  O exporta ANTHROPIC_API_KEY antes de llamar a este script.
+MSG
+    exit 1
+  fi
+  ANTHROPIC_API_KEY="$(tr -d '[:space:]' < "$KEY_FILE")"
+fi
+export ANTHROPIC_API_KEY
+
+export CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR_API:-$HOME/.claude-api}"
+mkdir -p "$CLAUDE_CONFIG_DIR"
+
+echo "[claude-api] modo API  ·  key ...${ANTHROPIC_API_KEY: -6}  ·  config: $CLAUDE_CONFIG_DIR" >&2
+echo "[claude-api] dentro, comprueba con /status y vigila el gasto con /cost" >&2
+exec claude "$@"
