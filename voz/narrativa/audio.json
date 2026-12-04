@@ -1,6 +1,6 @@
 {
  "esquema": "4.6",
- "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@5e3d7a1f7e82611986794919004363f098e2a35f/voz/narrativa",
+ "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa",
  "voz": {
   "motor": "Google Gemini TTS",
   "modelo": "gemini-3.8-flash-tts",
@@ -1005,23 +1005,23 @@
   },
   "pj:P099": {
    "src": "mp3/pj-P099.mp3",
-   "huella": "c13c702ac1615c9254e4c7e0ca80a2df92e00d58c157b035fe840cfc82058226",
+   "huella": "63552ef7462533f6f0fcdb2f5c673ee2a4e736fe2dbfc152f4a206c3f4082db0",
    "marcas": [
     0.35,
-    5.01,
-    25.57,
-    76.78,
-    137.16,
-    189.3,
-    251.74,
-    335.23
+    3.98,
+    32.38,
+    101.42,
+    165.19,
+    212.74,
+    282.4,
+    376.57
    ],
-   "dur": 361.33,
-   "bytes": 2891576,
+   "dur": 400.33,
+   "bytes": 3203576,
    "titulo": "Pedro",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-14T13:46:25Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@e2cde3d75fbb3a97e45700f32e5ddf07a4c4d3ce/voz/narrativa"
+   "generado": "2026-12-04T19:05:41Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa"
   },
   "pj:P140": {
    "src": "mp3/pj-P140.mp3",
@@ -1202,22 +1202,23 @@
   },
   "pj:P109": {
    "src": "mp3/pj-P109.mp3",
-   "huella": "e9a3400c870833e8856d277d257620f0637d028b2267458dd5ce757d1e68e62c",
+   "huella": "6f4ce94a2a016d70b9ac76e795663080e9edc2504514d82a1852f792762a89f8",
    "marcas": [
     0.35,
-    3.51,
-    25.05,
-    90.65,
-    127.46,
-    167.76,
-    202.62
+    4.02,
+    25.37,
+    89.06,
+    123.69,
+    161.2,
+    192.67,
+    231.81
    ],
-   "dur": 241.86,
-   "bytes": 1935802,
+   "dur": 268.61,
+   "bytes": 2149882,
    "titulo": "Isidora",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-15T11:34:28Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@71bc4e6e51c77ab6a720c378f61d74488ec67e58/voz/narrativa"
+   "generado": "2026-12-04T19:07:58Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa"
   },
   "pj:P089": {
    "src": "mp3/pj-P089.mp3",
@@ -2539,43 +2540,43 @@
   },
   "pj:P149": {
    "src": "mp3/pj-P149.mp3",
-   "huella": "35f0bdca2dfcc88b6a86b144f26ea735726093d8d13baac2842d173d3addce1d",
+   "huella": "c51928ef1e974637a73c2d0b98f1f5313a7e31238432bbfaca10627179ffefad",
    "marcas": [
     0.35,
-    2.93,
-    30.33,
-    63.07,
-    100.87,
-    160.31,
-    229.12,
-    304.46,
-    373.85
+    3.01,
+    26.16,
+    85.23,
+    139.11,
+    218.51,
+    277.66,
+    348.75,
+    418.28
    ],
-   "dur": 402.84,
-   "bytes": 3223756,
+   "dur": 444.98,
+   "bytes": 3560716,
    "titulo": "Francisco, padre de Pedro",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-16T07:11:22Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@0f6491440109914e4153840f6f4a5ddcbff2f9d1/voz/narrativa"
+   "generado": "2026-12-04T19:11:10Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa"
   },
   "pj:P150": {
    "src": "mp3/pj-P150.mp3",
-   "huella": "9325dbe178d01b28c675d437163c3d367b1a7a52dd2fca28abe5a972e4684039",
+   "huella": "46ddf95683799147e9d892e6a5aae1a761a837d7ecb7edb810f911a1c8f451e9",
    "marcas": [
     0.35,
-    5.49,
-    26.63,
-    61.01,
-    85.8,
-    152.96,
-    185.71
+    3.25,
+    20.61,
+    57.68,
+    102.46,
+    171.25,
+    214.47
    ],
-   "dur": 225.38,
-   "bytes": 1803916,
+   "dur": 252.34,
+   "bytes": 2019724,
    "titulo": "María Mateo",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-06T09:14:48Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@684ff88ab756cc53205558cf7ff4ad73eddf3c45/voz/narrativa"
+   "generado": "2026-12-04T19:13:38Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa"
   },
   "pj:P154": {
    "src": "mp3/pj-P154.mp3",
