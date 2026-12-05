@@ -1,6 +1,6 @@
 {
  "esquema": "4.6",
- "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa",
+ "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@4b2dc7b8e540e592c5fd8359b379813f95198718/voz/narrativa",
  "voz": {
   "motor": "Google Gemini TTS",
   "modelo": "gemini-3.8-flash-tts",
@@ -2580,21 +2580,21 @@
   },
   "pj:P154": {
    "src": "mp3/pj-P154.mp3",
-   "huella": "afc05aa8a95b2b078a38e5c1509a05b089f268a8fcdd4b442171b9fc0e329126",
+   "huella": "b40fbc6d27860b9ea6e790f08f7d4a039d16bb7a1964d6e167e9798e0af54b42",
    "marcas": [
     0.35,
-    4.69,
-    23.13,
-    75.74,
-    97.72,
-    133.22
+    4.92,
+    22.66,
+    75.27,
+    98.29,
+    131.91
    ],
-   "dur": 156.43,
-   "bytes": 1252294,
+   "dur": 157.37,
+   "bytes": 1259974,
    "titulo": "Francisco de Cardos",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-16T07:12:15Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@0f6491440109914e4153840f6f4a5ddcbff2f9d1/voz/narrativa"
+   "generado": "2026-12-05T02:28:18Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@4b2dc7b8e540e592c5fd8359b379813f95198718/voz/narrativa"
   },
   "pj:P155": {
    "src": "mp3/pj-P155.mp3",
