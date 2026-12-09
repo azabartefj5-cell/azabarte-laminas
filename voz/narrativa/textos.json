@@ -1,8 +1,8 @@
 {
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
- "total_pistas": 95,
- "total_caracteres": 584717,
+ "total_pistas": 96,
+ "total_caracteres": 586401,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -7444,6 +7444,35 @@
    ],
    "huella": "cdc2dc65b0de9296616beae5df8883e9d25082a22ef7a8f637211dc2a5e0c82a",
    "chars": 1242
+  },
+  {
+   "clave": "bio:P243",
+   "titulo": "Francisco el mayor, abuelo de Pedro",
+   "tipo": "pj",
+   "bloques": [
+    {
+     "k": "nombre",
+     "x": "Francisco Zabarte"
+    },
+    {
+     "k": "lede",
+     "x": "El abuelo de Pedro Azabarte y el primero de la familia de quien se sabe el nombre por los papeles. Vecino de Belmonte y casado con María Parrilla, llevó a bautizar a cuatro hijos a la colegiata de San Bartolomé: Francisco, en julio de 1728, el padre de Pedro; Antonio, en 1731; Antonia, en 1737, y María Antonia, en 1740."
+    },
+    {
+     "k": "p",
+     "x": "Cada cura escribió el apellido a su manera: Zabarte en 1728 y en 1737, Zavate en 1731, Azavate en 1740 y Azabate en 1751 y en 1764. La A del principio aparece por primera vez en 1740, puesta por el mismo cura que tres años antes había escrito Zabarte. La forma de hoy, con la A y con la r, no llegó a escribirse en Belmonte: vino después, con los curas de Las Pedroñeras."
+    },
+    {
+     "k": "p",
+     "x": "En agosto de 1751 su hijo Francisco se casó en la colegiata con María Mathea Cantero, de Las Pedroñeras. La última vez que aparece su nombre es en diciembre de 1764, en el bautizo de su nieta Antonia Victoria: el cura lo llama «Francisco Azabate mayor», para no confundirlo con su hijo, «el menor», y escribe que él y María Parrilla eran naturales y vecinos de la villa. No se sabe si vivía entonces ni cuándo murió."
+    },
+    {
+     "k": "p",
+     "x": "Cinco partidas lo hacen natural de Belmonte, pero en los bautismos de la villa de 1669 a 1714, los años en que tuvo que nacer, nadie lleva el apellido. Puede que naciera allí y que su partida esté escrita de un modo que no se ha reconocido; puede también que llegara de fuera, del norte, como se contaba en la familia, o de la casa de los Zabarte de Cañada Juncosa, a menos de cuarenta kilómetros. Lo dirá su boda con María Parrilla, celebrada antes de julio de 1728, porque las partidas de boda suelen decir de dónde era cada novio y quiénes eran sus padres."
+    }
+   ],
+   "huella": "b8859dbc8070144bc5ba935214cfda4ec113e4dfecc647cfa435056687e0fd4b",
+   "chars": 1684
   },
   {
    "clave": "pj:P149",
