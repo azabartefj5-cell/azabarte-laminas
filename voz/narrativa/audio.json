@@ -1,6 +1,6 @@
 {
  "esquema": "4.6",
- "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@0c7d49f9483120bd4b751c8012254a8de28bfc16/voz/narrativa",
+ "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@e632dc3d1525c78b7b5af4283e8fb98d07d82e3f/voz/narrativa",
  "voz": {
   "motor": "Google Gemini TTS",
   "modelo": "gemini-3.8-flash-tts",
@@ -1008,23 +1008,23 @@
   },
   "pj:P099": {
    "src": "mp3/pj-P099.mp3",
-   "huella": "63552ef7462533f6f0fcdb2f5c673ee2a4e736fe2dbfc152f4a206c3f4082db0",
+   "huella": "8c54b32732bcfc9278a9bd61f28458156c880f775afef627cf671afa6269ce71",
    "marcas": [
     0.35,
-    3.98,
-    32.38,
-    101.42,
-    165.19,
-    212.74,
-    282.4,
-    376.57
+    2.72,
+    33.46,
+    124.29,
+    186.22,
+    235.32,
+    304.97,
+    391.36
    ],
-   "dur": 400.33,
-   "bytes": 3203576,
+   "dur": 415.78,
+   "bytes": 3327224,
    "titulo": "Pedro",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-12-04T19:05:41Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@8f856e56acff7d081487bf1473a72d7cd0dd5490/voz/narrativa"
+   "generado": "2026-12-11T23:38:23Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@e632dc3d1525c78b7b5af4283e8fb98d07d82e3f/voz/narrativa"
   },
   "pj:P140": {
    "src": "mp3/pj-P140.mp3",
