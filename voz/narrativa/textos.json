@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 586401,
+ "total_caracteres": 586487,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -4870,6 +4870,10 @@
      "x": "Suya es también, según se recuerda en casa, la piedra clara que todavía cubre a sus padres, sacada de la cueva de las canteras y labrada con sus manos, como se ha contado."
     },
     {
+     "k": "pie",
+     "x": "Venus · Venus ya mayor: el mismo retrato que guarda la familia, restaurado y en color."
+    },
+    {
      "k": "h",
      "x": "Un nombre que no estaba en el santoral"
     },
@@ -5074,8 +5078,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "bb2a5bb544446f466f1067f4ff95f71cc192e7f3ca29c668b3200f523873a024",
-   "chars": 20890
+   "huella": "cd5cadcd10c89eca1d62b559484e6bb23c47fedc2c1c3e5ecf4bb22369972172",
+   "chars": 20976
   },
   {
    "clave": "lib:guerra",
