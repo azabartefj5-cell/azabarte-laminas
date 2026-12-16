@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 586487,
+ "total_caracteres": 589339,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -300,7 +300,7 @@
     },
     {
      "k": "p",
-     "x": "Es la pista más cercana a casa, y ha dado ya ocho papeles. En los libros de la colegiata de Belmonte están el bautizo de Francisco, nacido el 9 de julio de 1728, hijo de Francisco Zabarte y de María Parrilla, naturales y vecinos de la villa; los de tres hermanos suyos, de 1731 a 1740; su boda con María Mathea Cantero, el 22 de agosto de 1751, y los bautizos de tres de sus hijos, de 1753 a 1764. La familia vivió, pues, en Belmonte desde antes de 1728 hasta finales de 1764, y pasó después a Las Pedroñeras, el pueblo de la madre. Si el primer Zabarte nació en Belmonte o llegó de fuera es ahora la pregunta: en los bautismos de la villa anteriores a 1714 no se ha encontrado a nadie del apellido."
+     "x": "Es la pista más cercana a casa, y ha dado ya nueve papeles. En los libros de la colegiata de Belmonte están la boda de Francisco Zabarte y María Parrilla, el 24 de agosto de 1727; el bautizo de su hijo Francisco, nacido el 9 de julio de 1728; los de tres hermanos suyos, de 1731 a 1740; su boda con María Mathea Cantero, el 22 de agosto de 1751, y los bautizos de tres de sus hijos, de 1753 a 1764. La familia vivió, pues, en Belmonte desde antes de 1727 hasta finales de 1764, y pasó después a Las Pedroñeras, el pueblo de la madre. La boda de 1727 sube además otra generación: el novio era hijo de Cristóbal Zavarte, ya difunto, y de María Castillo, y la partida dice de ellos que eran vecinos de Belmonte, no que fueran naturales. Como en los bautismos de la villa no aparece ningún Cristóbal del apellido, lo más probable es que la familia llegara de fuera, y de dónde es ahora la pregunta."
     },
     {
      "k": "h",
@@ -323,8 +323,8 @@
      "x": "La otra mitad de la historia transcurre en Álava y Gipuzkoa: la aldea de Ondategi con su iglesia de San Lorenzo y su lavadero, una casa-torre del tipo que poblaba los valles alaveses, y Vitoria, la ciudad del archivo donde se guardan los libros. Están dibujados con el mismo estilo, para que las dos orillas de la historia se parezcan, y se cuentan despacio en los dos capítulos dedicados a Álava."
     }
    ],
-   "huella": "05bd676e3c36092b02326f8d5311c9a3a28da6478b0709630e5bb642b1691956",
-   "chars": 12068
+   "huella": "c4631672ba980eef99e81fa198536408b1054a78342f5ad188cc8ae7e7c01bb7",
+   "chars": 12263
   },
   {
    "clave": "cap:hipotesis",
@@ -671,7 +671,7 @@
     },
     {
      "k": "cl",
-     "x": "Belmonte y Las Pedroñeras: Francisco Azabarte, el padre de Pedro, era natural de Belmonte, a doce kilómetros, y su mujer, María Mateo Cantero, del propio pueblo. Lo repiten siete partidas de 1775 a 1798, que deshacen la duda que dejaban las bodas de 1798 y el bautizo de 1809. Él había nacido en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla; allí se casaron en 1751 y allí vivieron hasta 1764 por lo menos."
+     "x": "Belmonte y Las Pedroñeras: Francisco Azabarte, el padre de Pedro, era natural de Belmonte, a doce kilómetros, y su mujer, María Mateo Cantero, del propio pueblo. Lo repiten siete partidas de 1775 a 1798, que deshacen la duda que dejaban las bodas de 1798 y el bautizo de 1809. Él había nacido en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla, que se habían casado en la colegiata un año antes; allí se casó él en 1751 y allí vivieron hasta 1764 por lo menos."
     },
     {
      "k": "cl",
@@ -775,7 +775,7 @@
     },
     {
      "k": "p",
-     "x": "Queda la pregunta de siempre, una generación más arriba. Las partidas hacen natural de Belmonte a Francisco Zabarte, el abuelo de Pedro, pero en la relación de los bautizados con el apellido que se ha hecho en el archivo de aquella parroquia no aparece nadie entre 1669 y 1714. O nació allí y su bautizo se escribió con una forma del apellido que no se ha reconocido, y entonces la familia estaba en Belmonte desde el siglo diecisiete, o llegó de fuera: de la familia Zabarte de Cañada Juncosa, que tiene su propio capítulo, o derecho del norte. Lo dirá su boda con María Parrilla, celebrada hacia 1712-1728."
+     "x": "Queda la pregunta de siempre, ahora dos generaciones más arriba. La boda de los abuelos de Pedro, celebrada en Belmonte en 1727, dice que el novio, Francisco Zabarte, era hijo de Cristóbal Zavarte, ya difunto, y de María Castillo, y que eran vecinos de la villa; no dice que fueran naturales de ella. En los bautismos de aquella parroquia no aparece ningún Cristóbal del apellido entre 1624 y 1787, ni nadie del apellido antes de 1714. Lo más probable es que Cristóbal llegara a Belmonte de fuera: de la familia Zabarte de Cañada Juncosa, que tiene su propio capítulo, o derecho del norte. Lo pueden decir su entierro en Belmonte, anterior a 1727, y el bautismo de su hijo Francisco, que hay que buscar en otro pueblo."
     },
     {
      "k": "h",
@@ -858,8 +858,8 @@
      "x": "Al mirarlos juntos se ve lo que esta historia tiene resuelto y lo que no. El apellido hizo muy pronto el viaje del norte a Cuenca, hacia 1535, y en el siglo dieciocho había Zabarte a pocas leguas de Las Pedroñeras. Lo que ningún papel ha cruzado todavía son los tramos que unen a unos Zabarte con otros y a todos ellos con la casa de Francisco, el padre de Pedro. En la línea, esos tramos se ven vacíos: es el hueco que queda por llenar."
     }
    ],
-   "huella": "addbd324c39288cd50c49f22a110dd4f0aa431db653301c75ecb0b7a0909ae7b",
-   "chars": 17746
+   "huella": "3d40bf95067b9cf213c4087e67423eb291b21d59393dcbf01238cea5955e2423",
+   "chars": 17907
   },
   {
    "clave": "cap:alava",
@@ -2353,7 +2353,7 @@
     },
     {
      "k": "p",
-     "x": "También hay razones para no dar el paso, y desde diciembre de 2026 pesan más. Francisco no fue hijo de Antonio Zabarte y Ana Villalba: nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla. Si las dos casas eran una, el parentesco hay que buscarlo una generación más arriba, en aquel Francisco Zabarte, que era de la edad de Antonio y pudo ser su hermano o su primo. Pero las partidas de Belmonte no lo tratan como forastero: cinco, de 1731 a 1764, lo hacen natural y vecino de la villa, y la de 1764 distingue con cuidado a los abuelos de Belmonte de los de Las Pedroñeras. Solo deja la puerta abierta que en los bautismos de Belmonte anteriores a 1714 no se haya encontrado a nadie del apellido. Ningún papel lo une a Cañada Juncosa. La mujer de Francisco era de Las Pedroñeras, hija de Antonio Mateo Cantero y de María de Ávila: el Cantero le venía de su padre, y Cantero es un apellido corriente en La Mancha. Lo es también Parrilla, que se repite tres veces alrededor del apellido, en la madre de Francisco, en la mujer de Antonio Zabarte y en la primera mujer de Pedro, sin que eso pruebe nada: eran tres mujeres distintas. El reparo de la letra, en cambio, ha desaparecido: en Cañada Juncosa nadie escribió nunca la A, pero en Belmonte la familia tampoco la llevó hasta 1740."
+     "x": "También hay razones para no dar el paso. Francisco no fue hijo de Antonio Zabarte y Ana Villalba: nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla. Si las dos casas eran una, el parentesco hay que buscarlo una generación más arriba, en aquel Francisco Zabarte, que era de la edad de Antonio y pudo ser su hermano o su primo. Su boda, en Belmonte en 1727, dice que era hijo de Cristóbal Zavarte, ya difunto, y de María Castillo, y los llama vecinos de la villa, no naturales; en los bautismos de Belmonte no aparece ningún Cristóbal del apellido. Es probable, pues, que la familia llegara de fuera, pero ningún papel la une a Cañada Juncosa, donde no se conoce ningún Cristóbal. La mujer de Francisco era de Las Pedroñeras, hija de Antonio Mateo Cantero y de María de Ávila: el Cantero le venía de su padre, y Cantero es un apellido corriente en La Mancha. Lo es también Parrilla, que se repite tres veces alrededor del apellido, en la madre de Francisco, en la mujer de Antonio Zabarte y en la primera mujer de Pedro, sin que eso pruebe nada: eran tres mujeres distintas. El reparo de la letra, en cambio, ha desaparecido: en Cañada Juncosa nadie escribió nunca la A, pero en Belmonte la familia tampoco la llevó hasta 1740."
     },
     {
      "k": "p",
@@ -2364,8 +2364,8 @@
      "x": "Un Cantero a cada lado no hace un parentesco, pero dice dónde hay que buscarlo."
     }
    ],
-   "huella": "87ba0ee2068367b08eb6b4bc10295dc86d1997ce8c0e82895e3e134b0347b059",
-   "chars": 10829
+   "huella": "3bcab0e5db93d3c1f5d412f4d472d5df27ea177ec1ddd898b64a69ca02534c11",
+   "chars": 10776
   },
   {
    "clave": "cap:camino",
@@ -2454,7 +2454,7 @@
     },
     {
      "k": "p",
-     "x": "El último tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y también el que más importa. Del padre de Pedro, Francisco Azabarte, se sabe ya bastante: que nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla, que se casó allí en 1751 con María Mateo Cantero, de Las Pedroñeras, que tuvieron al menos siete hijos y que murió antes de enero de 1796. Su padre es ahora el eslabón que falta: las partidas lo dan por natural de Belmonte, pero en los bautismos de la villa anteriores a 1714 no se ha encontrado a nadie del apellido. Entre la familia de Belmonte y los Zabarte de Cañada Juncosa no hay ninguna persona en común, pero sí un apellido, una comarca, unas fechas y un Cantero a cada lado, como se contó en el capítulo anterior."
+     "x": "El último tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y también el que más importa. Del padre de Pedro, Francisco Azabarte, se sabe ya bastante: que nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla, que se casó allí en 1751 con María Mateo Cantero, de Las Pedroñeras, que tuvieron al menos siete hijos y que murió antes de enero de 1796. Sus padres se casaron en la colegiata en 1727, y su abuelo, Cristóbal Zavarte, había muerto ya. Cristóbal es ahora el eslabón que falta: la boda llama a la familia vecina de Belmonte, no natural, y en los bautismos de la villa no aparece ningún Cristóbal del apellido. Entre la familia de Belmonte y los Zabarte de Cañada Juncosa no hay ninguna persona en común, pero sí un apellido, una comarca, unas fechas y un Cantero a cada lado, como se contó en el capítulo anterior."
     },
     {
      "k": "p",
@@ -2517,8 +2517,8 @@
      "x": "Quinientos años después el caserío sigue en su sitio, y la calle Fray Luis de León también. Entre uno y otra quedan dos tramos sin papel, y cada documento que llegue puede andar uno de ellos o demostrar que el camino era otro."
     }
    ],
-   "huella": "6223146eea5db29b7c04986ceec9375c62b78c7b74b749c647bf4ce92fe6d2ea",
-   "chars": 11340
+   "huella": "769f53dca85cd5c8da88bd077a1153957cafb78061262b167b56ac7d265795cc",
+   "chars": 11430
   },
   {
    "clave": "cap:marcharon",
@@ -2692,7 +2692,7 @@
     },
     {
      "k": "cl",
-     "x": "La pregunta mayor es de dónde era Francisco Zabarte, el abuelo de Pedro, y si era de los Zabarte que vivieron en la comarca en los siglos dieciséis y dieciocho."
+     "x": "La pregunta mayor es de dónde llegó a Belmonte Cristóbal Zavarte, el bisabuelo de Pedro, y si era de los Zabarte que vivieron en la comarca en los siglos dieciséis y dieciocho."
     },
     {
      "k": "cl",
@@ -2712,7 +2712,7 @@
     },
     {
      "k": "p",
-     "x": "La pregunta mayor es de dónde venía Francisco Zabarte, el abuelo de Pedro. Su hijo Francisco, el padre de Pedro, nació en Belmonte en 1728, se casó allí con María Mateo Cantero en 1751 y murió antes de enero de 1796; los papeles escriben su apellido Zabarte, Azavate, Azabate, Azabarte o Azavarte. Cinco partidas de Belmonte hacen a su padre y a su madre, María Parrilla, naturales y vecinos de la villa, pero en los bautismos de Belmonte anteriores a 1714 no se ha encontrado a nadie del apellido. La boda de los dos, celebrada hacia 1712-1728, dirá de dónde era él y quiénes fueron sus padres."
+     "x": "La pregunta mayor es de dónde llegó la familia a Belmonte. Francisco, el padre de Pedro, nació allí en 1728, se casó allí con María Mateo Cantero en 1751 y murió antes de enero de 1796; los papeles escriben su apellido Zabarte, Azavate, Azabate, Azabarte o Azavarte. Sus padres, Francisco Zabarte y María Parrilla, se casaron en la colegiata el 24 de agosto de 1727, y la partida nombra al padre del novio, Cristóbal Zavarte, ya difunto, y a su madre, María Castillo, vecinos de la villa. No dice que fueran naturales de ella, y en los bautismos de Belmonte no aparece ningún Cristóbal del apellido. Su entierro, anterior a esa boda, puede decir de dónde era, y el bautismo de su hijo Francisco hay que buscarlo fuera de Belmonte, quizá en El Cañavate, donde bautizaba entonces la aldea de Cañada Juncosa."
     },
     {
      "k": "p",
@@ -2835,8 +2835,8 @@
      "x": "A los más pequeños de la casa se les puede proponer un juego: preguntar a sus abuelos cómo se llamaban los abuelos de ellos, y apuntarlo en un papel con la fecha. Preguntas como esa, hechas a tiempo, son las que pusieron en marcha esta historia."
     }
    ],
-   "huella": "36305e9ab09cf4ff1971ec0972a56c4c2f83530c79ac66bb4e8578f39f3fc7a7",
-   "chars": 12266
+   "huella": "2ac77864ec3986ebcdc2f6757944412422cc528713d509c1fb51838a7f7f7d72",
+   "chars": 12492
   },
   {
    "clave": "cap:glosario",
@@ -3558,7 +3558,7 @@
     },
     {
      "k": "p",
-     "x": "También hay razones para no dar el paso. Francisco no fue hijo de Antonio Zabarte y Ana Villalba: nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla. Si las dos casas eran una, el parentesco está una generación más arriba: aquel Francisco Zabarte, de la edad de Antonio, pudo ser su hermano o su primo. Pero las partidas de Belmonte no lo tratan como forastero, sino como natural y vecino de la villa, y solo deja la puerta abierta que en los bautismos de Belmonte anteriores a 1714 no se haya encontrado a nadie del apellido. Ningún papel lo une a Cañada Juncosa. La mujer de Francisco era de Las Pedroñeras, y el Cantero le venía de su padre, Antonio Mateo Cantero. Cantero es un apellido corriente en La Mancha, y también lo es Parrilla, que se repite tres veces alrededor del apellido, en la madre de Francisco, en la mujer de Antonio Zabarte y en la primera mujer de Pedro, sin probar nada: eran tres mujeres distintas. En la aldea nadie escribió la A; en Belmonte, la familia tampoco la llevó hasta 1740."
+     "x": "También hay razones para no dar el paso. Francisco no fue hijo de Antonio Zabarte y Ana Villalba: nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla. Si las dos casas eran una, el parentesco hay que buscarlo una generación más arriba, en aquel Francisco Zabarte, que era de la edad de Antonio y pudo ser su hermano o su primo. Su boda, en Belmonte en 1727, dice que era hijo de Cristóbal Zavarte, ya difunto, y de María Castillo, y los llama vecinos de la villa, no naturales; en los bautismos de Belmonte no aparece ningún Cristóbal del apellido. Es probable, pues, que la familia llegara de fuera, pero ningún papel la une a Cañada Juncosa, donde no se conoce ningún Cristóbal. La mujer de Francisco era de Las Pedroñeras, y el Cantero le venía de su padre, Antonio Mateo Cantero. Cantero es un apellido corriente en La Mancha, y también lo es Parrilla, que se repite tres veces alrededor del apellido, en la madre de Francisco, en la mujer de Antonio Zabarte y en la primera mujer de Pedro, sin probar nada: eran tres mujeres distintas. En la aldea nadie escribió la A; en Belmonte, la familia tampoco la llevó hasta 1740."
     },
     {
      "k": "pull",
@@ -3573,8 +3573,8 @@
      "x": "Rodrigo firmó su «Zabarte y Cantero» en 1797. Pocos meses después, en enero de 1798, a treinta y ocho kilómetros de su aldea, un cura de Las Pedroñeras escribió en el libro de matrimonios un apellido casi igual al suyo, con una letra más. Antes de entrar en aquella iglesia conviene mirar el camino entero, y el trozo que todavía no se puede andar."
     }
    ],
-   "huella": "19228ed3da9a8a4f56d640e5a5b1db03ada2864ec485ccfc9fe7c94233ebc6f3",
-   "chars": 12373
+   "huella": "44e2f1fcab1e002b02936c1170c947723b7b382902d554c794405ac49098b2e4",
+   "chars": 12488
   },
   {
    "clave": "lib:puente",
@@ -3627,7 +3627,7 @@
     },
     {
      "k": "p",
-     "x": "El tercer tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y el que más importa. Del padre de Pedro, Francisco Azabarte, se sabe ya bastante: que nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla, que se casó allí en 1751 con María Mateo Cantero, de Las Pedroñeras, que tuvieron al menos siete hijos y que murió antes de enero de 1796. Su padre es ahora el eslabón que falta: las partidas lo dan por natural de Belmonte, pero en los bautismos de la villa anteriores a 1714 no se ha encontrado a nadie del apellido. Entre la familia de Belmonte y los Zabarte de Cañada Juncosa no hay ninguna persona en común. Hay un apellido, una comarca, unas fechas y un Cantero a cada lado."
+     "x": "El tercer tramo es el más corto en el mapa, apenas treinta y ocho kilómetros, y el que más importa. Del padre de Pedro, Francisco Azabarte, se sabe ya bastante: que nació en Belmonte en 1728, hijo de Francisco Zabarte y de María Parrilla, que se casó allí en 1751 con María Mateo Cantero, de Las Pedroñeras, que tuvieron al menos siete hijos y que murió antes de enero de 1796. Sus padres se casaron en la colegiata en 1727, y su abuelo, Cristóbal Zavarte, había muerto ya. Cristóbal es ahora el eslabón que falta: la boda llama a la familia vecina de Belmonte, no natural, y en los bautismos de la villa no aparece ningún Cristóbal del apellido. Entre la familia de Belmonte y los Zabarte de Cañada Juncosa no hay ninguna persona en común. Hay un apellido, una comarca, unas fechas y un Cantero a cada lado."
     },
     {
      "k": "pull",
@@ -3694,8 +3694,8 @@
      "x": "Con el mapa a la vista y el trozo sin papel bien señalado, la historia puede por fin llegar a Las Pedroñeras. Allí, en la iglesia de la Asunción, en enero de 1798, con la parroquia sin cura propio, un teniente de cura iba a casar a un hombre llamado Pedro, y la A iba a quedar escrita desde el primer día."
     }
    ],
-   "huella": "1c44a55fa0a33ba94beb3dbee3a8021ae7f72fe30e6c835edbe25ce5760154b4",
-   "chars": 8327
+   "huella": "6a67aee290bae2d3f70e1b6c51895dcce05698f135b3043cf3777bb71213c714",
+   "chars": 8417
   },
   {
    "clave": "lib:boda",
@@ -3953,7 +3953,7 @@
     },
     {
      "k": "p",
-     "x": "Lo que falta está ahora una generación más arriba. Las partidas hacen natural de Belmonte a Francisco Zabarte, el abuelo de Pedro, pero en los bautismos de la villa anteriores a 1714 no se ha encontrado a nadie del apellido. O nació allí, con una forma del apellido que no se ha reconocido, y la familia estaba en Belmonte desde el siglo diecisiete, o llegó de fuera. A pocas leguas vivía entonces la familia Zabarte de Cañada Juncosa, y entre las dos casas se repite un apellido, Cantero, pero nada las une todavía en un papel. La boda de Francisco Zabarte y María Parrilla, de hacia 1712-1728, puede decir de qué pueblo era."
+     "x": "Lo que falta está ahora dos generaciones más arriba. Francisco Zabarte y María Parrilla, los abuelos de Pedro, se casaron en la colegiata de Belmonte el 24 de agosto de 1727, y la partida nombra al padre del novio, Cristóbal Zavarte, ya difunto, y a su madre, María Castillo. Los llama vecinos de la villa, no naturales, y en los bautismos de Belmonte no aparece ningún Cristóbal del apellido: lo más probable es que llegara de fuera. A pocas leguas vivía entonces la familia Zabarte de Cañada Juncosa, y entre las dos casas se repite un apellido, Cantero, pero nada las une todavía en un papel. El entierro de Cristóbal puede decir de qué pueblo era."
     },
     {
      "k": "h",
@@ -4060,8 +4060,8 @@
      "x": "En aquel pueblo de jornaleros había crecido, entretanto, Francisco, el hijo de Pablo y de María. Y en el mismo pueblo, casi de su misma edad, se había criado una muchacha de la casa de los Navarro. Su madre llevaba un apellido que la familia creyó siempre venido de Valencia: Fides."
     }
    ],
-   "huella": "7356a965ae52fe56fab2ed78052355c593e15a1075c73fc06a38879234ab6764",
-   "chars": 13967
+   "huella": "ae9b3c06f1893d7bd43f3d4cc0e04069ba4d18de144f61b3e5ea0d8e75943229",
+   "chars": 13992
   },
   {
    "clave": "lib:fides",
@@ -5610,15 +5610,35 @@
     },
     {
      "k": "p",
-     "x": "Queda una pregunta, y ahora es más fina. Cinco partidas hacen al abuelo de Pedro natural de Belmonte, pero en los bautismos de la villa entre 1669 y 1714 no aparece nadie del apellido. O nació allí con una forma del apellido que no se reconoció, y la familia estaba en Belmonte desde el siglo diecisiete, o llegó de fuera, de Cañada Juncosa o del norte. Lo dirá su boda con María Parrilla, celebrada hacia 1712-1728."
+     "x": "Quedaba una pregunta. Cinco partidas hacían al abuelo de Pedro natural de Belmonte, pero en los bautismos de la villa entre 1669 y 1714 no aparecía nadie del apellido. La ha contestado en parte su boda."
+    },
+    {
+     "k": "h",
+     "x": "La boda de los abuelos"
     },
     {
      "k": "p",
-     "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá cómo se apellidaba su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera la boda de Francisco Zabarte y María Parrilla, los abuelos de Pedro, que puede decir de dónde era él; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
+     "x": "La boda de Francisco Zabarte y María Parrilla, los abuelos de Pedro, ha aparecido en los libros de matrimonios de la colegiata de Belmonte. Se casaron el domingo 24 de agosto de 1727, y el teniente cura, el licenciado Blas de Carrascosa, los desposó y los veló el mismo día, después de leer las amonestaciones en dos domingos y en la fiesta de la Asunción. Fueron testigos tres vecinos, entre ellos el sacristán, Francisco López. Once meses después nació su primer hijo, Francisco, el padre de Pedro."
+    },
+    {
+     "k": "p",
+     "x": "La partida sube la casa otra generación. El novio era hijo de Cristóbal Zavarte, que había muerto ya, y de María Castillo; la novia, de Diego Parrilla, también difunto, y de María Salvador. Son los bisabuelos de Pedro, y Cristóbal y María Castillo, los antepasados más antiguos de la familia de quienes se sabe el nombre. El cura escribió el apellido Zavarte, sin la A, como lo escribirían en 1728 y en 1737 los que bautizaron a sus hijos."
+    },
+    {
+     "k": "pull",
+     "x": "Vecinos de Belmonte, dice la partida; de dónde eran naturales, lo calla."
+    },
+    {
+     "k": "p",
+     "x": "De los cuatro padres la partida escribe que eran vecinos de la villa, y de ninguno que fuera natural de ella, y en los bautismos de Belmonte no aparece ningún Cristóbal del apellido entre 1624 y 1787. Lo más probable es que Cristóbal llegara a Belmonte de fuera y que su hijo Francisco se criara allí, tanto que los curas le llamaron después natural de la villa. De dónde llegó no lo dice todavía ningún papel. Puede que de Cañada Juncosa, donde vivía entonces un Antonio Zabarte de la misma edad que Francisco, o del norte, como se contaba en la familia. Lo pueden decir el entierro de Cristóbal, anterior a esa boda, y el bautismo de su hijo, que hay que buscar fuera de Belmonte."
+    },
+    {
+     "k": "p",
+     "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá cómo se apellidaba su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "6a56ba0846ce908526bb850693ca98f87d26de5b4ca2b75d9d653718bf63f5c5",
-   "chars": 12927
+   "huella": "9ffe2c092788b90a9663c5caae7b177716f39c72de30c84d8fe0a03bc95dd583",
+   "chars": 14426
   },
   {
    "clave": "lib:epilogo",
@@ -5727,7 +5747,7 @@
     },
     {
      "k": "p",
-     "x": "La pregunta mayor es de dónde venía Francisco Zabarte, el abuelo de Pedro. Las partidas de Belmonte lo dan por natural de la villa, pero allí no se ha encontrado a nadie del apellido bautizado antes de 1714: su boda con María Parrilla, de hacia 1712-1728, puede decir de qué pueblo era. En el Archivo Diocesano de Cuenca pueden estar el libro de bautismos de Cañada Juncosa que iba de 1715 a 1750 y dos expedientes que suelen retratar a una familia: el que se abrió cuando Rodrigo Zabarte se ordenó sacerdote, con su genealogía, y el de la capellanía de los Cantero, con la lista de parientes que tenían derecho a ella. Allí puede estar también el bautizo del jesuita Dámaso Ordoño y Zabarte, que dirá de qué casa venía su madre. En Madrid está el testamento de Rodrigo, firmado el 7 de noviembre de 1800. Y en los libros del pueblo anteriores a 1822, la boda de Josefa Azabarte con Pedro Beltrán dirá de quién era hija."
+     "x": "La pregunta mayor es de dónde llegó a Belmonte Cristóbal Zavarte, el bisabuelo de Pedro. La boda de su hijo, en 1727, lo llama vecino de la villa, no natural, y allí no se ha encontrado su bautismo: su entierro, anterior a esa boda, puede decir de qué pueblo era, y el bautismo de su hijo Francisco hay que buscarlo fuera, quizá en El Cañavate, donde bautizaba entonces Cañada Juncosa. En el Archivo Diocesano de Cuenca pueden estar el libro de bautismos de Cañada Juncosa que iba de 1715 a 1750 y dos expedientes que suelen retratar a una familia: el que se abrió cuando Rodrigo Zabarte se ordenó sacerdote, con su genealogía, y el de la capellanía de los Cantero, con la lista de parientes que tenían derecho a ella. Allí puede estar también el bautizo del jesuita Dámaso Ordoño y Zabarte, que dirá de qué casa venía su madre. En Madrid está el testamento de Rodrigo, firmado el 7 de noviembre de 1800. Y en los libros del pueblo anteriores a 1822, la boda de Josefa Azabarte con Pedro Beltrán dirá de quién era hija."
     },
     {
      "k": "p",
@@ -5794,8 +5814,8 @@
      "x": "Más de quinientos años después, el caserío de Zabarte sigue en su sitio, en el barrio de Partegoitia de Angiozar, con la casita de Zabarte al lado. La calle Fray Luis de León sigue arrancando de la plaza de la iglesia de Las Pedroñeras, y en el cementerio del pueblo sigue la piedra clara que, según se recuerda en casa, labró Venus para sus padres. Entre el caserío y la calle quedan dos tramos sin papel, y cada documento que llegue puede andar uno de ellos o demostrar que el camino era otro. Esta historia está contada tal como se sabía en noviembre de 2026, y seguirá. Mientras tanto, los dos nombres están en la piedra, para quien quiera ir a leerlos."
     }
    ],
-   "huella": "172f5509ae0529ff3903e11d953dbfc90b289344034cca5b2835230b88376fed",
-   "chars": 14395
+   "huella": "1242d6fed79d40d56a41d25d92db2ccec51cb73060bf7ffdb71384943c8b9a80",
+   "chars": 14494
   },
   {
    "clave": "pj:P001",
@@ -7450,7 +7470,7 @@
    "chars": 1242
   },
   {
-   "clave": "bio:P243",
+   "clave": "pj:P243",
    "titulo": "Francisco el mayor, abuelo de Pedro",
    "tipo": "pj",
    "bloques": [
@@ -7460,23 +7480,27 @@
     },
     {
      "k": "lede",
-     "x": "El abuelo de Pedro Azabarte y el primero de la familia de quien se sabe el nombre por los papeles. Vecino de Belmonte y casado con María Parrilla, llevó a bautizar a cuatro hijos a la colegiata de San Bartolomé: Francisco, en julio de 1728, el padre de Pedro; Antonio, en 1731; Antonia, en 1737, y María Antonia, en 1740."
+     "x": "Francisco Zabarte fue el abuelo de Pedro Azabarte. Se casó en la colegiata de Belmonte en agosto de 1727 con María Parrilla, y allí bautizaron a sus cuatro hijos, el primero de ellos Francisco, el padre de Pedro. Era hijo de Cristóbal Zavarte y de María Castillo, y por su boda la casa llega a sus padres."
     },
     {
      "k": "p",
-     "x": "Cada cura escribió el apellido a su manera: Zabarte en 1728 y en 1737, Zavate en 1731, Azavate en 1740 y Azabate en 1751 y en 1764. La A del principio aparece por primera vez en 1740, puesta por el mismo cura que tres años antes había escrito Zabarte. La forma de hoy, con la A y con la r, no llegó a escribirse en Belmonte: vino después, con los curas de Las Pedroñeras."
+     "x": "Se casó el domingo 24 de agosto de 1727 en la colegiata de Belmonte. El teniente cura, el licenciado Blas de Carrascosa, los desposó a él y a María Parrilla y los veló el mismo día, después de leer las amonestaciones en dos domingos y en la fiesta de la Asunción. Su padre, Cristóbal Zavarte, había muerto ya, y su madre se llamaba María Castillo; los padres de la novia eran Diego Parrilla, también difunto, y María Salvador."
     },
     {
      "k": "p",
-     "x": "En agosto de 1751 su hijo Francisco se casó en la colegiata con María Mathea Cantero, de Las Pedroñeras. La última vez que aparece su nombre es en diciembre de 1764, en el bautizo de su nieta Antonia Victoria: el cura lo llama «Francisco Azabate mayor», para no confundirlo con su hijo, «el menor», y escribe que él y María Parrilla eran naturales y vecinos de la villa. No se sabe si vivía entonces ni cuándo murió."
+     "x": "Once meses después, el 9 de julio de 1728, nació su primer hijo, Francisco, el padre de Pedro. Le siguieron Antonio, en 1731; Antonia, en 1737, y María Antonia, en 1740, todos bautizados en la misma pila. Cada cura escribió el apellido a su manera, Zavarte, Zabarte o Zavate, y en 1740 apareció por primera vez la A delante: Azavate."
     },
     {
      "k": "p",
-     "x": "Cinco partidas lo hacen natural de Belmonte, pero en los bautismos de la villa de 1669 a 1714, los años en que tuvo que nacer, nadie lleva el apellido. Puede que naciera allí y que su partida esté escrita de un modo que no se ha reconocido; puede también que llegara de fuera, del norte, como se contaba en la familia, o de la casa de los Zabarte de Cañada Juncosa, a menos de cuarenta kilómetros. Lo dirá su boda con María Parrilla, celebrada antes de julio de 1728, porque las partidas de boda suelen decir de dónde era cada novio y quiénes eran sus padres."
+     "x": "En agosto de 1751 su hijo Francisco se casó en la colegiata con María Mathea Cantero, de Las Pedroñeras. La última vez que aparece su nombre es en diciembre de 1764, en el bautizo de su nieta Antonia Victoria, donde el cura lo llama «Francisco Azabate mayor» para no confundirlo con su hijo. No se sabe si vivía entonces ni cuándo murió."
+    },
+    {
+     "k": "p",
+     "x": "Las partidas de sus hijos lo llaman natural y vecino de Belmonte, pero su boda solo dice que él y sus padres eran vecinos de la villa, y en los bautismos de Belmonte no aparecen ni él ni su padre. Lo más probable es que la familia llegara de fuera cuando él era niño: del norte, como se contaba en la familia, o de la casa de los Zabarte de Cañada Juncosa, a menos de cuarenta kilómetros, donde vivía entonces un Antonio Zabarte de su misma edad. El entierro de su padre, anterior a la boda, puede decir de dónde llegaron."
     }
    ],
-   "huella": "b8859dbc8070144bc5ba935214cfda4ec113e4dfecc647cfa435056687e0fd4b",
-   "chars": 1684
+   "huella": "8b56d783c47d97ede8b1cc3b9c61de1ba676f8d11ef6c57062dd495edc9a17a5",
+   "chars": 1940
   },
   {
    "clave": "pj:P149",
@@ -7505,7 +7529,7 @@
     },
     {
      "k": "p",
-     "x": "Sus padres fueron Francisco Zabarte y María Parrilla, y las partidas de sus hermanos los dan por naturales y vecinos de Belmonte. Tuvieron al menos otros tres hijos, bautizados en la misma colegiata: Antonio, en 1731; Antonia, en 1737, y María Antonia, en 1740. En la partida de María Antonia el apellido aparece por primera vez con la A, escrita por el mismo cura que tres años antes había puesto Zabarte. Cuando nació la hija de Francisco, en 1764, el cura llamó a los dos Franciscos «mayor» y «menor», el abuelo y el padre. Lo que no se sabe es de dónde venía aquel abuelo: en los bautismos de Belmonte anteriores a 1714 no se ha encontrado a nadie del apellido."
+     "x": "Sus padres fueron Francisco Zabarte y María Parrilla, y las partidas de sus hermanos los dan por naturales y vecinos de Belmonte. Tuvieron al menos otros tres hijos, bautizados en la misma colegiata: Antonio, en 1731; Antonia, en 1737, y María Antonia, en 1740. En la partida de María Antonia el apellido aparece por primera vez con la A, escrita por el mismo cura que tres años antes había puesto Zabarte. Cuando nació la hija de Francisco, en 1764, el cura llamó a los dos Franciscos «mayor» y «menor», el abuelo y el padre. Sus padres se habían casado en la colegiata en agosto de 1727, y su abuelo, Cristóbal Zavarte, había muerto ya; su abuela se llamaba María Castillo. Lo que no se sabe es de dónde venía Cristóbal: la boda lo llama vecino de Belmonte, no natural, y en los bautismos de la villa no aparece."
     },
     {
      "k": "p",
@@ -7524,8 +7548,8 @@
      "x": "Su nombre, escrito ya con apellido en doce partidas, es el hilo del que tiran hoy sus descendientes. De Pedro es padre seguro, y como la cadena que baja de él a Pablo Pascasio y a Francisco Azabarte Galindo está probada entera, es la raíz documentada de toda la familia, y por su bautizo y su boda la casa sube una generación más, hasta sus padres, Francisco Zabarte y María Parrilla, de Belmonte."
     }
    ],
-   "huella": "4101213a6cf07277db3a6796413b5c8346ffc3169400588a1bb7240dd059f93a",
-   "chars": 6480
+   "huella": "233d78bea1955420b4412715ece8f534c693237781411f20a3588b310ff32643",
+   "chars": 6629
   },
   {
    "clave": "pj:P150",
