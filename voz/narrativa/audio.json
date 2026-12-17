@@ -1,6 +1,6 @@
 {
  "esquema": "4.6",
- "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@33bd0e278dbaeef9f039e783eb33e514b0b8c5ef/voz/narrativa",
+ "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@3fecaaa6f703e6d6c2c82e68a3d3849599961d20/voz/narrativa",
  "voz": {
   "motor": "Google Gemini TTS",
   "modelo": "gemini-3.8-flash-tts",
@@ -2956,6 +2956,24 @@
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
    "generado": "2026-12-16T17:14:35Z",
    "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@2754239ac4e820b5e9af998a8e4be6f5b3f25889/voz/narrativa"
+  },
+  "pj:P243": {
+   "src": "mp3/pj-P243.mp3",
+   "huella": "8b56d783c47d97ede8b1cc3b9c61de1ba676f8d11ef6c57062dd495edc9a17a5",
+   "marcas": [
+    0.35,
+    3.01,
+    33.61,
+    73.12,
+    122.84,
+    159.19
+   ],
+   "dur": 203.94,
+   "bytes": 1632470,
+   "titulo": "Francisco el mayor, abuelo de Pedro",
+   "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
+   "generado": "2026-12-17T19:06:12Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@3fecaaa6f703e6d6c2c82e68a3d3849599961d20/voz/narrativa"
   }
  }
 }
