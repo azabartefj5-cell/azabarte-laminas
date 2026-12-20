@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 589339,
+ "total_caracteres": 590021,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -4991,11 +4991,11 @@
     },
     {
      "k": "p",
-     "x": "Entre ellos hubo dos del mismo parto. Ubaldo contó en septiembre de 2026 que Julián y Venus eran mellizos, y una ficha de los años de la guerra ha dado después el día: nacieron el 30 de noviembre de 1918, el otoño de aquella gripe, aunque el acta de defunción de Julián dice el 3, y solo la inscripción de su nacimiento lo resolverá. Juan Ortiz Pacheco añadió que Julián murió muy joven, y acertó: murió el 2 de junio de 1958, con treinta y nueve años, de un colapso del corazón, según su acta de defunción, vista en el Registro Civil del pueblo en octubre de 2026. Para entonces estaba casado con una mujer de San Clemente, y la boda había sido el mismo día que la de su primo hermano Juan Vicente, el hijo de la Boni, con Teresa Pacheco Calvo, los padres de Juan Ortiz: dos bodas de primos en una misma jornada. Juan fue a la escuela con Andrés, el hijo de Julián, un año mayor que él."
+     "x": "Entre ellos hubo dos del mismo parto. Ubaldo contó en septiembre de 2026 que Julián y Venus eran mellizos, y una ficha de los años de la guerra ha dado después el día: nacieron el 30 de noviembre de 1918, el otoño de aquella gripe, aunque el acta de defunción de Julián dice el 3, y solo la inscripción de su nacimiento lo resolverá. Juan Ortiz Pacheco añadió que Julián murió muy joven, y acertó: murió el 2 de junio de 1958, con treinta y nueve años, de un colapso del corazón, según su acta de defunción, vista en el Registro Civil del pueblo en octubre de 2026. Para entonces estaba casado con una mujer del pueblo, hija de padres de Rada de Haro, y la boda había sido el mismo día que la de su primo hermano Juan Vicente, el hijo de la Boni, con Teresa Pacheco Calvo, los padres de Juan Ortiz: dos bodas de primos en una misma jornada. Juan fue a la escuela con Andrés, el hijo de Julián, un año mayor que él. Julián dejó cuatro hijos."
     },
     {
      "k": "p",
-     "x": "Su losa sigue en el cementerio del pueblo, con la fecha y la edad del acta y la despedida de su mujer y sus hijos. En el mismo cementerio, una placa de bronce en una cruz de granito recuerda a otro Julián Azabarte Galindo, muerto el 28 de enero de 1974 con veinticuatro años, al que despiden «tu madre y hermanos». Nació hacia 1949, cuando Julián ya estaba casado, y lleva su nombre y sus dos apellidos: con toda probabilidad era su hijo, y murió todavía más joven que su padre."
+     "x": "Su losa sigue en el cementerio del pueblo, con la fecha y la edad del acta y la despedida de su mujer y sus hijos. En la misma sepultura descansa su hijo, que se llamó como él, Julián Azabarte Galindo: una placa de bronce en una cruz de granito dice que murió el 28 de enero de 1974, con veinticuatro años, todavía más joven que su padre, y lo despiden «tu madre y hermanos». Una de sus hijas murió también joven, con treinta y tantos años. La viuda de Julián se fue a vivir a San Clemente muchos años después de quedarse sola, y por eso se la recordaba como de allí."
     },
     {
      "k": "pull",
@@ -5078,8 +5078,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "cd5cadcd10c89eca1d62b559484e6bb23c47fedc2c1c3e5ecf4bb22369972172",
-   "chars": 20976
+   "huella": "57e788213725e0b9791dc71d4d62455a6e5d760d709c0888df1542639f1e729e",
+   "chars": 21118
   },
   {
    "clave": "lib:guerra",
@@ -5462,7 +5462,7 @@
     },
     {
      "k": "p",
-     "x": "La boda que se celebró el mismo día que la de Juan Vicente Ortiz Azabarte, el hijo de la Boni, con Teresa Pacheco Calvo fue la de Julián, el mellizo, y no la de su hermano Paco, que era mayor y por entonces ya tenía hijos. La novia de Julián era de San Clemente. Fueron dos bodas de primos hermanos en una misma jornada, y de ellas nacieron dos chicos casi de la misma edad: Andrés, el hijo de Julián, y Juan Ortiz Pacheco, que fue con él a la escuela."
+     "x": "La boda que se celebró el mismo día que la de Juan Vicente Ortiz Azabarte, el hijo de la Boni, con Teresa Pacheco Calvo fue la de Julián, el mellizo, y no la de su hermano Paco, que era mayor y por entonces ya tenía hijos. La novia de Julián era del pueblo, y sus padres, de Rada de Haro; si se la recordaba como de San Clemente es porque allí se fue a vivir muchos años después de quedarse viuda. Fueron dos bodas de primos hermanos en una misma jornada, y de ellas nacieron dos chicos casi de la misma edad: Andrés, el hijo de Julián, y Juan Ortiz Pacheco, que fue con él a la escuela."
     },
     {
      "k": "p",
@@ -5502,11 +5502,11 @@
     },
     {
      "k": "p",
-     "x": "La losa de Julián, el mellizo, sigue en el cementerio del pueblo, con la fecha de 1958, los treinta y nueve años del acta y la despedida de «tu esposa e hijos». En el mismo cementerio, una placa de bronce recuerda a otro Julián Azabarte Galindo, muerto el 28 de enero de 1974 con veinticuatro años, al que despiden «tu madre y hermanos»."
+     "x": "La losa de Julián, el mellizo, sigue en el cementerio del pueblo, con la fecha de 1958, los treinta y nueve años del acta y la despedida de «tu esposa e hijos». En la misma sepultura, una placa de bronce en una cruz de granito recuerda a otro Julián Azabarte Galindo, muerto el 28 de enero de 1974 con veinticuatro años, al que despiden «tu madre y hermanos»."
     },
     {
      "k": "p",
-     "x": "Nació hacia 1949, cuando Julián ya estaba casado; lleva su nombre y sus dos apellidos, y en 1974 ya no tenía padre. Con toda probabilidad era su hijo, y entonces la mujer de San Clemente con la que se casó Julián se apellidaba también Galindo. Su acta de defunción lo dirá."
+     "x": "Era su hijo, y se llamaba como su padre. Nació hacia 1949, cuando Julián ya estaba casado, y descansa con él. Su madre, la mujer de Julián, se apellidaba también Galindo; era del pueblo, y sus padres, de Rada de Haro. Julián dejó cuatro hijos, y dos murieron jóvenes: este Julián y una hija que no pasó de los treinta y tantos años. El acta de defunción de 1974 dirá por escrito el nombre de sus padres."
     },
     {
      "k": "h",
@@ -5634,11 +5634,11 @@
     },
     {
      "k": "p",
-     "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá cómo se apellidaba su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
+     "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "9ffe2c092788b90a9663c5caae7b177716f39c72de30c84d8fe0a03bc95dd583",
-   "chars": 14426
+   "huella": "1e0a90fe224a2cbc2bca6518e80d845e392defa45a283d5ddc93ede665bafe29",
+   "chars": 14716
   },
   {
    "clave": "lib:epilogo",
@@ -6982,7 +6982,7 @@
     },
     {
      "k": "p",
-     "x": "Se quedó con la casa del horno que su padre había comprado a la condesa, y en ella vivió con él Venus, ya viudo, cuando Julián todavía estaba soltero; eso explica, con toda probabilidad, que su acta lo llame industrial. Se casó con una mujer de San Clemente, y lo hizo el mismo día que su primo hermano Juan Vicente Ortiz Azabarte, el hijo de la Boni, se casaba con Teresa Pacheco Calvo: dos bodas de primos en una misma jornada. Lo cuenta el hijo de aquel otro matrimonio, Juan Ortiz Pacheco, que fue a la escuela con Andrés, el hijo de Julián, un año mayor que él."
+     "x": "Se quedó con la casa del horno que su padre había comprado a la condesa, y en ella vivió con él Venus, ya viudo, cuando Julián todavía estaba soltero; eso explica, con toda probabilidad, que su acta lo llame industrial. Se casó con una mujer del pueblo, hija de padres de Rada de Haro, y lo hizo el mismo día que su primo hermano Juan Vicente Ortiz Azabarte, el hijo de la Boni, se casaba con Teresa Pacheco Calvo: dos bodas de primos en una misma jornada. Lo cuenta el hijo de aquel otro matrimonio, Juan Ortiz Pacheco, que fue a la escuela con Andrés, el hijo de Julián, un año mayor que él. Dejó cuatro hijos. Su viuda se fue a vivir a San Clemente muchos años después de quedarse sola, y de ahí que se la recordara como de allí."
     },
     {
      "k": "p",
@@ -6990,11 +6990,11 @@
     },
     {
      "k": "p",
-     "x": "Su losa, con la fecha de 1958 y la despedida de su mujer y sus hijos, sigue en el cementerio del pueblo. Muy cerca de su memoria queda otra: la de un Julián Azabarte Galindo muerto en 1974 con veinticuatro años, que con toda probabilidad era su hijo."
+     "x": "Su losa, con la fecha de 1958 y la despedida de su mujer y sus hijos, sigue en el cementerio del pueblo, y en la misma sepultura descansa su hijo Julián, que llevó su nombre y sus dos apellidos y murió el 28 de enero de 1974 con veinticuatro años, aún más joven que él. Una de sus hijas murió también joven, con treinta y tantos años."
     }
    ],
-   "huella": "7be50ef8f419447a7806414bc077da5159367798820c266a6736727995f7aa45",
-   "chars": 4703
+   "huella": "36d864eab495d20947a3c2f1b110d24ec40ceba6dcd1e8a5001c840c9f0834eb",
+   "chars": 4953
   },
   {
    "clave": "pj:P098",
