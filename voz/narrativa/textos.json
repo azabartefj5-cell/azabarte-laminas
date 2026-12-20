@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 590872,
+ "total_caracteres": 593726,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5051,11 +5051,31 @@
     },
     {
      "k": "p",
-     "x": "La casa propia la partió en dos, una parte arriba y otra abajo: la mitad para Emiliano, el pequeño, que vivió en ella con Adela, y la otra mitad para el hijo mayor de Eugenia, el nieto que había criado. Él pasó sus últimos años, viudo ya, en la casa del horno, con Julián, que todavía estaba soltero, y Julián se quedó con la casa y con el horno cuando se casó. Así se entienden dos papeles que no tenían dónde ponerse: el acta de la muerte de Julián, en 1958, lo llama industrial, y una guía de comercios de 1933 trae entre las panaderías del pueblo dos nombres mal escritos que se parecen al apellido. Falta el papel que diga quién amasaba aquel pan."
+     "x": "La casa propia la partió en dos, una parte arriba y otra abajo: la mitad para Emiliano, el pequeño, que vivió en ella con Adela, y la otra mitad para el hijo mayor de Eugenia, el nieto que había criado. Viudo ya, pasó su último tiempo en la casa del horno, con Julián, que todavía estaba soltero, y Julián se quedó con la casa y con el horno cuando se casó. Así se entienden dos papeles que no tenían dónde ponerse: el acta de la muerte de Julián, en 1958, lo llama industrial, y una guía de comercios de 1933 trae entre las panaderías del pueblo dos nombres mal escritos que se parecen al apellido. Falta el papel que diga quién amasaba aquel pan."
     },
     {
      "k": "p",
      "x": "Para la carretera de Las Mesas, cuando dejó de ser un camino de tierra, Venus y su cuñado, con toda probabilidad Juan López, el de los Higuerillas, acarrearon toda la piedra que se echó en ella. Para aquel trabajo se hizo él mismo un volquete: medio carro, con la mula enganchada, que se descargaba solo al quitarle una aguja de delante. Le tocó a su hija Vicenta, y en su casa lo guardan todavía."
+    },
+    {
+     "k": "h",
+     "x": "La bodega"
+    },
+    {
+     "k": "p",
+     "x": "Encarnación murió un año antes que su marido, según se recuerda en casa, y de la manera más inesperada. Bajaba a la bodega de su casa, la de la calle de Fray Luis de León, cuando resbaló en un escalón y se golpeó la cabeza. La encontraron sin sentido Venus y su hijo Julián, la subieron a su cama y llamaron al médico del pueblo, don Augusto, que ya no pudo hacer nada por ella. Para ahorrar a la familia el trance de una autopsia, que una muerte por accidente habría traído consigo, certificó que le había fallado el corazón."
+    },
+    {
+     "k": "p",
+     "x": "Aquella bodega la había abierto el propio Venus en el risco, con un pico y con sus manos, y desde aquel día no se lo perdonó. Se sintió culpable de la muerte de su mujer, y la pena, que venía a sumarse a la de su hija Eugenia, muerta joven, lo fue apagando y le quitó la salud. En casa se tiene por cierto que aquella tristeza le adelantó el final: murió un año después, el 25 de mayo de 1946, con setenta años."
+    },
+    {
+     "k": "pull",
+     "x": "Lo que más le pesó fue lo que había hecho con sus propias manos."
+    },
+    {
+     "k": "p",
+     "x": "El árbol de la familia pone la muerte de Encarnación en 1943, tres años antes que la de Venus; en casa se recuerda un año antes. Lo dirá su acta de defunción, que tiene que estar en el Registro Civil del pueblo."
     },
     {
      "k": "h",
@@ -5086,8 +5106,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "927f008472a270b77f49bb6babe39ebc8a0a4bd4d6a16570712809a6e1d73f09",
-   "chars": 21540
+   "huella": "6cfb7c2044ce0e2dacc21f30597f1d03de3dfe0e8210433e62b88b09c803960c",
+   "chars": 22757
   },
   {
    "clave": "lib:guerra",
@@ -5337,7 +5357,7 @@
     },
     {
      "k": "p",
-     "x": "Perdió a su madre en 1943 y a su padre el 25 de mayo de 1946. Hacia ese mismo año, según el árbol que conserva la familia, se casó con Adela Arellano Castillo. Adela había nacido en Las Pedroñeras el 4 de febrero de 1923, un año menos cuatro días después que él, y era hija de Eladio Arellano Delgado y de Francisca Castillo Araque."
+     "x": "Perdió a su madre en un accidente, una caída en la bodega de la casa, y un año después, el 25 de mayo de 1946, a su padre. Hacia ese mismo año, según el árbol que conserva la familia, se casó con Adela Arellano Castillo. Adela había nacido en Las Pedroñeras el 4 de febrero de 1923, un año menos cuatro días después que él, y era hija de Eladio Arellano Delgado y de Francisca Castillo Araque."
     },
     {
      "k": "pull",
@@ -5436,8 +5456,8 @@
      "x": "De la casa de Emiliano y Adela salieron los recuerdos del abuelo Venus y de aquella calle de parientes que dieron pie a todo, y de ella salió también una pregunta. Su nieto Francisco Javier, que había crecido oyendo a su madre, Pilar, hablar de aquella calle, quiso saber de dónde venía un apellido que casi nadie lleva. Lo que queda de este libro no es ya la vida de los antepasados, sino la historia de cómo se supo, quién la contó y qué falta todavía por saber."
     }
    ],
-   "huella": "0ba21a9c374cad063f920e8c0b0988f2824e5614e4e6ae7043e949f3e1acd1fa",
-   "chars": 9779
+   "huella": "457bf61d2bcfc81145f33d8ba698326451095472a5f71f7ed5b193d6332481b9",
+   "chars": 9840
   },
   {
    "clave": "lib:hallazgos",
@@ -5451,6 +5471,18 @@
     {
      "k": "lede",
      "x": "Este capítulo no está terminado, ni lo estará mientras siga la investigación. Reúne lo último que se ha encontrado y se escribe de nuevo con cada hallazgo."
+    },
+    {
+     "k": "h",
+     "x": "La caída en la bodega"
+    },
+    {
+     "k": "p",
+     "x": "Encarnación Galindo Gallardo, la mujer de Venus, no murió de una enfermedad, sino de un accidente. Bajando a la bodega de su casa resbaló en un escalón y se dio en la cabeza; Venus y su hijo Julián la encontraron sin sentido y la llevaron a su cama, y el médico del pueblo, don Augusto, ya no pudo salvarla. Para evitar a la familia una autopsia, certificó que había sido el corazón."
+    },
+    {
+     "k": "p",
+     "x": "La bodega la había picado Venus en la roca con sus propias manos, y se sintió culpable de aquella muerte. La pena, que se sumaba a la de su hija Eugenia, muerta joven, le minó la salud, y murió un año después, con setenta años. Según el árbol de la familia, Encarnación había muerto en 1943; en casa se recuerda un año antes que él. Su acta de defunción lo aclarará."
     },
     {
      "k": "h",
@@ -5645,8 +5677,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "17d0eb91a1e37f30fc8ea76648a8896df4c2c59704af067588706454275a28bb",
-   "chars": 14787
+   "huella": "453893a267a50fefd76a7d7a8fbfccde58c7c10984ec250c8f2267a8afcc8a71",
+   "chars": 15557
   },
   {
    "clave": "lib:epilogo",
@@ -6010,11 +6042,15 @@
     },
     {
      "k": "p",
-     "x": "Murió el 25 de mayo de 1946, a las dos de la madrugada, en su casa de la calle de Fray Luis de León, de una obstrucción intestinal, viudo desde hacía tres años. Fue a declarar la muerte su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían: Vicenta, Francisca, Florencia, Francisco, Venus, Julián y Emiliano. Cuando se cerró el cementerio viejo él ya no estaba, y, según se recuerda en casa, fueron sus hijos quienes pagaron el traslado de los restos de sus padres al nuevo, y de los suyos, que descansaban con ellos, con aquella misma piedra a cuestas; los llevó en el carro de la casa su nieto Francisco Gallardo Azabarte. No todas las familias lo costearon, y los cuerpos por los que nadie pagó siguen bajo lo que hoy es el parque. Los de Francisco y Vicenta no: descansan bajo la piedra que talló su hijo, con los dos nombres que él mismo grabó."
+     "x": "La muerte de Encarnación lo hundió. Ella se cayó bajando a la bodega de la casa, la bodega que él mismo había abierto en el risco, y él y su hijo Julián la encontraron sin sentido; el médico no pudo salvarla. Venus no se lo perdonó nunca. Aquella culpa y aquella pena, que venían a sumarse a la de su hija Eugenia, muerta joven, le fueron quitando la salud, y en casa se tiene por cierto que le adelantaron la muerte, un año después, con setenta años."
+    },
+    {
+     "k": "p",
+     "x": "Murió el 25 de mayo de 1946, a las dos de la madrugada, en su casa de la calle de Fray Luis de León, de una obstrucción intestinal, viudo. Fue a declarar la muerte su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían: Vicenta, Francisca, Florencia, Francisco, Venus, Julián y Emiliano. Cuando se cerró el cementerio viejo él ya no estaba, y, según se recuerda en casa, fueron sus hijos quienes pagaron el traslado de los restos de sus padres al nuevo, y de los suyos, que descansaban con ellos, con aquella misma piedra a cuestas; los llevó en el carro de la casa su nieto Francisco Gallardo Azabarte. No todas las familias lo costearon, y los cuerpos por los que nadie pagó siguen bajo lo que hoy es el parque. Los de Francisco y Vicenta no: descansan bajo la piedra que talló su hijo, con los dos nombres que él mismo grabó."
     }
    ],
-   "huella": "6e9242cd65e2be965380b3480ac783c51de22c3446fc2632006381194090a740",
-   "chars": 8443
+   "huella": "60faf59d5569fe5a1cc3fabdae247d74044650a91c069a7d0a5e20eab7fa6517",
+   "chars": 8872
   },
   {
    "clave": "pj:P094",
@@ -6773,7 +6809,7 @@
     },
     {
      "k": "p",
-     "x": "En la familia se la recuerda muy guapa y alta. Murió en 1943, con algo más de sesenta años, tres antes que su marido."
+     "x": "En la familia se la recuerda muy guapa y alta. Murió de un accidente en su propia casa: bajando a la bodega resbaló en un escalón y se golpeó la cabeza. Venus y su hijo Julián la encontraron sin sentido y la subieron a su cama, y el médico del pueblo, don Augusto, no pudo hacer nada por ella; para ahorrar a la familia una autopsia, certificó que le había fallado el corazón. Según se recuerda en casa, murió un año antes que su marido; el árbol de la familia lo pone en 1943. Su acta lo dirá."
     },
     {
      "k": "p",
@@ -6784,8 +6820,8 @@
      "x": "Por ella, la mitad del apellido de la casa de Venus es el de los guardas de La Muela. Y por ella la familia quedó emparentada con mucha gente del pueblo: la casa de los Guardejas se extendió tanto que su nieto Ubaldo saluda a muchos por la calle con un «eh, pariente», y más de uno le pregunta por qué le llama así."
     }
    ],
-   "huella": "86498ecba7f728eef7bc875f58b8df026cd1f4f1c99673cd01775ccebefaf3eb",
-   "chars": 2767
+   "huella": "2b960c3d70b32addc415c7d34a4b95bfaf9a9efeb37aa6894d9cb91734e68161",
+   "chars": 3144
   },
   {
    "clave": "pj:P120",
