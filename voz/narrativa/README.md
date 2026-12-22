@@ -70,7 +70,7 @@ Coste aproximado con pago por uso, a precios de septiembre de 2026 (Google dupli
    ritmo), para escucharla y revisar el caso. Antes de volver a pedir ese mismo texto, se prueba la toma
    descartada con la validación del momento: si ahora pasa (porque se descartó por un corte que hoy se elige
    mejor), se usa y no se gasta cuota.
-3. La Action publica los MP3, clava la dirección del CDN al commit y purga la caché de `audio.json` en jsDelivr.
+3. La Action publica los MP3, clava la dirección del CDN al commit y purga la caché de `audio.json` en jsDelivr. Después pide el manifiesto como lo pide la web y, si jsDelivr no lo sirve (el 22-12-2026 dio 403 «Package size exceeded… 50 MB» por la rama), purga otra vez: hasta seis intentos.
 
 La web solo usa una grabación si su huella coincide con el texto que muestra. Si se edita un capítulo, ese
 capítulo vuelve a sonar con la voz del navegador hasta que la ejecución diaria lo relocute.
