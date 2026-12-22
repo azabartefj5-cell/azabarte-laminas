@@ -63,6 +63,8 @@ KBPS = 64
 # pilotos: con las indicaciones DENTRO del texto (generate_content) sale a 135-138 palabras/min y con el mismo tono
 # entre tomas; con la anotación de estilo de interactions salía a 152-185 y variaba. Ojo: una dirección larga (miles
 # de caracteres) el modelo la lee en voz alta; esta cabe en unas líneas.
+# Desde el 22-12-2026 va en speech_metadata.style de generate_content (ver MotorGemini.locuta): desde el 17-12-2026 el
+# modelo leía en voz alta las indicaciones puestas dentro del texto.
 ESTILO_BASE = (
     "Read the following Spanish text aloud as a mature Castilian narrator in his sixties, deep, warm and calm "
     "baritone, peninsular Spanish accent with distinción (z and c before e/i as /θ/, apical s; never a Latin "
@@ -97,7 +99,6 @@ RELOJ_S = 300  # reloj propio de cada petición (con_reloj): una locución norma
 PISTA_MAX_S = 1800  # vigilante: una pista que pase de 30 min sin terminar se da por atascada
 PAUSAS_FACTOR = 1.7  # cada silencio de un párrafo (desde 0,15 s) se alarga un 70 %: unas 135 palabras/min sin estirar la voz
 RITMO_MAX = 20.5  # caracteres hablados por segundo de voz (sin silencios de 0,3 s): por encima, toma demasiado rápida
-NOTAS_FIN = chr(10) * 2 + "TRANSCRIPT:" + chr(10)  # separa las indicaciones del texto que se lee
 SALIDA_ATASCO = 4  # código de salida del vigilante; la Action vuelve a lanzar el script (hasta tres veces)
 
 
@@ -472,7 +473,17 @@ class MotorGemini(Motor):
                 language_code=self.args.idioma or None,
                 voice_config=self.types.VoiceConfig(
                     prebuilt_voice_config=self.types.PrebuiltVoiceConfig(voice_name=self.args.voz))))
-        contenido = estilo_de(k) + NOTAS_FIN + texto
+        # La dirección va en su campo propio (22-12-2026), no delante del texto. Desde el 17-12-2026 el modelo lee en
+        # voz alta todo lo que va en el texto, también las indicaciones («Read the following Spanish text… TRANSCRIPT:»):
+        # las tomas decían «Spanish narrator… slowly», duraban de más y se rechazaban, y en cinco días no se terminó
+        # ninguna pista (la cuota de cada día se gastaba en balde). En speech_metadata.style el modelo la sigue y no la
+        # lee. Comprobado con la clave gratuita: un título de 29 caracteres salía en 56,5 s con la dirección en el texto
+        # y sale en 2,6 s con ella aparte; un párrafo de 820, a 145 palabras/min antes de alargar las pausas, con
+        # distinción c/z (19 θ de 16) y nada dicho de más. La instrucción de sistema no la admite este modelo
+        # («Developer instruction is not enabled for this model»). ESTILO_BASE no cambia: entra en la firma de la voz
+        # y, si cambiara, se volverían a locutar todas las pistas.
+        parte = self.types.Part(text=texto, speech_metadata=self.types.SpeechMetadata(style=estilo_de(k)))
+        contenido = [self.types.Content(role="user", parts=[parte])]
         # Los reintentos los gobierna locuta_bloque; el SDK no reintenta (retry_options attempts=0 en el cliente).
         r = self._pide(model=self.args.modelo, contents=contenido, config=cfg)
         self.cuenta(texto)

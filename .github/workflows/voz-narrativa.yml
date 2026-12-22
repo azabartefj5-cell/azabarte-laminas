@@ -61,6 +61,8 @@ on:
     # Cada dos horas (30-09-2026, orden del investigador: «que las locuciones se vayan generando de forma automática, sin
     # que lo tenga que decir cada día; en cuanto una API gratuita pueda, que se ponga con ello»). Si todas las claves
     # gratuitas han gastado su cupo del día, la ejecución lo ve en la primera petición y acaba en un par de minutos.
+    # GitHub no lo cumple al pie de la letra (crea de dos a cinco al día, a horas sueltas): basta con que una caiga
+    # después de la renovación de la cuota, y las que llegan justo antes la esperan (paso «Esperar a que Google…»).
     - cron: '17 */2 * * *'
 
 permissions:
@@ -141,6 +143,30 @@ jobs:
           key: voz-bloques-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: voz-bloques-
 
+      # GitHub no dispara el cron a su hora (22-12-2026: en diciembre creó entre dos y cinco ejecuciones al día, a horas
+      # sueltas y nunca a las :17; lo avisa su documentación: con carga alta las retrasa o las descarta) y varias caían
+      # en las horas previas a que Google renueve la cuota gratuita (medianoche de California: 8:00 UTC en invierno,
+      # 7:00 en verano): gastaban la primera petición en un 429 y acababan sin grabar nada. Si una ejecución programada
+      # llega en las tres horas anteriores a la renovación, espera a que pase y entonces locuta. Las manuales y la de
+      # publicar.cmd no esperan.
+      - name: Esperar a que Google renueve la cuota gratuita
+        id: espera
+        if: github.event_name == 'schedule' && steps.motor.outputs.motor != ''
+        run: |
+          # Hora de California con su regla POSIX (no depende de la base de husos del sistema).
+          CALIFORNIA='PST8PDT,M3.2.0,M11.1.0'
+          ahora=$(date +%s)
+          dia=$(TZ=$CALIFORNIA date -d "@$ahora" +%F)
+          renueva=$(TZ=$CALIFORNIA date -d "$dia + 1 day" +%s)
+          falta=$(( renueva + 300 - ahora ))
+          if [ "$falta" -gt 0 ] && [ "$falta" -le 10800 ]; then
+            echo "::notice title=Cuota::Google renueva la cuota gratuita dentro de $(( falta / 60 )) min; se espera y después se locuta"
+            echo "minutos=$(( falta / 60 + 1 ))" >> "$GITHUB_OUTPUT"
+            sleep "$falta"
+          else
+            echo "minutos=0" >> "$GITHUB_OUTPUT"
+          fi
+
       # Se niega (y para el trabajo) si la página no es la edición narrativa o llega sin capítulos.
       - name: Extraer los textos de la web publicada
         if: steps.motor.outputs.motor != ''
@@ -165,7 +191,7 @@ jobs:
               --motor "${{ steps.motor.outputs.motor }}" \
               --solo "${{ inputs.solo }}" \
               --max-pistas "${{ inputs.max_pistas || '0' }}" \
-              --limite-minutos 300 \
+              --limite-minutos "$(( 300 - ${{ steps.espera.outputs.minutos || 0 }} ))" \
               --podar \
               ${{ inputs.forzar && '--forzar' || '' }} || rc=$?
             if [ "$rc" -ne 4 ]; then exit "$rc"; fi

@@ -82,10 +82,13 @@ narrativo histórico elegante, castellano peninsular»; «tono tranquilo apto pa
 acelero»). Medido sobre las pistas anteriores: 169 palabras/min de media (148-187) y ritmo desigual entre pistas.
 Lo que se hizo, validado con pilotos (`tmp/voz_narrativa` y el registro de `CONTROL_INVESTIGACION.md`):
 
-- Las indicaciones van **dentro del texto** (`generate_content`, «Read the following Spanish text aloud as a mature
-  Castilian narrator… SLOWLY… for elderly listeners… Do not read these instructions. TRANSCRIPT: …»), no en la
-  anotación de estilo de `interactions`: así sale más pausada y con el mismo tono entre tomas. Una dirección larga
-  (miles de caracteres) el modelo la **lee en voz alta**: la de `ESTILO_BASE` cabe en unas líneas.
+- Las indicaciones («Read the following Spanish text aloud as a mature Castilian narrator… SLOWLY… for elderly
+  listeners…», `ESTILO_BASE`) van **en su campo propio**, `speech_metadata.style` de la parte de texto de
+  `generate_content`, y el texto va solo. Hasta el 22-12-2026 iban delante del texto («… TRANSCRIPT: …»), pero desde
+  el 17-12-2026 el modelo las leía en voz alta («Spanish narrator… slowly»): todas las tomas se rechazaban y en cinco
+  días no se terminó ninguna pista. Con el campo propio, comprobado ese día: nada leído de más, distinción c/z y unas
+  139 palabras/min tras alargar las pausas (las publicadas van de 106 a 150). La instrucción de sistema no la admite
+  este modelo. `ESTILO_BASE` entra en la firma de la voz: cambiar su texto obliga a locutar de nuevo todas las pistas.
 - Tramos de **1.500 caracteres** como mucho (`MAX_TRAMO`): en tramos largos el modelo acelera.
 - **Pausas alargadas** en cada párrafo (`PAUSAS_FACTOR` = 1,7 desde silencios de 0,15 s): unas 135 palabras/min sin
   estirar la voz. Si la pista entera pasa de `RITMO_MAX` (20,5 caracteres por segundo de habla), se frena como mucho

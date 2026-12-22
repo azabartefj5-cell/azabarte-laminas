@@ -1366,23 +1366,22 @@
   },
   "pj:P120": {
    "src": "mp3/pj-P120.mp3",
-   "huella": "7aaf0198604e33110d777e170621fecb49419e8ed1f56dc6414333834ddf768a",
+   "huella": "c3b2fbd3fbf6e7441a770255c12e5bf85ddb5415e7c8832bf9d4b06aa1059b1c",
    "marcas": [
     0.35,
-    5.57,
-    12.3,
-    70.19,
-    78.59,
-    108.72,
-    133.9,
-    176.87
+    5.31,
+    12.08,
+    68.46,
+    79.4,
+    110.96,
+    133.22,
+    174.64
    ],
-   "dur": 188.17,
-   "bytes": 1506298,
+   "dur": 208.36,
+   "bytes": 1667770,
    "titulo": "Eugenia",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-23T07:51:24Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@aa347292cde2147dacb5bac5e6bf0bdbe9aeabef/voz/narrativa"
+   "generado": "2026-12-22T12:50:13Z"
   },
   "lib:prologo": {
    "src": "mp3/lib-prologo.mp3",
