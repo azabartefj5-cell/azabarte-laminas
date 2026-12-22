@@ -1,6 +1,6 @@
 {
  "esquema": "4.6",
- "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@3fecaaa6f703e6d6c2c82e68a3d3849599961d20/voz/narrativa",
+ "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@52f84b25b9beaddecfbf1b31fd86b572680b465a/voz/narrativa",
  "voz": {
   "motor": "Google Gemini TTS",
   "modelo": "gemini-3.8-flash-tts",
@@ -1381,7 +1381,8 @@
    "bytes": 1667770,
    "titulo": "Eugenia",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-12-22T12:50:13Z"
+   "generado": "2026-12-22T12:50:13Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@52f84b25b9beaddecfbf1b31fd86b572680b465a/voz/narrativa"
   },
   "lib:prologo": {
    "src": "mp3/lib-prologo.mp3",
