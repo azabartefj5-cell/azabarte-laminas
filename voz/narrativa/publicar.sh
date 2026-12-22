@@ -24,6 +24,33 @@ purga() {
   curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${GITHUB_REF_NAME}/voz/narrativa/audio.json" \
     || echo "No se ha podido purgar la caché de jsDelivr; se renovará sola en unas horas."
 }
+# Comprobar (22-12-2026): justo después de purgar, jsDelivr ha llegado a responder 403 «Package size exceeded the
+# configured limit of 50 MB» al pedir el manifiesto por la rama (el repositorio pesa más de 1 GB) y a guardar ese
+# error en su caché; mientras dura, la web no ve las pistas nuevas y sigue con las que ya tenía. Se pide el
+# manifiesto en la misma dirección que usa la web y, si no llega el que se acaba de subir, se purga otra vez tras
+# una espera. Seis intentos (unos cinco minutos); un fallo no para nada.
+comprueba() {
+  local url="https://cdn.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${GITHUB_REF_NAME}/voz/narrativa/audio.json"
+  local esperado servido codigo i
+  esperado=$(git show HEAD:voz/narrativa/audio.json | sha1sum | cut -d' ' -f1)
+  servido=$(mktemp)
+  for i in 1 2 3 4 5 6; do
+    sleep $((i * 15))
+    codigo=$(curl -sS -o "$servido" -w '%{http_code}' --max-time 120 "$url") || codigo=000
+    if [ "$codigo" = 200 ] && [ "$(sha1sum < "$servido" | cut -d' ' -f1)" = "$esperado" ]; then
+      echo "jsDelivr ya sirve el manifiesto nuevo."
+      rm -f "$servido"; return 0
+    fi
+    if [ "$codigo" = 200 ]; then
+      echo "jsDelivr sirve todavía el manifiesto anterior (intento $i); se purga otra vez."
+    else
+      echo "jsDelivr responde $codigo al pedir el manifiesto (intento $i): $(head -c 160 "$servido" | tr -d '\r\n'); se purga otra vez."
+    fi
+    purga
+  done
+  rm -f "$servido"
+  echo "::warning title=jsDelivr::Tras seis purgas no sirve el manifiesto nuevo; la web usa las pistas que ya tenía hasta que se renueve su caché."
+}
 # 1) Los MP3 y los textos primero; el manifiesto aún no, para que nunca apunte a MP3 que no están.
 git add -A voz/narrativa
 git reset -q voz/narrativa/audio.json
@@ -63,9 +90,11 @@ if ! git diff --cached --quiet; then
   purga
   echo "Calentando en jsDelivr los audios recién publicados…"
   calienta || true
+  comprueba || true
 elif [ "${PURGA_SIEMPRE:-}" = "1" ]; then
   echo "El manifiesto ya estaba al día; se purga la caché para que se vea."
   purga
+  comprueba || true
 else
   echo "El manifiesto no cambia."
 fi
