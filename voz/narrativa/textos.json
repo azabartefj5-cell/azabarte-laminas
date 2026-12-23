@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 593990,
+ "total_caracteres": 594064,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -91,11 +91,11 @@
     },
     {
      "k": "p",
-     "x": "Las actas de 1912 y 1914 nombran a los padres de Francisco y de Vicenta solo por el nombre de pila: Pablo y María, Francisco y Tomasa. Así se hacía entonces, y así se pierde la mitad de un nombre en cada generación. Los apellidos los da otra acta del mismo juzgado, la del nacimiento de Venus, en 1876: sus abuelos eran Pablo Azabarte Cardoz y María Galindo Fides, por parte de padre, y Francisco Navarro y Tomasa Fidez, por parte de madre. Los libros de la parroquia, que se guardan en el Archivo Diocesano de Cuenca, dan un paso más atrás. En ellos está Pedro Azabarte, que se casó en Las Pedroñeras el 8 de enero de 1798 con María Parrilla y que, viudo, volvió a casarse en 1805 con Manuela de Cardos. En febrero de 1809 bautizaron a su hijo Pablo Pascasio."
+     "x": "Las actas de 1912 y 1914 nombran a los padres de Francisco y de Vicenta solo por el nombre de pila: Pablo y María, Francisco y Tomasa. Así se hacía entonces, y así se pierde la mitad de un nombre en cada generación. Los apellidos los da otra acta del mismo juzgado, la del nacimiento de Venus, en 1876: sus abuelos eran Pablo Azabarte Cardoz y María Galindo Fides, por parte de padre, y Francisco Navarro y Tomasa Fidez, por parte de madre. Los libros de la parroquia, que se guardan en el Archivo Diocesano de Cuenca, dan un paso más atrás. En ellos está Pedro Azabarte, que se casó en Las Pedroñeras el 8 de enero de 1798 con María Parrilla y que, viudo, volvió a casarse en 1805 con Manuela de Cardoz. En febrero de 1809 bautizaron a su hijo Pablo Pascasio."
     },
     {
      "k": "p",
-     "x": "Ese Pablo, nacido en 1809, es el Pablo que el acta de 1912 nombra como padre de Francisco. Lo dice el segundo apellido que le da el acta de 1876, Cardoz, que es el de su madre, Manuela, escrito como lo oyó otro secretario: un Pablo Azabarte hijo de una Cardos, en el mismo pueblo y con la edad justa, no deja sitio a otro. Lo que durante semanas se contó como probable se cuenta ya como seguro, y con ello queda soldado el eslabón entre Pedro, el de 1798, y la familia de hoy."
+     "x": "Ese Pablo, nacido en 1809, es el Pablo que el acta de 1912 nombra como padre de Francisco. Lo dice el segundo apellido que le da el acta de 1876, Cardoz, que es el de su madre, Manuela, escrito como lo oyó otro secretario: un Pablo Azabarte hijo de una Cardoz, en el mismo pueblo y con la edad justa, no deja sitio a otro. Lo que durante semanas se contó como probable se cuenta ya como seguro, y con ello queda soldado el eslabón entre Pedro, el de 1798, y la familia de hoy."
     },
     {
      "k": "p",
@@ -158,7 +158,7 @@
      "x": "Un nombre repetido en un papel viejo no convierte a nadie en pariente."
     }
    ],
-   "huella": "cdeb5b44d906baf4fce67e7ab12bf23c87a0a2f4f48763d98613b097c52315ff",
+   "huella": "fe1e70e1835214ecb63c45e53e676e2fd87c6238e47e743c0ceb1c66130f4797",
    "chars": 11107
   },
   {
@@ -663,7 +663,7 @@
     },
     {
      "k": "cl",
-     "x": "Pedro Azabarte se casó en Las Pedroñeras el 8 de enero de 1798 con María Parrilla y, ya viudo, el 5 de octubre de 1805 con Manuela de Cardos. Su hermana María se casó un mes después que él."
+     "x": "Pedro Azabarte se casó en Las Pedroñeras el 8 de enero de 1798 con María Parrilla y, ya viudo, el 5 de octubre de 1805 con Manuela de Cardoz. Su hermana María se casó un mes después que él."
     },
     {
      "k": "cl",
@@ -707,11 +707,11 @@
     },
     {
      "k": "p",
-     "x": "María Parrilla no vivió mucho. El 5 de octubre de 1805 Pedro, «viudo de María Parrilla», se casó por segunda vez, ahora con Manuela de Cardos, que también había enviudado: su primer marido se llamaba Manuel Cavera. Antes de la boda se leyeron en la iglesia las amonestaciones, los días 21, 22 y 29 de septiembre."
+     "x": "María Parrilla no vivió mucho. El 5 de octubre de 1805 Pedro, «viudo de María Parrilla», se casó por segunda vez, ahora con Manuela de Cardoz, que también había enviudado: su primer marido se llamaba Manuel Cavera. Antes de la boda se leyeron en la iglesia las amonestaciones, los días 21, 22 y 29 de septiembre."
     },
     {
      "k": "p",
-     "x": "El apellido de Manuela no se escribe igual en todas partes. El cura que la casó puso «de Carlos»; el que bautizó a su hijo cuatro años después, «de Cardos». Eran dos manos distintas que oyeron el mismo nombre, y faltaba un tercer papel para saber cuál de las dos acertó. Llegó en 1876, de otra mano y de otra oficina: el secretario del juzgado que inscribió a su bisnieto Venus escribió que el abuelo del niño era Pablo Azabarte «Cardoz». Dos papeles contra uno: en esta historia se la llama ya Manuela de Cardos."
+     "x": "El apellido de Manuela no se escribe igual en todas partes. El cura que la casó puso «de Carlos»; el que bautizó a su hijo cuatro años después, «de Cardos». Eran dos manos distintas que oyeron el mismo nombre, y faltaba un tercer papel para saber cuál de las dos acertó. Llegó en 1876, de otra mano y de otra oficina: el secretario del juzgado que inscribió a su bisnieto Venus escribió que el abuelo del niño era Pablo Azabarte «Cardoz», con d y con z. Esa es la forma que aquí se sigue: en esta historia se la llama Manuela de Cardoz."
     },
     {
      "k": "p",
@@ -739,7 +739,7 @@
     },
     {
      "k": "p",
-     "x": "En esa partida el apellido del padre sale escrito de dos maneras, «Azavarte» en el texto y «Azabarte» al margen, con v en una línea y con b en la otra. No es un descuido raro: la b y la v sonaban igual, y cada escribiente ponía la que le parecía. Los abuelos por parte de madre fueron Francisco de Cardos y Catalina Carrión. Los de parte de padre, Francisco y María Mateo Cantero, y de ellos el cura escribió algo más: eran naturales de Belmonte."
+     "x": "En esa partida el apellido del padre sale escrito de dos maneras, «Azavarte» en el texto y «Azabarte» al margen, con v en una línea y con b en la otra. No es un descuido raro: la b y la v sonaban igual, y cada escribiente ponía la que le parecía. Los abuelos por parte de madre fueron Francisco de Cardoz y Catalina Carrión. Los de parte de padre, Francisco y María Mateo Cantero, y de ellos el cura escribió algo más: eran naturales de Belmonte."
     },
     {
      "k": "ct",
@@ -858,8 +858,8 @@
      "x": "Al mirarlos juntos se ve lo que esta historia tiene resuelto y lo que no. El apellido hizo muy pronto el viaje del norte a Cuenca, hacia 1535, y en el siglo dieciocho había Zabarte a pocas leguas de Las Pedroñeras. Lo que ningún papel ha cruzado todavía son los tramos que unen a unos Zabarte con otros y a todos ellos con la casa de Francisco, el padre de Pedro. En la línea, esos tramos se ven vacíos: es el hueco que queda por llenar."
     }
    ],
-   "huella": "3d40bf95067b9cf213c4087e67423eb291b21d59393dcbf01238cea5955e2423",
-   "chars": 17907
+   "huella": "402710e7e519bf9e57eaa4815a8f1ce45184f0d5888352cc9b1c2c9e66e8d4c0",
+   "chars": 17930
   },
   {
    "clave": "cap:alava",
@@ -1987,7 +1987,7 @@
     },
     {
      "k": "p",
-     "x": "La boda de 1805, en el mismo libro, es la segunda de Pedro: viudo de María Parrilla, se casa con Manuela de Cardos, a la que este cura escribe «de Carlos», viuda de Manuel Cavera, después de tres amonestaciones. En la boda anterior de la misma página figura como testigo Dámaso Azabarte, hermano de Pedro. El bautizo de 1809, en el libro de bautismos que empieza en 1789, es el de Pablo Pascasio, nacido el 22 de febrero: nombra a sus padres y a sus cuatro abuelos, escribe el apellido de dos maneras y dice que los abuelos paternos eran naturales de Belmonte."
+     "x": "La boda de 1805, en el mismo libro, es la segunda de Pedro: viudo de María Parrilla, se casa con Manuela de Cardoz, a la que este cura escribe «de Carlos», viuda de Manuel Cavera, después de tres amonestaciones. En la boda anterior de la misma página figura como testigo Dámaso Azabarte, hermano de Pedro. El bautizo de 1809, en el libro de bautismos que empieza en 1789, es el de Pablo Pascasio, nacido el 22 de febrero: nombra a sus padres y a sus cuatro abuelos, escribe el apellido de dos maneras y dice que los abuelos paternos eran naturales de Belmonte."
     },
     {
      "k": "p",
@@ -2054,7 +2054,7 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "a41acd8f340d3dfd1ac082b453cc5d706c4850563d39a20df07b4543bb1e4400",
+   "huella": "fa460416291810ac6452323966b661469ad0c3f6cc828c01c14a0eb08287823b",
    "chars": 10016
   },
   {
@@ -3836,11 +3836,11 @@
     },
     {
      "k": "p",
-     "x": "De María Parrilla solo se sabe que murió antes de octubre de 1805. Ningún papel conocido dice cuándo ni de qué, y de su matrimonio con Pedro no se conoce ningún hijo. El 5 de octubre de 1805 Pedro, «viudo de María Parrilla», se casó por segunda vez. La novia, Manuela de Carlos, había enviudado también: su primer marido se llamaba Manuel Cavera. Las amonestaciones se leyeron los días 21, 22 y 29 de septiembre sin que nadie alegara impedimento, y el cura anotó que esta vez no hubo consentimiento de los padres, porque quien ya había estado casado no lo necesitaba. Fueron testigos Juan Gilbert y Rufino de Haro."
+     "x": "De María Parrilla solo se sabe que murió antes de octubre de 1805. Ningún papel conocido dice cuándo ni de qué, y de su matrimonio con Pedro no se conoce ningún hijo. El 5 de octubre de 1805 Pedro, «viudo de María Parrilla», se casó por segunda vez. La novia, Manuela de Cardoz, había enviudado también: su primer marido se llamaba Manuel Cavera. Las amonestaciones se leyeron los días 21, 22 y 29 de septiembre sin que nadie alegara impedimento, y el cura anotó que esta vez no hubo consentimiento de los padres, porque quien ya había estado casado no lo necesitaba. Fueron testigos Juan Gilbert y Rufino de Haro."
     },
     {
      "k": "p",
-     "x": "El apellido de Manuela no se escribe igual en todas partes. El cura que la casó puso «Manuela de Carlos» en el texto y «Manuela Carlos» al margen, con una l bien clara; el que bautizó a su hijo cuatro años después escribió «de Cardos», y también sin ninguna duda. En 1876, el acta de nacimiento de su bisnieto Venus dio a su hijo Pablo el segundo apellido «Cardoz», y con dos papeles contra uno la casa era la de los de Cardos."
+     "x": "El apellido de Manuela no se escribe igual en todas partes. El cura que la casó puso «Manuela de Carlos» en el texto y «Manuela Carlos» al margen, con una l bien clara; el que bautizó a su hijo cuatro años después escribió «de Cardos», y también sin ninguna duda. En 1876, el acta de nacimiento de su bisnieto Venus dio a su hijo Pablo el segundo apellido «Cardoz», con d y con z, y esa es la forma que aquí se sigue: la casa era la de los de Cardoz."
     },
     {
      "k": "pull",
@@ -3848,11 +3848,11 @@
     },
     {
      "k": "p",
-     "x": "Era del pueblo, hija de Francisco de Cardos y de Catalina Carrión, dos vecinos de la villa cuyos nombres solo se conocen porque un cura los apuntó en la partida de su nieto."
+     "x": "Era del pueblo, hija de Francisco de Cardoz y de Catalina Carrión, dos vecinos de la villa cuyos nombres solo se conocen porque un cura los apuntó en la partida de su nieto."
     },
     {
      "k": "p",
-     "x": "En aquel tiempo las segundas bodas eran frecuentes. La muerte deshacía los matrimonios mucho antes que la vejez, y una viuda o un viudo con una casa que sacar adelante solía volver a casarse pronto. Pedro y Manuela lo hicieron así, y con ella entró en la familia otra casa del pueblo, la de los de Cardos, cuyo nombre, con una letra o con otra, sigue escrito en las dos hojas que unen a Pedro con su hijo."
+     "x": "En aquel tiempo las segundas bodas eran frecuentes. La muerte deshacía los matrimonios mucho antes que la vejez, y una viuda o un viudo con una casa que sacar adelante solía volver a casarse pronto. Pedro y Manuela lo hicieron así, y con ella entró en la familia otra casa del pueblo, la de los de Cardoz, cuyo nombre, con una letra o con otra, sigue escrito en las dos hojas que unen a Pedro con su hijo."
     },
     {
      "k": "h",
@@ -3883,8 +3883,8 @@
      "x": "Pedro y Manuela tuvieron, que se sepa, un solo hijo. Nació en febrero de 1809, en plena guerra contra los ejércitos de Napoleón, y el cura que lo bautizó se tomó el trabajo de apuntar a sus cuatro abuelos. En uno de aquellos renglones hay una línea que, por primera vez, mira fuera del pueblo."
     }
    ],
-   "huella": "0e4a2c9709aef607c06a3c3eb43400c9c819220c797ef30141462f5a3e844820",
-   "chars": 14652
+   "huella": "e1e74827b5c51aff8444d3c35b0ba99ed86239c12f1c4ae281317cb4b439b7b2",
+   "chars": 14675
   },
   {
    "clave": "lib:pascasio",
@@ -3901,7 +3901,7 @@
     },
     {
      "k": "p",
-     "x": "El 22 de febrero de 1809 nació en Las Pedroñeras el hijo de Pedro Azabarte y de Manuela de Cardos, y dos días después lo bautizaron en la iglesia de la Asunción con dos nombres, Pablo Pascasio. El segundo era, como se acostumbraba, el del santo del día, san Pascasio, un antiguo obispo de Vienne, en Francia, y el cura se lo dio también a otro niño nacido aquella misma fecha. El primero era el de su padrino, Pablo Picazo. La madrina fue Manuela Alarcón, y a los dos les advirtió el cura del parentesco espiritual, el lazo que según la Iglesia unía a los padrinos con el ahijado y con sus padres, y que les impedía casarse entre ellos."
+     "x": "El 22 de febrero de 1809 nació en Las Pedroñeras el hijo de Pedro Azabarte y de Manuela de Cardoz, y dos días después lo bautizaron en la iglesia de la Asunción con dos nombres, Pablo Pascasio. El segundo era, como se acostumbraba, el del santo del día, san Pascasio, un antiguo obispo de Vienne, en Francia, y el cura se lo dio también a otro niño nacido aquella misma fecha. El primero era el de su padrino, Pablo Picazo. La madrina fue Manuela Alarcón, y a los dos les advirtió el cura del parentesco espiritual, el lazo que según la Iglesia unía a los padrinos con el ahijado y con sus padres, y que les impedía casarse entre ellos."
     },
     {
      "k": "pull",
@@ -4060,7 +4060,7 @@
      "x": "En aquel pueblo de jornaleros había crecido, entretanto, Francisco, el hijo de Pablo y de María. Y en el mismo pueblo, casi de su misma edad, se había criado una muchacha de la casa de los Navarro. Su madre llevaba un apellido que la familia creyó siempre venido de Valencia: Fides."
     }
    ],
-   "huella": "ae9b3c06f1893d7bd43f3d4cc0e04069ba4d18de144f61b3e5ea0d8e75943229",
+   "huella": "fc271f02146f66688c031040d8c4b8f94aa9347ef672e2c6610662b3ab530be9",
    "chars": 13992
   },
   {
@@ -5884,7 +5884,7 @@
     },
     {
      "k": "p",
-     "x": "Francisco nació en Las Pedroñeras entre 1838 y 1841: su acta de defunción le da setenta y tres años en agosto de 1912, y él mismo había declarado treinta y cinco en junio de 1876, al inscribir a su hijo Venus. La familia guarda como fecha el 2 de febrero de 1839, que casa con la primera cuenta, aunque ningún papel la confirma todavía. Fue hijo de Pablo Azabarte Cardoz y de María Galindo Fides, los dos naturales del pueblo, y aquel Pablo es el Pablo Pascasio que se bautizó en la iglesia de la villa en febrero de 1809, hijo de Pedro Azabarte y de Manuela de Cardos: lo prueba el segundo apellido que le da el acta de 1876, que es el de Manuela. Todo indica que la partida de bautismo de Francisco se escribió a su tiempo, pero en uno de los libros de la parroquia que después se perdieron, los de mediados de aquel siglo. La boda de sus padres puede estar en los libros de matrimonios de aquellos años, que todavía no se han revisado."
+     "x": "Francisco nació en Las Pedroñeras entre 1838 y 1841: su acta de defunción le da setenta y tres años en agosto de 1912, y él mismo había declarado treinta y cinco en junio de 1876, al inscribir a su hijo Venus. La familia guarda como fecha el 2 de febrero de 1839, que casa con la primera cuenta, aunque ningún papel la confirma todavía. Fue hijo de Pablo Azabarte Cardoz y de María Galindo Fides, los dos naturales del pueblo, y aquel Pablo es el Pablo Pascasio que se bautizó en la iglesia de la villa en febrero de 1809, hijo de Pedro Azabarte y de Manuela de Cardoz: lo prueba el segundo apellido que le da el acta de 1876, que es el de Manuela. Todo indica que la partida de bautismo de Francisco se escribió a su tiempo, pero en uno de los libros de la parroquia que después se perdieron, los de mediados de aquel siglo. La boda de sus padres puede estar en los libros de matrimonios de aquellos años, que todavía no se han revisado."
     },
     {
      "k": "p",
@@ -5927,7 +5927,7 @@
      "x": "Allí siguen los dos, bajo la piedra que su hijo Venus labró con roca de la cueva de las canteras. La inscripción lo nombra «Francisco Azabarte Galindo», con el segundo apellido que las actas solo dejaban adivinar, repite el día de su muerte y sus setenta y tres años, y es de las más viejas que se conservan en el recinto. Se puede ir a verla. Y de aquel jornalero menudo que no se echaba atrás arrancan las ramas que hoy se reparten por el pueblo: los de Venus, los de la Boni, los de la Podruana, los Cabreros y los que salieron de su hija mayor."
     }
    ],
-   "huella": "2b4bda5d98e98e920ac08e798026184e87007d0d1ef8ee91c57ce581ea3df0ca",
+   "huella": "5b4bb220dbb97fd33fe786ee54aeb5e72f697fb1bbe3246220029524929c0d52",
    "chars": 6455
   },
   {
@@ -6128,7 +6128,7 @@
     },
     {
      "k": "p",
-     "x": "Aquel matrimonio duró poco. María Parrilla murió antes de 1805, y de aquellos años no se conoce ningún hijo. El 5 de octubre de 1805 Pedro, viudo, se casó por segunda vez con Manuela de Cardos, a la que este cura escribe «de Carlos», viuda a su vez de Manuel Cavera y natural también de la villa. El cura anotó que esta vez no hubo consentimiento de los padres: quien ya había estado casado no lo necesitaba. Fueron testigos Juan Gilbert y Rufino de Haro. En la misma hoja del libro, unas líneas más arriba, figura como testigo de otra boda de aquellos días su hermano Dámaso."
+     "x": "Aquel matrimonio duró poco. María Parrilla murió antes de 1805, y de aquellos años no se conoce ningún hijo. El 5 de octubre de 1805 Pedro, viudo, se casó por segunda vez con Manuela de Cardoz, a la que este cura escribe «de Carlos», viuda a su vez de Manuel Cavera y natural también de la villa. El cura anotó que esta vez no hubo consentimiento de los padres: quien ya había estado casado no lo necesitaba. Fueron testigos Juan Gilbert y Rufino de Haro. En la misma hoja del libro, unas líneas más arriba, figura como testigo de otra boda de aquellos días su hermano Dámaso."
     },
     {
      "k": "p",
@@ -6143,7 +6143,7 @@
      "x": "No se sabe cuándo nació ni cuándo murió. Pero con él empieza en el pueblo la cadena de nombres de la familia. Su hijo Pablo Pascasio es el padre de Francisco Azabarte Galindo, y Pedro es, por tanto, el tatarabuelo de Emiliano y de sus hermanos, y su apellido quedó escrito, con una letra y con otra, en los libros de su parroquia."
     }
    ],
-   "huella": "8c54b32732bcfc9278a9bd61f28458156c880f775afef627cf671afa6269ce71",
+   "huella": "4adfb952b42f943e1c86d133444e69fb55af8a815523c79dc26f120ecf6bf85d",
    "chars": 4509
   },
   {
@@ -6272,11 +6272,11 @@
    "bloques": [
     {
      "k": "nombre",
-     "x": "Pablo Pascasio Azabarte Cardos"
+     "x": "Pablo Pascasio Azabarte Cardoz"
     },
     {
      "k": "lede",
-     "x": "Pablo Pascasio nació en Las Pedroñeras el 22 de febrero de 1809, hijo de Pedro Azabarte y de Manuela de Cardos. Es el Pablo que unos treinta años después fue padre de Francisco Azabarte Galindo: lo dice el segundo apellido que le da en 1876 el acta de nacimiento de su nieto Venus, «Cardoz», el de su madre. Por él la familia enlaza con el siglo dieciocho."
+     "x": "Pablo Pascasio nació en Las Pedroñeras el 22 de febrero de 1809, hijo de Pedro Azabarte y de Manuela de Cardoz. Es el Pablo que unos treinta años después fue padre de Francisco Azabarte Galindo: lo dice el segundo apellido que le da en 1876 el acta de nacimiento de su nieto Venus, «Cardoz», el de su madre. Por él la familia enlaza con el siglo dieciocho."
     },
     {
      "k": "p",
@@ -6303,7 +6303,7 @@
      "x": "Pablo Pascasio es el bisabuelo de Emiliano y de sus hermanos, y el eslabón por el que la familia se agarra a Pedro, a Francisco y María Mateo Cantero y al siglo dieciocho. Su partida de bautismo, escrita en un invierno de guerra por un cura que lo apuntó todo, es la hoja que sostiene todo lo que hay más atrás."
     }
    ],
-   "huella": "b96f2e679bc6fd84498d65a6dd0f3c31ef6c0b689024dad868f3914794fd8f36",
+   "huella": "8c0fba799866fda78e4009e65b3cbb4f260608f30a6ec04015caabd34db0c9ac",
    "chars": 3466
   },
   {
@@ -7236,11 +7236,11 @@
    "bloques": [
     {
      "k": "nombre",
-     "x": "Pablo Azabarte Cardos"
+     "x": "Pablo Azabarte Cardoz"
     },
     {
      "k": "lede",
-     "x": "Pablo fue el padre de Francisco Azabarte Galindo y el abuelo de Venus. Es el Pablo Pascasio que nació en el pueblo en 1809: lo prueba el acta de nacimiento de su nieto Venus, de 1876, que lo llama Pablo Azabarte Cardoz, con el apellido de su madre, Manuela de Cardos."
+     "x": "Pablo fue el padre de Francisco Azabarte Galindo y el abuelo de Venus. Es el Pablo Pascasio que nació en el pueblo en 1809: lo prueba el acta de nacimiento de su nieto Venus, de 1876, que lo llama Pablo Azabarte Cardoz, con el apellido de su madre, Manuela de Cardoz."
     },
     {
      "k": "p",
@@ -7256,14 +7256,14 @@
     },
     {
      "k": "p",
-     "x": "El candidato para ser este Pablo era Pablo Pascasio, el hijo de Pedro Azabarte y Manuela de Cardos bautizado en el pueblo en febrero de 1809. Coincidían el nombre, la villa y el apellido que se esperaba, y habría tenido unos treinta años cuando nació Francisco. El árbol genealógico que guarda la familia también le daba ese nombre, pero no contaba como una prueba aparte, porque bebía de la misma memoria. La prueba la dio el acta de nacimiento de Venus, de 1876: «Pablo Azabarte Cardoz» lleva el apellido de Manuela, la madre de Pablo Pascasio, y con él los dos nombres quedan unidos. En esta galería se le había dibujado como el mismo hombre de aquel bautizo, con unos años más; era una licencia del dibujo, y el papel le ha dado la razón."
+     "x": "El candidato para ser este Pablo era Pablo Pascasio, el hijo de Pedro Azabarte y Manuela de Cardoz bautizado en el pueblo en febrero de 1809. Coincidían el nombre, la villa y el apellido que se esperaba, y habría tenido unos treinta años cuando nació Francisco. El árbol genealógico que guarda la familia también le daba ese nombre, pero no contaba como una prueba aparte, porque bebía de la misma memoria. La prueba la dio el acta de nacimiento de Venus, de 1876: «Pablo Azabarte Cardoz» lleva el apellido de Manuela, la madre de Pablo Pascasio, y con él los dos nombres quedan unidos. En esta galería se le había dibujado como el mismo hombre de aquel bautizo, con unos años más; era una licencia del dibujo, y el papel le ha dado la razón."
     },
     {
      "k": "p",
      "x": "Murió antes de agosto de 1871: aquel mes su mujer, María, fue al juzgado a declarar la muerte de una nieta y se dijo ya viuda, y en 1876 el acta de nacimiento de Venus lo da por difunto. Por Francisco, Pablo es el abuelo de Venus Azabarte Navarro y el bisabuelo de Emiliano y de sus hermanos, y con él la familia enlaza hacia atrás con Pedro, con los padres de Pedro y con el siglo dieciocho: era el eslabón que faltaba por soldar, y de él cuelga todo lo que hay más atrás."
     }
    ],
-   "huella": "8deac19a69f4a65e1e76cb0d831cd21a4892e38bdf7205b244459d4bda79eac1",
+   "huella": "fea3f2810f05e58753d3baefe0ea5a107b84ab4faa19980aca30dd693f76040e",
    "chars": 3402
   },
   {
@@ -7433,11 +7433,11 @@
    "bloques": [
     {
      "k": "nombre",
-     "x": "Manuela de Cardos (o de Carlos)"
+     "x": "Manuela de Cardoz (o de Carlos)"
     },
     {
      "k": "lede",
-     "x": "Manuela de Cardos fue la segunda mujer de Pedro Azabarte y la madre de Pablo Pascasio. Llegó a esa boda viuda, como él, y su apellido se escribió de tres maneras: «de Carlos», «de Cardos» y, en el apellido de su hijo, «Cardoz»."
+     "x": "Manuela de Cardoz fue la segunda mujer de Pedro Azabarte y la madre de Pablo Pascasio. Llegó a esa boda viuda, como él, y su apellido se escribió de tres maneras: «de Carlos», «de Cardos» y, en el apellido de su hijo, «Cardoz»."
     },
     {
      "k": "p",
@@ -7453,15 +7453,15 @@
     },
     {
      "k": "p",
-     "x": "Su apellido es un pequeño ejemplo de cómo se escribía entonces. En la boda de 1805 el cura la llamó «Manuela de Carlos» en el texto y «Manuela Carlos» al margen, con una l bien clara. Cuatro años después, en el bautizo, otra mano escribió «de Cardos», y también sin ninguna duda. Las dos formas se conservan, porque ninguna es un error: los apellidos se escribían de oído, y cada cual ponía lo que oía. Hay además un tercer papel: en 1876, al inscribir el nacimiento de Venus, el juzgado escribió el nombre de su hijo con los dos apellidos, «Pablo Azabarte Cardoz». Son dos papeles contra uno, y la casa de Manuela era la de los de Cardos."
+     "x": "Su apellido es un pequeño ejemplo de cómo se escribía entonces. En la boda de 1805 el cura la llamó «Manuela de Carlos» en el texto y «Manuela Carlos» al margen, con una l bien clara. Cuatro años después, en el bautizo, otra mano escribió «de Cardos», y también sin ninguna duda. Las dos formas se conservan, porque ninguna es un error: los apellidos se escribían de oído, y cada cual ponía lo que oía. Hay además un tercer papel: en 1876, al inscribir el nacimiento de Venus, el juzgado escribió el nombre de su hijo con los dos apellidos, «Pablo Azabarte Cardoz». Esa última forma, con d y con z, es la que aquí se sigue: la casa de Manuela era la de los de Cardoz."
     },
     {
      "k": "p",
-     "x": "No se sabe cuándo nació ni cuándo murió. Por Pablo Pascasio, el padre de Francisco Azabarte Galindo, Manuela es la tatarabuela de Emiliano y de sus hermanos. Con ella entró en la familia una casa del pueblo, la de los de Cardos, y su nombre sigue escrito, de una manera o de otra, en las hojas que unen a Pedro con su hijo y a su hijo con Francisco."
+     "x": "No se sabe cuándo nació ni cuándo murió. Por Pablo Pascasio, el padre de Francisco Azabarte Galindo, Manuela es la tatarabuela de Emiliano y de sus hermanos. Con ella entró en la familia una casa del pueblo, la de los de Cardoz, y su nombre sigue escrito, de una manera o de otra, en las hojas que unen a Pedro con su hijo y a su hijo con Francisco."
     }
    ],
-   "huella": "23b0f641e690865e9791fe60d1f6a5f381ef54876b27ada106b75d258f595ad3",
-   "chars": 2464
+   "huella": "2abf584695497d7aa46496e6283cda57945e810338041c25391c90ccc80c5d84",
+   "chars": 2492
   },
   {
    "clave": "pj:P095",
@@ -7646,20 +7646,20 @@
   },
   {
    "clave": "pj:P154",
-   "titulo": "Francisco de Cardos",
+   "titulo": "Francisco de Cardoz",
    "tipo": "pj",
    "bloques": [
     {
      "k": "nombre",
-     "x": "Francisco de Cardos (o de Carlos)"
+     "x": "Francisco de Cardoz (o de Carlos)"
     },
     {
      "k": "lede",
-     "x": "Francisco de Cardos fue el padre de Manuela, la segunda mujer de Pedro Azabarte, y el abuelo materno de Pablo Pascasio. Sale una sola vez en toda esta historia, en un renglón escrito en 1809."
+     "x": "Francisco de Cardoz fue el padre de Manuela, la segunda mujer de Pedro Azabarte, y el abuelo materno de Pablo Pascasio. Sale una sola vez en toda esta historia, en un renglón escrito en 1809."
     },
     {
      "k": "p",
-     "x": "Se le conoce por la partida de bautismo de su nieto Pablo Pascasio, en febrero de 1809, donde el cura anotó a los cuatro abuelos del niño. De él escribió solo el nombre de pila, Francisco, junto al de su mujer, Catalina Carrión, y añadió que eran de la villa. El apellido que aquí lleva es el de su hija, que la boda de 1805 escribe «de Carlos» y el bautizo de 1809 «de Cardos». En 1876, al inscribir el nacimiento de Venus, el juzgado llamó a Pablo Pascasio «Pablo Azabarte Cardoz», y con dos papeles contra uno la casa era la de los de Cardos."
+     "x": "Se le conoce por la partida de bautismo de su nieto Pablo Pascasio, en febrero de 1809, donde el cura anotó a los cuatro abuelos del niño. De él escribió solo el nombre de pila, Francisco, junto al de su mujer, Catalina Carrión, y añadió que eran de la villa. El apellido que aquí lleva es el de su hija, que la boda de 1805 escribe «de Carlos» y el bautizo de 1809 «de Cardos». En 1876, al inscribir el nacimiento de Venus, el juzgado llamó a Pablo Pascasio «Pablo Azabarte Cardoz», y con dos papeles contra uno la casa era la de los de Cardoz."
     },
     {
      "k": "p",
@@ -7667,14 +7667,14 @@
     },
     {
      "k": "p",
-     "x": "Conviene no confundirlo con otros. En pocas generaciones esta historia reúne varios hombres llamados Francisco: el padre de Pedro, natural de Belmonte; este Francisco de Cardos; Francisco Navarro, el padre de la abuela Vicenta; y Francisco Azabarte Galindo, el marido de Vicenta. Era un nombre muy extendido, y en los libros de la parroquia cada uno se distingue solo por su mujer y por sus hijos."
+     "x": "Conviene no confundirlo con otros. En pocas generaciones esta historia reúne varios hombres llamados Francisco: el padre de Pedro, natural de Belmonte; este Francisco de Cardoz; Francisco Navarro, el padre de la abuela Vicenta; y Francisco Azabarte Galindo, el marido de Vicenta. Era un nombre muy extendido, y en los libros de la parroquia cada uno se distingue solo por su mujer y por sus hijos."
     },
     {
      "k": "p",
      "x": "Pablo Pascasio es el padre de Francisco Azabarte Galindo, y por eso este Francisco es antepasado directo de toda la familia, cinco generaciones por encima de Emiliano. De su vida no queda más que su nombre al pie de la partida de un nieto; y de ese renglón, con el de su mujer, cuelga toda una rama de la familia."
     }
    ],
-   "huella": "b40fbc6d27860b9ea6e790f08f7d4a039d16bb7a1964d6e167e9798e0af54b42",
+   "huella": "8d4ce906dfaec67e6981bb6171bf24a35f5e81e12273ace4aa063eb5122cee0e",
    "chars": 1757
   },
   {
@@ -7688,11 +7688,11 @@
     },
     {
      "k": "lede",
-     "x": "Catalina Carrión fue la madre de Manuela de Cardos y la abuela materna de Pablo Pascasio. Se la conoce por un solo renglón, escrito en 1809."
+     "x": "Catalina Carrión fue la madre de Manuela de Cardoz y la abuela materna de Pablo Pascasio. Se la conoce por un solo renglón, escrito en 1809."
     },
     {
      "k": "p",
-     "x": "Catalina era la mujer de Francisco de Cardos y la madre de Manuela, la segunda esposa de Pedro Azabarte. Los dos eran de Las Pedroñeras. Su nombre aparece una sola vez: en febrero de 1809, al bautizar a su nieto Pablo Pascasio, el cura anotó a los cuatro abuelos del niño, y a ella la escribió con nombre y apellido."
+     "x": "Catalina era la mujer de Francisco de Cardoz y la madre de Manuela, la segunda esposa de Pedro Azabarte. Los dos eran de Las Pedroñeras. Su nombre aparece una sola vez: en febrero de 1809, al bautizar a su nieto Pablo Pascasio, el cura anotó a los cuatro abuelos del niño, y a ella la escribió con nombre y apellido."
     },
     {
      "k": "p",
@@ -7703,7 +7703,7 @@
      "x": "No se sabe cuándo nació ni cuándo murió, ni cuántos hijos tuvo además de Manuela. Pablo Pascasio es el padre de Francisco Azabarte Galindo, así que Catalina es antepasada directa de toda la familia, la madre de la tatarabuela de Emiliano. Está en esta historia porque un cura, un día de invierno de 1809, se tomó el trabajo de escribir su nombre entero."
     }
    ],
-   "huella": "12a136965ea9bef9ef81d080ec53c61c46e1339fea9029db08771bbd630e479f",
+   "huella": "1b91d870e3a91a3d09699b9c789a91427f86f076607134038e109038de2723ea",
    "chars": 1092
   },
   {
