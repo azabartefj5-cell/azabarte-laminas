@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 594064,
+ "total_caracteres": 594036,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -7433,7 +7433,7 @@
    "bloques": [
     {
      "k": "nombre",
-     "x": "Manuela de Cardoz (o de Carlos)"
+     "x": "Manuela de Cardoz"
     },
     {
      "k": "lede",
@@ -7460,8 +7460,8 @@
      "x": "No se sabe cuándo nació ni cuándo murió. Por Pablo Pascasio, el padre de Francisco Azabarte Galindo, Manuela es la tatarabuela de Emiliano y de sus hermanos. Con ella entró en la familia una casa del pueblo, la de los de Cardoz, y su nombre sigue escrito, de una manera o de otra, en las hojas que unen a Pedro con su hijo y a su hijo con Francisco."
     }
    ],
-   "huella": "2abf584695497d7aa46496e6283cda57945e810338041c25391c90ccc80c5d84",
-   "chars": 2492
+   "huella": "409095bd698174e3583d38c4cd0e6d2238ca47cf08ef779f6ea95686cb5884bd",
+   "chars": 2478
   },
   {
    "clave": "pj:P095",
@@ -7651,7 +7651,7 @@
    "bloques": [
     {
      "k": "nombre",
-     "x": "Francisco de Cardoz (o de Carlos)"
+     "x": "Francisco de Cardoz"
     },
     {
      "k": "lede",
@@ -7674,8 +7674,8 @@
      "x": "Pablo Pascasio es el padre de Francisco Azabarte Galindo, y por eso este Francisco es antepasado directo de toda la familia, cinco generaciones por encima de Emiliano. De su vida no queda más que su nombre al pie de la partida de un nieto; y de ese renglón, con el de su mujer, cuelga toda una rama de la familia."
     }
    ],
-   "huella": "8d4ce906dfaec67e6981bb6171bf24a35f5e81e12273ace4aa063eb5122cee0e",
-   "chars": 1757
+   "huella": "6884a929d0b7fe0086766fbac2ec84aca8cb8cfd8b042bfac88cc79ee1e9c51c",
+   "chars": 1743
   },
   {
    "clave": "pj:P155",
