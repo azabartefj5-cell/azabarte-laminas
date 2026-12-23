@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 593726,
+ "total_caracteres": 593990,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -67,7 +67,7 @@
     },
     {
      "k": "p",
-     "x": "Los dos primeros papeles de esta historia son dos actas de defunción del Registro Civil de Las Pedroñeras. La primera, del 8 de agosto de 1912, dice que aquel día murió en su casa Francisco Azabarte Galindo, jornalero —un hombre que trabajaba la tierra de otros a cambio de un jornal—, de setenta y tres años, casado con Vicenta Navarro e hijo de Pablo y de María. La segunda, del 8 de febrero de 1914, cuenta la muerte de Vicenta Navarro Fides, de setenta y ocho años, viuda de Francisco, en la calle Fray Luis de León. Con esas dos hojas la familia tiene un punto de partida firme: un matrimonio del mismo pueblo, él nacido hacia 1839 y ella entre 1835 y 1843, según se crea a su acta o a su lápida, con tres hijos vivos al morir, Venus, Produana y Bonifacia."
+     "x": "Los dos primeros papeles de esta historia son dos actas de defunción del Registro Civil de Las Pedroñeras. La primera, del 8 de agosto de 1912, dice que aquel día murió en su casa Francisco Azabarte Galindo, jornalero —un hombre que trabajaba la tierra de otros a cambio de un jornal—, de setenta y tres años, casado con Vicenta Navarro e hijo de Pablo y de María. La segunda, del 8 de febrero de 1914, cuenta la muerte de Vicenta Navarro Fides, de setenta años, viuda de Francisco, en la calle Fray Luis de León. Con esas dos hojas la familia tiene un punto de partida firme: un matrimonio del mismo pueblo, él nacido hacia 1839 y ella hacia 1843, con tres hijos vivos al morir, Venus, Produana y Bonifacia."
     },
     {
      "k": "p",
@@ -158,8 +158,8 @@
      "x": "Un nombre repetido en un papel viejo no convierte a nadie en pariente."
     }
    ],
-   "huella": "087ac9ca9e5b258e9237553983d1ceb5f448b32c043543009fc3c49f88609c0d",
-   "chars": 11160
+   "huella": "cdeb5b44d906baf4fce67e7ab12bf23c87a0a2f4f48763d98613b097c52315ff",
+   "chars": 11107
   },
   {
    "clave": "cap:pueblo",
@@ -1536,7 +1536,7 @@
     },
     {
      "k": "cl",
-     "x": "Vicenta Navarro Fides murió el 8 de febrero de 1914, a los setenta y ocho, en su casa de la calle Fray Luis de León."
+     "x": "Vicenta Navarro Fides murió el 8 de febrero de 1914, a los setenta, en su casa de la calle Fray Luis de León."
     },
     {
      "k": "cl",
@@ -1592,11 +1592,11 @@
     },
     {
      "k": "p",
-     "x": "Año y medio después, a las ocho de la mañana, murió Vicenta Navarro Fides en su casa de la calle Fray Luis de León, de «debilidad senil», con setenta y ocho años. Era la manera en que los médicos de entonces escribían que una persona se había apagado de vieja, sin otra enfermedad a la que echar la culpa. A las once, el mismo Manuel Lorente Izquierdo, ahora «empleado», fue a declararlo, esta vez «por la familia». El secretario era el mismo, Eusebio Guijarro."
+     "x": "Año y medio después, a las ocho de la mañana, murió Vicenta Navarro Fides en su casa de la calle Fray Luis de León, de «debilidad senil», con setenta años. Era la manera en que los médicos de entonces escribían que una persona se había apagado de vieja, sin otra enfermedad a la que echar la culpa. A las once, el mismo Manuel Lorente Izquierdo, ahora «empleado», fue a declararlo, esta vez «por la familia». El secretario era el mismo, Eusebio Guijarro."
     },
     {
      "k": "p",
-     "x": "Vicenta era viuda de Francisco Azabarte y dejaba tres hijos: Venus, Semproniana —así lo escribió este secretario; se había leído «Ambrosiana»— y Bonifacia. Era hija de Francisco y de Tomasa, difuntos y naturales de la villa. Había testado ante el notario don Enrique Serrano Martí, y la enterraron también en Santa Catalina. Cuando aquel cementerio se cerró, según se recuerda en casa, sus nietos pagaron el traslado de los dos al cementerio nuevo, con la piedra que había labrado su hijo Venus, y allí siguen. La lápida repite la fecha y la edad del acta de Francisco, y escribe con todas las letras el apellido Galindo. A Vicenta le pone el mismo día que el acta, el 8 de febrero de 1914, pero setenta y un años en vez de setenta y ocho: una de las dos cuentas se equivocó. Hoy pesa más la de la piedra: con setenta y ocho años habría tenido a su hija Bonifacia, hacia 1888, pasados los cincuenta, y con setenta y uno, hacia los cuarenta y cinco. Mientras no aparezca su partida de bautismo, se guardan las dos. Abajo, la dedicatoria del hijo: «su desconsolado hijo les dedica este recuerdo»."
+     "x": "Vicenta era viuda de Francisco Azabarte y dejaba tres hijos: Venus, Semproniana —así lo escribió este secretario; se había leído «Ambrosiana»— y Bonifacia. Era hija de Francisco y de Tomasa, difuntos y naturales de la villa. Había testado ante el notario don Enrique Serrano Martí, y la enterraron también en Santa Catalina. Cuando aquel cementerio se cerró, según se recuerda en casa, sus nietos pagaron el traslado de los dos al cementerio nuevo, con la piedra que había labrado su hijo Venus, y allí siguen. La lápida repite la fecha y la edad del acta de Francisco, y escribe con todas las letras el apellido Galindo. A Vicenta le pone el mismo día que el acta, el 8 de febrero de 1914, y setenta y un años donde el juzgado escribió setenta: un año de diferencia, que era lo corriente cuando la edad se decía de memoria. Durante un tiempo se leyó en el acta «setenta y ocho»; el renglón dice «setenta años». Vicenta nació, pues, hacia 1843, y tuvo a su hija Bonifacia, hacia 1888, con unos cuarenta y cinco. El día lo dirá su partida de bautismo, si aparece. Abajo, la dedicatoria del hijo: «su desconsolado hijo les dedica este recuerdo»."
     },
     {
      "k": "pie",
@@ -1612,7 +1612,7 @@
     },
     {
      "k": "p",
-     "x": "Tampoco dan la fecha de nacimiento. Dan la edad, y de la edad sale una horquilla de un año: por eso de Francisco se dice que nació entre el verano de 1838 y el de 1839, y de Vicenta, hacia 1835 o 1836. Las fechas exactas estarán en sus bautizos, si algún día aparecen."
+     "x": "Tampoco dan la fecha de nacimiento. Dan la edad, y de la edad sale una horquilla de un año: por eso de Francisco se dice que nació entre el verano de 1838 y el de 1839, y de Vicenta, entre 1843 y 1844. Las fechas exactas estarán en sus bautizos, si algún día aparecen."
     },
     {
      "k": "pull",
@@ -1635,8 +1635,8 @@
      "x": "Cuando alguien hacía testamento, vendía una tierra o daba un poder, lo hacía ante un notario, al que antes se llamaba escribano. El notario escribía el documento, lo hacía firmar y guardaba el original en un libro que se encuadernaba cada año: el protocolo. Pasados cien años, esos libros van a los archivos históricos de cada provincia, donde se pueden consultar. Muchos secretos de familia duermen allí."
     }
    ],
-   "huella": "415165c435e50cc3ea6ae51a33af0846d0e3b6822f84167ea40db4c58af20196",
-   "chars": 7574
+   "huella": "4c78ce919e00ecc5bb34f98b8794585ad7d615d896788258f43b6224b298754e",
+   "chars": 7609
   },
   {
    "clave": "cap:contexto",
@@ -1971,7 +1971,7 @@
     },
     {
      "k": "p",
-     "x": "Las otras dos son las de los abuelos de toda la familia. El acta número noventa y siete, del 8 de agosto de 1912, es la de Francisco Azabarte Galindo: dice que era jornalero, que tenía setenta y tres años, que era hijo de Pablo y de María —se había leído «Blasa»— y que dejaba tres hijos. El acta número sesenta y dos, del 8 de febrero de 1914, es la de Vicenta Navarro Fides: dice que vivía en la calle Fray Luis de León, que tenía setenta y ocho años, que era hija de Francisco y de Tomasa y que dejaba los mismos tres hijos, con el nombre de la hija del medio cambiado. Las dos se cuentan con detalle en «Dos actas, dos muertes»."
+     "x": "Las otras dos son las de los abuelos de toda la familia. El acta número noventa y siete, del 8 de agosto de 1912, es la de Francisco Azabarte Galindo: dice que era jornalero, que tenía setenta y tres años, que era hijo de Pablo y de María —se había leído «Blasa»— y que dejaba tres hijos. El acta número sesenta y dos, del 8 de febrero de 1914, es la de Vicenta Navarro Fides: dice que vivía en la calle Fray Luis de León, que tenía setenta años, que era hija de Francisco y de Tomasa y que dejaba los mismos tres hijos, con el nombre de la hija del medio cambiado. Las dos se cuentan con detalle en «Dos actas, dos muertes»."
     },
     {
      "k": "p",
@@ -2054,8 +2054,8 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "9f4738f6e3a4f57a35ce7b48f63cd78812a742cb60d4ef977c012cac59640d6f",
-   "chars": 10023
+   "huella": "a41acd8f340d3dfd1ac082b453cc5d706c4850563d39a20df07b4543bb1e4400",
+   "chars": 10016
   },
   {
    "clave": "cap:barchin",
@@ -4178,7 +4178,7 @@
     },
     {
      "k": "p",
-     "x": "En aquella casa nació Vicenta entre 1835 y 1843: su acta de defunción le da setenta y ocho años, y la piedra de su sepultura, setenta y uno. Tuvo dos hermanos, Francisco y Juan. Así los nombra por escrito, en una carta de septiembre de 2026, su bisnieto Francisco Gallardo Azabarte, y según se recuerda Juan era unos años menor que ella. La abuela de toda la familia creció, pues, en una casa pobre del pueblo, con dos hermanos varones y una madre de apellido Fides."
+     "x": "En aquella casa nació Vicenta hacia 1843: su acta de defunción le da setenta años, y la piedra de su sepultura, setenta y uno. Tuvo dos hermanos, Francisco y Juan. Así los nombra por escrito, en una carta de septiembre de 2026, su bisnieto Francisco Gallardo Azabarte. La abuela de toda la familia creció, pues, en una casa pobre del pueblo, con dos hermanos varones y una madre de apellido Fides."
     },
     {
      "k": "p",
@@ -4205,8 +4205,8 @@
      "x": "Vicenta se casó con un jornalero del pueblo casi de su misma edad, Francisco Azabarte Galindo, el hijo de Pablo y de María. Ningún papel conocido dice todavía cuándo. Empezaron sin más capital que sus brazos, y con ellos la historia llega por fin a la pareja cuyos nombres guarda la piedra clara del cementerio."
     }
    ],
-   "huella": "1c7e67e6663a1eae0c84d0efd262eb805c2bfc847e89940f78a0affd38df6267",
-   "chars": 9795
+   "huella": "06d8fb0ae4e42b65ba0f38664d010503b9200930e05f375f33a43b6ab889603f",
+   "chars": 9726
   },
   {
    "clave": "lib:habichuela",
@@ -4380,7 +4380,7 @@
     },
     {
      "k": "p",
-     "x": "Juan Navarro Fides debió de nacer hacia 1840 en la casa de Francisco Navarro y Tomasa Fides, que era una casa pobre: tan pobre que, el día en que hizo falta dinero, no lo hubo. Fueron tres hermanos, Vicenta, Francisco y Juan, y él era unos años menor que Vicenta. En la familia se le recuerda inmenso."
+     "x": "Juan Navarro Fides debió de nacer hacia 1840 en la casa de Francisco Navarro y Tomasa Fides, que era una casa pobre: tan pobre que, el día en que hizo falta dinero, no lo hubo. Fueron tres hermanos, Vicenta, Francisco y Juan. En la familia se le recuerda inmenso."
     },
     {
      "k": "pull",
@@ -4511,8 +4511,8 @@
      "x": "En la casa de Francisco y Vicenta, entretanto, la suerte tenía otra cara. De los nueve u once hijos que habían tenido, cuenta la familia, solo cinco llegaron a mayores, y las dos mayores murieron antes que sus padres, dejando hijos pequeños que criaron los abuelos."
     }
    ],
-   "huella": "05a781ba63b59f6070a264ce2fb02ddd9b133ed69ae57af5bb557dcff90dc633",
-   "chars": 10588
+   "huella": "61274699ce210208f77e451f2be915ba84db3b305f5447e80fab03a8eddb76ce",
+   "chars": 10550
   },
   {
    "clave": "lib:hijas",
@@ -4726,7 +4726,7 @@
     },
     {
      "k": "p",
-     "x": "Año y medio después, a las ocho de la mañana, murió Vicenta Navarro Fides en su casa de la calle Fray Luis de León, donde vivían casi todos los suyos, de «debilidad senil», con setenta y ocho años. Era la manera en que los médicos de entonces escribían que una persona se había apagado de vieja, sin otra enfermedad a la que echar la culpa. A las once, el mismo Manuel Lorente Izquierdo, ahora «empleado», fue a declararlo, esta vez «por la familia». El secretario era el mismo, Eusebio Guijarro."
+     "x": "Año y medio después, a las ocho de la mañana, murió Vicenta Navarro Fides en su casa de la calle Fray Luis de León, donde vivían casi todos los suyos, de «debilidad senil», con setenta años. Era la manera en que los médicos de entonces escribían que una persona se había apagado de vieja, sin otra enfermedad a la que echar la culpa. A las once, el mismo Manuel Lorente Izquierdo, ahora «empleado», fue a declararlo, esta vez «por la familia». El secretario era el mismo, Eusebio Guijarro."
     },
     {
      "k": "p",
@@ -4762,7 +4762,7 @@
     },
     {
      "k": "p",
-     "x": "Tampoco dan la fecha de nacimiento. Dan la edad, y la edad no siempre se declaraba bien: Francisco tenía setenta y tres años en 1912, según su acta, pero él mismo había dicho treinta y cinco en junio de 1876, y entre una cuenta y otra nació entre 1838 y 1841. La familia guarda el 2 de febrero de 1839, que casa con la primera, aunque ningún papel la confirma todavía. De Vicenta, el acta dice setenta y ocho años y la piedra, setenta y uno. Los dos nacieron antes de que existiera el Registro Civil, en los años cuyos libros de bautismos se perdieron, como se ha contado. Las fechas exactas estarán en sus bautizos, si algún día aparecen."
+     "x": "Tampoco dan la fecha de nacimiento. Dan la edad, y la edad no siempre se declaraba bien: Francisco tenía setenta y tres años en 1912, según su acta, pero él mismo había dicho treinta y cinco en junio de 1876, y entre una cuenta y otra nació entre 1838 y 1841. La familia guarda el 2 de febrero de 1839, que casa con la primera, aunque ningún papel la confirma todavía. De Vicenta, el acta dice setenta años y la piedra, setenta y uno, de modo que nació hacia 1843. Los dos nacieron antes de que existiera el Registro Civil, en los años cuyos libros de bautismos se perdieron, como se ha contado. Las fechas exactas estarán en sus bautizos, si algún día aparecen."
     },
     {
      "k": "p",
@@ -4810,7 +4810,7 @@
     },
     {
      "k": "p",
-     "x": "Repitió también el día de su muerte y sus setenta y tres años. A ella la nombró con sus dos apellidos, Navarro y Fides, y le puso el 8 de febrero de 1914, el mismo día que el acta, pero setenta y un años, siete menos que el juzgado. Hoy parece más cierta la cuenta de la piedra, porque con setenta y ocho años habría tenido a la Boni, su última hija, pasados los cincuenta; mientras no aparezca su partida de bautismo, se guardan las dos. Y abajo, antes del último descanse en paz, dejó su dedicatoria: «su desconsolado hijo les dedica este recuerdo»."
+     "x": "Repitió también el día de su muerte y sus setenta y tres años. A ella la nombró con sus dos apellidos, Navarro y Fides, y le puso el 8 de febrero de 1914, el mismo día que el acta, y setenta y un años, uno más que el juzgado; a la Boni, su última hija, la había tenido con unos cuarenta y cinco. Y abajo, antes del último descanse en paz, dejó su dedicatoria: «su desconsolado hijo les dedica este recuerdo»."
     },
     {
      "k": "p",
@@ -4829,8 +4829,8 @@
      "x": "Muertos Francisco y Vicenta, la casa vieja fue de la Boni. Pero la historia que llega hasta hoy siguió en otra casa de la misma calle, la del hijo que había tallado la piedra. Era la de Venus, el labrador, y en ella iban a crecer ocho hijos."
     }
    ],
-   "huella": "8f81acf9e0723c3845fc8c7b7e50df53271159cabfe052e835ab45758798573b",
-   "chars": 11205
+   "huella": "6d42e6bc0d4773e51fa6494d97d5d76ba5047fc69e9ef1612595bfbd8f5ad0a9",
+   "chars": 11078
   },
   {
    "clave": "lib:venus",
@@ -5474,6 +5474,18 @@
     },
     {
      "k": "h",
+     "x": "Los setenta años de Vicenta"
+    },
+    {
+     "k": "p",
+     "x": "El acta de defunción de Vicenta Navarro Fides, la del 8 de febrero de 1914, le da setenta años. Se había leído «setenta y ocho», y con esa edad las cuentas no salían: la piedra de su sepultura dice setenta y uno, y con setenta y ocho habría tenido a la Boni, su última hija, pasados los cincuenta. En la fotografía del acta, el renglón dice «edad de setenta años»."
+    },
+    {
+     "k": "p",
+     "x": "El juzgado y la piedra se llevan, pues, un año, que era lo corriente cuando la edad se declaraba de memoria. Vicenta nació hacia 1843, unos años después que Francisco, y tuvo a la Boni con unos cuarenta y cinco. Su bautizo cae en los años cuyos libros se perdieron; si aparece, dirá el día."
+    },
+    {
+     "k": "h",
      "x": "La caída en la bodega"
     },
     {
@@ -5677,8 +5689,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "453893a267a50fefd76a7d7a8fbfccde58c7c10984ec250c8f2267a8afcc8a71",
-   "chars": 15557
+   "huella": "263d93e3a46dfe953371c251979ff3e843abaec2e5eb6138fb44bd64183bfcc0",
+   "chars": 16238
   },
   {
    "clave": "lib:epilogo",
@@ -5929,11 +5941,11 @@
     },
     {
      "k": "lede",
-     "x": "Nacida en Las Pedroñeras entre 1835 y 1843 y muerta en 1914, fue la mujer de Francisco Azabarte, madre de nueve u once hijos y lavandera de las casas pudientes. En el pueblo la llamaban «la Habichuela», y la recuerdan grande, fuerte y decidida."
+     "x": "Nacida en Las Pedroñeras hacia 1843 y muerta en 1914, fue la mujer de Francisco Azabarte, madre de nueve u once hijos y lavandera de las casas pudientes. En el pueblo la llamaban «la Habichuela», y la recuerdan grande, fuerte y decidida."
     },
     {
      "k": "p",
-     "x": "Vicenta nació en Las Pedroñeras hacia 1842, si se cree a la piedra de su sepultura, o hacia 1835, si se cree al acta de su muerte, hija de Francisco Navarro y de Tomasa Fides, los dos naturales de la villa, que en junio de 1876, cuando nació su nieto Venus, habían muerto ya. Tuvo, según recuerda la familia, dos hermanos, Francisco y Juan. En la familia se decía que los Navarro habían venido de Navarra y los Fides de Valencia, que es la explicación que la gente suele dar a un apellido; los papeles, en cambio, la hacen del pueblo a ella y a sus padres."
+     "x": "Vicenta nació en Las Pedroñeras hacia 1843, según la edad que le dan el acta de su muerte y la piedra de su sepultura, hija de Francisco Navarro y de Tomasa Fides, los dos naturales de la villa, que en junio de 1876, cuando nació su nieto Venus, habían muerto ya. Tuvo, según recuerda la familia, dos hermanos, Francisco y Juan. En la familia se decía que los Navarro habían venido de Navarra y los Fides de Valencia, que es la explicación que la gente suele dar a un apellido; los papeles, en cambio, la hacen del pueblo a ella y a sus padres."
     },
     {
      "k": "p",
@@ -5969,15 +5981,15 @@
     },
     {
      "k": "p",
-     "x": "Sobrevivió año y medio a su marido. Murió el 8 de febrero de 1914, a las ocho de la mañana, en su casa de la calle Fray Luis de León, de lo que el acta llama «debilidad senil», que era como se escribía entonces que alguien se había muerto de viejo. Tenía setenta y ocho años. Había hecho testamento ante el notario Enrique Serrano Martí, y declaró la muerte, esta vez «por la familia», el mismo Manuel Lorente Izquierdo que había declarado la de Francisco. Aquel entierro dejó una herida, según recuerda su bisnieto Ubaldo Gallardo Azabarte: a la vuelta del cementerio, su hijo Venus encontró a un cuñado bebiendo en casa en lugar de haber ido a despedirla, y desde aquel día la familia quedó partida en dos ramas que no volvieron a tratarse."
+     "x": "Sobrevivió año y medio a su marido. Murió el 8 de febrero de 1914, a las ocho de la mañana, en su casa de la calle Fray Luis de León, de lo que el acta llama «debilidad senil», que era como se escribía entonces que alguien se había muerto de viejo. Tenía setenta años. Había hecho testamento ante el notario Enrique Serrano Martí, y declaró la muerte, esta vez «por la familia», el mismo Manuel Lorente Izquierdo que había declarado la de Francisco. Aquel entierro dejó una herida, según recuerda su bisnieto Ubaldo Gallardo Azabarte: a la vuelta del cementerio, su hijo Venus encontró a un cuñado bebiendo en casa en lugar de haber ido a despedirla, y desde aquel día la familia quedó partida en dos ramas que no volvieron a tratarse."
     },
     {
      "k": "p",
-     "x": "La enterraron en Santa Catalina, junto a Francisco, y con él pasó después al cementerio nuevo, bajo la piedra que, según se recuerda, labró su hijo. La inscripción la nombra con sus dos apellidos, Navarro y Fides, y da el mismo día de su muerte que el acta, el 8 de febrero de 1914. En la edad no coinciden: la piedra le pone setenta y un años y el juzgado, setenta y ocho. La de la piedra parece la más cierta, porque con setenta y ocho años habría tenido a Bonifacia, su última hija, pasados los cincuenta, y con setenta y uno, hacia los cuarenta y cinco. Se guardan las dos hasta que aparezca su partida de bautismo. Lo que no se ha borrado es el mote: en el pueblo sigue habiendo Habichuelos."
+     "x": "La enterraron en Santa Catalina, junto a Francisco, y con él pasó después al cementerio nuevo, bajo la piedra que, según se recuerda, labró su hijo. La inscripción la nombra con sus dos apellidos, Navarro y Fides, y da el mismo día de su muerte que el acta, el 8 de febrero de 1914. En la edad se llevan un año: la piedra le pone setenta y uno y el juzgado, setenta. A Bonifacia, su última hija, la tuvo con unos cuarenta y cinco. El día en que nació lo dirá su partida de bautismo, si aparece. Lo que no se ha borrado es el mote: en el pueblo sigue habiendo Habichuelos."
     }
    ],
-   "huella": "40e1f3edd52f483db98bbd3ae53861304bb72f81c91e2301b4cade2e78c0df9b",
-   "chars": 7704
+   "huella": "28e7a82167d357546aa3db4be50c8afaf5d7bbb73219621194899af46d2d6be7",
+   "chars": 7553
   },
   {
    "clave": "pj:P002",
@@ -7310,7 +7322,7 @@
     },
     {
      "k": "p",
-     "x": "Según la carta que Francisco Gallardo Azabarte, bisnieto de Vicenta, escribió de su puño y letra en septiembre de 2026, Francisco y Tomasa tuvieron tres hijos: Vicenta, que nació entre 1835 y 1843, Francisco y Juan. En otra rama de la familia se recuerda que uno de los hermanos de Vicenta fue hombre de confianza del dueño de la encomienda, la gran finca del término donde segaba la familia. Del otro, Juan, la familia guarda una historia que no ha olvidado."
+     "x": "Según la carta que Francisco Gallardo Azabarte, bisnieto de Vicenta, escribió de su puño y letra en septiembre de 2026, Francisco y Tomasa tuvieron tres hijos: Vicenta, que nació hacia 1843, Francisco y Juan. En otra rama de la familia se recuerda que uno de los hermanos de Vicenta fue hombre de confianza del dueño de la encomienda, la gran finca del término donde segaba la familia. Del otro, Juan, la familia guarda una historia que no ha olvidado."
     },
     {
      "k": "p",
@@ -7329,8 +7341,8 @@
      "x": "No se sabe cuándo nació ni cuándo murió, solo que fue antes de junio de 1876. Queda de él un nombre de pila en el acta de su hija, un apellido que su nieto Venus llevó toda la vida y una frase que la familia todavía repite, la que dijo su mujer una noche junto a la ventana: «Francisco, que ha venido Juan»."
     }
    ],
-   "huella": "9cf0b095689ed8eb2a59d2745530a35abb6404879d40bbbe76defa28311ffd4b",
-   "chars": 3772
+   "huella": "592700de876ab6630cbda265e13fb0ffbb54c3cfe0c2a10d56f930431658b13a",
+   "chars": 3765
   },
   {
    "clave": "pj:P093",
