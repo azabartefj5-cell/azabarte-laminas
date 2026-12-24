@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 594730,
+ "total_caracteres": 594805,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5478,7 +5478,7 @@
     },
     {
      "k": "p",
-     "x": "La casa que dio nombre al apellido sigue en pie, en la ladera, sobre el valle de Angiozar. Lleva los números 64 y 65 del barrio. Es grande, y la fachada que mira al valle es de piedra, con ventanas pequeñas y dos tejados a dos aguas, uno junto al otro; por detrás se le han ido añadiendo otros. Delante tiene un prado con frutales, y a un lado pasa el camino que sube desde el valle."
+     "x": "La casa que dio nombre al apellido sigue en pie, en la ladera, sobre el valle de Angiozar. Lleva los números 64 y 65 del barrio, y en la pared, junto al camino, una placa dice todavía el nombre: Zabarte. Es grande, y la fachada que mira al valle es de piedra, con ventanas pequeñas y dos tejados a dos aguas, uno junto al otro; por detrás se le han ido añadiendo otros. Delante tiene un prado con frutales, y a un lado pasa el camino que sube desde el valle."
     },
     {
      "k": "p",
@@ -5701,8 +5701,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "6794cf88f89d312b3ca98eec39d3aaa517146155f8f701db0bd5da0e09611b08",
-   "chars": 16932
+   "huella": "e24a5609f4e85a653886cd47ff921746b8089ac48301a1502586b91f49a74554",
+   "chars": 17007
   },
   {
    "clave": "lib:epilogo",
