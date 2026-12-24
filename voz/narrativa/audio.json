@@ -1,6 +1,6 @@
 {
  "esquema": "4.6",
- "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@312148d61b3a7a0a43b58640bef5927cc47f6a44/voz/narrativa",
+ "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@42b0ace03763dde1de042258494878834c6c5979/voz/narrativa",
  "voz": {
   "motor": "Google Gemini TTS",
   "modelo": "gemini-3.8-flash-tts",
@@ -1088,23 +1088,23 @@
   },
   "pj:P101": {
    "src": "mp3/pj-P101.mp3",
-   "huella": "b96f2e679bc6fd84498d65a6dd0f3c31ef6c0b689024dad868f3914794fd8f36",
+   "huella": "8c0fba799866fda78e4009e65b3cbb4f260608f30a6ec04015caabd34db0c9ac",
    "marcas": [
     0.35,
-    4.55,
-    35.63,
-    61.79,
-    97.9,
-    139.44,
-    192.58,
-    265.17
+    4.34,
+    37.0,
+    62.68,
+    96.68,
+    140.46,
+    195.93,
+    262.87
    ],
-   "dur": 287.69,
-   "bytes": 2302337,
+   "dur": 285.92,
+   "bytes": 2288321,
    "titulo": "Pablo Pascasio",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-14T13:51:00Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@e2cde3d75fbb3a97e45700f32e5ddf07a4c4d3ce/voz/narrativa"
+   "generado": "2026-12-24T13:51:43Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@42b0ace03763dde1de042258494878834c6c5979/voz/narrativa"
   },
   "pj:P142": {
    "src": "mp3/pj-P142.mp3",
@@ -2423,22 +2423,22 @@
   },
   "pj:P087": {
    "src": "mp3/pj-P087.mp3",
-   "huella": "8deac19a69f4a65e1e76cb0d831cd21a4892e38bdf7205b244459d4bda79eac1",
+   "huella": "fea3f2810f05e58753d3baefe0ea5a107b84ab4faa19980aca30dd693f76040e",
    "marcas": [
     0.35,
-    3.14,
-    25.12,
-    73.23,
-    133.14,
-    198.0,
-    268.49
+    3.66,
+    27.7,
+    74.42,
+    134.83,
+    200.01,
+    261.87
    ],
-   "dur": 309.03,
-   "bytes": 2473208,
+   "dur": 302.66,
+   "bytes": 2422136,
    "titulo": "Pablo",
    "firma": "gemini-3.8-flash-tts|Charon|b1e9d4be8c|tramos1500|es-ES|1798",
-   "generado": "2026-10-15T17:01:59Z",
-   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@ae9875f0dff5ad28b91e00ed191d3d288d90f844/voz/narrativa"
+   "generado": "2026-12-24T13:53:31Z",
+   "base": "https://cdn.jsdelivr.net/gh/azabartefj5-cell/azabarte-laminas@42b0ace03763dde1de042258494878834c6c5979/voz/narrativa"
   },
   "pj:P088": {
    "src": "mp3/pj-P088.mp3",
