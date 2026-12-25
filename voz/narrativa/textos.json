@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 594805,
+ "total_caracteres": 596122,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5007,11 +5007,11 @@
     },
     {
      "k": "p",
-     "x": "De él se conservan por lo menos tres fotografías. Una es una cartulina pequeña de estudio, sin nada escrito, con un muchacho de unos veinte años de pie, la cara larga y enjuta, el pelo oscuro peinado hacia atrás, un pañuelo claro anudado al cuello sobre la camisa oscura, la chaqueta echada por encima y una mano en el bolsillo. Quién es lo dice la familia, que la ha guardado, y se calcula que es de los años treinta. La aportó a esta investigación su sobrina Pilar, en septiembre de 2026. Las otras dos las guarda su sobrino Francisco Gallardo Azabarte. En una es todavía un muchacho, sentado en el estudio de un fotógrafo, en mangas de camisa; en la otra, ya un hombre de bigote fino, y al pie lleva una dedicatoria de su puño: «A mi sobrino Paquito, con todo el cariño de su tío»."
+     "x": "De él se conservan por lo menos cuatro fotografías. Una es una cartulina pequeña de estudio, sin nada escrito, con un muchacho de unos veinte años de pie, la cara larga y enjuta, el pelo oscuro peinado hacia atrás, un pañuelo claro anudado al cuello sobre la camisa oscura, la chaqueta echada por encima y una mano en el bolsillo. Quién es lo dice la familia, que la ha guardado, y se calcula que es de los años treinta. La aportó a esta investigación su sobrina Pilar, en septiembre de 2026. Otras dos las guarda su sobrino Francisco Gallardo Azabarte. En una es todavía un muchacho, sentado en el estudio de un fotógrafo, en mangas de camisa; en la otra, ya un hombre de bigote fino, y al pie lleva una dedicatoria de su puño: «A mi sobrino Paquito, con todo el cariño de su tío». En la cuarta está con su mellizo."
     },
     {
      "k": "p",
-     "x": "El otro mellizo llevó el nombre de su padre. Una fotografía de los años treinta lo muestra, según la familia, de pie a la izquierda junto a dos de sus hermanos, delante de un cartel de la época. El último de los hijos nació el 8 de febrero de 1922, ocho años justos después de la muerte de la abuela Vicenta. En el juzgado lo inscribieron Juan de Mata, pero en casa lo llamaron siempre Emiliano, y su vida se contará a su tiempo."
+     "x": "El otro mellizo llevó el nombre de su padre. En la fotografía de los dos, que es de los años treinta, salen cuatro hombres delante de una puerta. Según la familia, Venus está de pie, el primero por la izquierda, con la chaqueta abierta sobre la camisa blanca, y Julián, el último por la derecha; de los otros dos, con gorra de cuartel, no se sabe el nombre. El último de los hijos nació el 8 de febrero de 1922, ocho años justos después de la muerte de la abuela Vicenta. En el juzgado lo inscribieron Juan de Mata, pero en casa lo llamaron siempre Emiliano, y su vida se contará a su tiempo."
     },
     {
      "k": "h",
@@ -5106,8 +5106,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "6cfb7c2044ce0e2dacc21f30597f1d03de3dfe0e8210433e62b88b09c803960c",
-   "chars": 22757
+   "huella": "8edd5cb8e50a54c4c52f41f9137f3097254f3c464a2fd8659bf2a36dea325eb6",
+   "chars": 22952
   },
   {
    "clave": "lib:guerra",
@@ -5474,6 +5474,18 @@
     },
     {
      "k": "h",
+     "x": "Los dos mellizos juntos"
+    },
+    {
+     "k": "p",
+     "x": "Una fotografía de los años treinta reúne a los dos mellizos de la casa de Venus. Son cuatro hombres delante de una puerta, tres de pie y uno sentado. El primero por la izquierda, con la chaqueta abierta sobre la camisa blanca, es Venus, el que llevó el nombre de su padre; el último por la derecha, con la camisa abrochada hasta el cuello, es Julián. Los dos miran de frente, muy serios."
+    },
+    {
+     "k": "p",
+     "x": "Los otros dos llevan gorra de cuartel, y eso la pone, probablemente, en los años de la guerra, a la que los mellizos se fueron juntos con diecisiete. Quiénes son esos dos hombres no se sabe todavía. Es la única fotografía de Venus hijo de joven que se conoce, y la única en que están los dos hermanos."
+    },
+    {
+     "k": "h",
      "x": "La casa de Zabarte, hoy"
     },
     {
@@ -5518,7 +5530,7 @@
     },
     {
      "k": "p",
-     "x": "La de Paco es de juventud: un mozo de pelo ondulado, con dos insignias en la solapa. Las de Julián son dos. En una es todavía un muchacho, sentado en el estudio de un fotógrafo, en mangas de camisa y con una correa cruzada al pecho. En la otra es ya un hombre, de bigote fino, y al pie lleva una dedicatoria de su puño a su sobrino Paquito, que es quien la conserva. De Julián se guardan así tres."
+     "x": "La de Paco es de juventud: un mozo de pelo ondulado, con dos insignias en la solapa. Las de Julián son dos. En una es todavía un muchacho, sentado en el estudio de un fotógrafo, en mangas de camisa y con una correa cruzada al pecho. En la otra es ya un hombre, de bigote fino, y al pie lleva una dedicatoria de su puño a su sobrino Paquito, que es quien la conserva. De Julián se guardaban así tres, y con la de los dos mellizos son cuatro."
     },
     {
      "k": "h",
@@ -5701,8 +5713,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "e24a5609f4e85a653886cd47ff921746b8089ac48301a1502586b91f49a74554",
-   "chars": 17007
+   "huella": "7eb5e6c8251a4134141fcece362195287ba52637a7081af1cdc0937b2edb8410",
+   "chars": 17761
   },
   {
    "clave": "lib:epilogo",
@@ -6784,7 +6796,7 @@
     },
     {
      "k": "p",
-     "x": "Una fotografía familiar de los años treinta lo muestra, según la familia, de pie a la izquierda junto a dos de sus hermanos, delante de un cartel de la época. De esa imagen sale el retrato que acompaña esta página."
+     "x": "Una fotografía de los años treinta, probablemente de los de la guerra, lo muestra, según la familia, junto a su mellizo Julián. Son cuatro hombres delante de una puerta: Venus está de pie, el primero por la izquierda, con la chaqueta abierta sobre la camisa blanca, y Julián, el último por la derecha. Quiénes son los otros dos, que llevan gorra de cuartel, no se sabe todavía. De esa imagen sale el retrato que acompaña esta página."
     },
     {
      "k": "p",
@@ -6803,8 +6815,8 @@
      "x": "De él se sabe ya el día en que nació, el mismo que el de Julián. Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Mientras tanto queda lo que recuerdan los primos: un hombre que llegaba a la matanza con sus hermanos y que llevó, como su padre, un nombre que en La Mancha no llevaba casi nadie."
     }
    ],
-   "huella": "4a178b59ab52016e44f0d4b165a33cf757f28504723c27584f7e0f91f8a82959",
-   "chars": 4119
+   "huella": "a41c7567a37eaa8c10ba437c56edba0d6bd4a5438310b139e54ce0b3a74adf30",
+   "chars": 4338
   },
   {
    "clave": "pj:P130",
@@ -7022,7 +7034,7 @@
     },
     {
      "k": "lede",
-     "x": "Hermano de Emiliano y mellizo de Venus, nacido en noviembre de 1918. Se fue voluntario a la guerra con diecisiete años, murió joven, en 1958, y de él se guardan tres fotografías."
+     "x": "Hermano de Emiliano y mellizo de Venus, nacido en noviembre de 1918. Se fue voluntario a la guerra con diecisiete años, murió joven, en 1958, y de él se guardan cuatro fotografías."
     },
     {
      "k": "p",
@@ -7030,7 +7042,7 @@
     },
     {
      "k": "p",
-     "x": "De él se guardan tres fotografías. La primera que se conoció es una cartulina pequeña, de estudio, con un muchacho de unos veinte años de pie, la cara larga y enjuta, el pelo oscuro peinado hacia atrás, un pañuelo claro anudado al cuello sobre la camisa oscura y la chaqueta echada por encima, con una mano en el bolsillo. Mira de frente, muy serio. En aquellos años retratarse en un estudio era cosa de pocas veces en la vida, y se iba con la mejor ropa que se tenía."
+     "x": "De él se guardan cuatro fotografías. La primera que se conoció es una cartulina pequeña, de estudio, con un muchacho de unos veinte años de pie, la cara larga y enjuta, el pelo oscuro peinado hacia atrás, un pañuelo claro anudado al cuello sobre la camisa oscura y la chaqueta echada por encima, con una mano en el bolsillo. Mira de frente, muy serio. En aquellos años retratarse en un estudio era cosa de pocas veces en la vida, y se iba con la mejor ropa que se tenía."
     },
     {
      "k": "p",
@@ -7054,15 +7066,15 @@
     },
     {
      "k": "p",
-     "x": "Su sobrino Francisco Gallardo Azabarte guarda las otras dos fotografías. En una, Julián es todavía un muchacho, sentado en el estudio de un fotógrafo, en mangas de camisa, y sobre ella está dibujado el retrato de esta página; en la otra es ya un hombre, de bigote fino, y al pie lleva una dedicatoria de su puño: «A mi sobrino Paquito, con todo el cariño de su tío». Al morir, en 1958, se le enterró todavía en el cementerio viejo, en otra sepultura que la de sus abuelos."
+     "x": "Su sobrino Francisco Gallardo Azabarte guarda otras dos fotografías. En una, Julián es todavía un muchacho, sentado en el estudio de un fotógrafo, en mangas de camisa, y sobre ella está dibujado el retrato de esta página; en la otra es ya un hombre, de bigote fino, y al pie lleva una dedicatoria de su puño: «A mi sobrino Paquito, con todo el cariño de su tío». En la cuarta está con su mellizo Venus, hacia los años de la guerra: son cuatro hombres delante de una puerta, y Julián es el último por la derecha. Al morir, en 1958, se le enterró todavía en el cementerio viejo, en otra sepultura que la de sus abuelos."
     },
     {
      "k": "p",
      "x": "Su losa, con la fecha de 1958 y la despedida de su mujer y sus hijos, sigue en el cementerio del pueblo, y en la misma sepultura descansa su hijo Julián, que llevó su nombre y sus dos apellidos y murió el 28 de enero de 1974 con veinticuatro años, aún más joven que él. Una de sus hijas murió también joven, con treinta y tantos años."
     }
    ],
-   "huella": "6c518f82cc90606b174093b57c7f77ca512f0effa2406a46976034c75a431f1b",
-   "chars": 5060
+   "huella": "33c0961b597b1f22e29d8efd9629f8cbc7d8f4f852b495408162a604dbecafc0",
+   "chars": 5209
   },
   {
    "clave": "pj:P098",
