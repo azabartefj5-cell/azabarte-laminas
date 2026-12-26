@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 596122,
+ "total_caracteres": 596561,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -1532,7 +1532,7 @@
     },
     {
      "k": "cl",
-     "x": "Francisco Azabarte Galindo murió el 8 de agosto de 1912, a los setenta y tres años, de unas fiebres tifoideas."
+     "x": "Francisco Azabarte Galindo murió el 8 de agosto de 1912, a los setenta y tres años, de una «fiebre sinocal», una calentura continua."
     },
     {
      "k": "cl",
@@ -1572,7 +1572,7 @@
     },
     {
      "k": "p",
-     "x": "Francisco Azabarte Galindo murió aquel día a las diez de la mañana, en su casa, de unas fiebres tifoideas. Tenía setenta y tres años y seguía siendo jornalero. A las cinco de la tarde se presentó en el juzgado municipal Manuel Lorente Izquierdo, alguacil, viudo, vecino de la calle de Mendizábal, «como amigo del finado», y declaró la muerte ante el juez y el secretario, Eusebio Guijarro Fernández. Dos empleados del ayuntamiento firmaron como testigos."
+     "x": "Francisco Azabarte Galindo murió aquel día a las diez de la mañana, en su casa, de lo que el acta llama una «fiebre sinocal», es decir, una calentura continua. Tenía setenta y tres años y seguía siendo jornalero. A las cinco de la tarde se presentó en el juzgado municipal Manuel Lorente Izquierdo, alguacil, viudo, vecino de la calle de Mendizábal, «en calidad de amigo del finado», y declaró la muerte ante el juez y el secretario, Eusebio Guijarro Fernández. Dos empleados del ayuntamiento firmaron como testigos."
     },
     {
      "k": "p",
@@ -1580,11 +1580,11 @@
     },
     {
      "k": "ct",
-     "x": "Un apunte de época: las fiebres tifoideas"
+     "x": "Un apunte de época: la fiebre sinocal"
     },
     {
      "k": "cp",
-     "x": "La fiebre tifoidea la causa un microbio que viaja en el agua y en los alimentos contaminados. En los pueblos sin agua corriente, donde se bebía de pozos y aljibes, era frecuente en verano, cuando el agua escaseaba y se calentaba. Daba fiebre alta durante semanas, y a una persona mayor podía costarle la vida. Francisco murió en agosto, en lo más fuerte del verano manchego."
+     "x": "Así llamaban los médicos a una calentura continua, de las que no suben y bajan como las tercianas. El diccionario recoge todavía la palabra, y dice que no suele ser grave. A los setenta y tres años, sin más remedio que la cama y la dieta, lo fue. De dónde le vino, el papel no lo dice."
     },
     {
      "k": "h",
@@ -1635,8 +1635,8 @@
      "x": "Cuando alguien hacía testamento, vendía una tierra o daba un poder, lo hacía ante un notario, al que antes se llamaba escribano. El notario escribía el documento, lo hacía firmar y guardaba el original en un libro que se encuadernaba cada año: el protocolo. Pasados cien años, esos libros van a los archivos históricos de cada provincia, donde se pueden consultar. Muchos secretos de familia duermen allí."
     }
    ],
-   "huella": "4c78ce919e00ecc5bb34f98b8794585ad7d615d896788258f43b6224b298754e",
-   "chars": 7609
+   "huella": "3bf1752bca8a81c2f19359f0dbdea605cbed845ae39342bd929f6d920d27f0df",
+   "chars": 7600
   },
   {
    "clave": "cap:contexto",
@@ -4694,7 +4694,7 @@
     },
     {
      "k": "p",
-     "x": "Francisco Azabarte Galindo murió aquel día a las diez de la mañana, en su casa, de unas fiebres tifoideas."
+     "x": "Francisco Azabarte Galindo murió aquel día a las diez de la mañana, en su casa, de lo que el acta llama una «fiebre sinocal»."
     },
     {
      "k": "pull",
@@ -4702,7 +4702,7 @@
     },
     {
      "k": "p",
-     "x": "A las cinco de la tarde se presentó en el juzgado municipal Manuel Lorente Izquierdo, el alguacil, que era el empleado del ayuntamiento encargado de llevar los avisos y las órdenes del alcalde. Era viudo, vivía en la calle de Mendizábal y fue al juzgado «como amigo del finado». Declaró la muerte ante el juez y el secretario, Eusebio Guijarro Fernández, y dos empleados del ayuntamiento firmaron como testigos. Aquel alguacil llevaba el mismo apellido que el padre de Camila, como se ha visto, pero era un declarante de oficio: su nombre sale en otras actas de aquellos años, de otras casas Azabarte, y en diciembre de 1911 había declarado también la muerte de la madre de Camila. El apellido no basta para hacerlo pariente."
+     "x": "A las cinco de la tarde se presentó en el juzgado municipal Manuel Lorente Izquierdo, el alguacil, que era el empleado del ayuntamiento encargado de llevar los avisos y las órdenes del alcalde. Era viudo, vivía en la calle de Mendizábal y fue al juzgado «en calidad de amigo del finado». Declaró la muerte ante el juez y el secretario, Eusebio Guijarro Fernández, y dos empleados del ayuntamiento firmaron como testigos. Aquel alguacil llevaba el mismo apellido que el padre de Camila, como se ha visto, pero era un declarante de oficio: su nombre sale en otras actas de aquellos años, de otras casas Azabarte, y en diciembre de 1911 había declarado también la muerte de la madre de Camila. El apellido no basta para hacerlo pariente."
     },
     {
      "k": "p",
@@ -4714,11 +4714,11 @@
     },
     {
      "k": "ct",
-     "x": "Un apunte de época: las fiebres tifoideas"
+     "x": "Un apunte de época: la fiebre sinocal"
     },
     {
      "k": "cp",
-     "x": "La fiebre tifoidea la causa un microbio que viaja en el agua y en los alimentos contaminados. En los pueblos sin agua corriente, donde se bebía de pozos y aljibes, era frecuente en verano, cuando el agua escaseaba y se calentaba. Daba fiebre alta durante semanas, y a una persona mayor podía costarle la vida. Francisco murió en agosto, en lo más fuerte del verano manchego."
+     "x": "Así llamaban los médicos a una calentura continua, de las que no suben y bajan como las tercianas. El diccionario recoge todavía la palabra, y dice que no suele ser grave. A los setenta y tres años, sin más remedio que la cama y la dieta, lo fue. De dónde le vino, el papel no lo dice."
     },
     {
      "k": "h",
@@ -4829,8 +4829,8 @@
      "x": "Muertos Francisco y Vicenta, la casa vieja fue de la Boni. Pero la historia que llega hasta hoy siguió en otra casa de la misma calle, la del hijo que había tallado la piedra. Era la de Venus, el labrador, y en ella iban a crecer ocho hijos."
     }
    ],
-   "huella": "6d42e6bc0d4773e51fa6494d97d5d76ba5047fc69e9ef1612595bfbd8f5ad0a9",
-   "chars": 11078
+   "huella": "aa2c98fbd606ed7d9156c46b65504d5e7116931274d244300b3cfa6fc8ac5936",
+   "chars": 11013
   },
   {
    "clave": "lib:venus",
@@ -5474,6 +5474,18 @@
     },
     {
      "k": "h",
+     "x": "De qué murió Francisco"
+    },
+    {
+     "k": "p",
+     "x": "El acta de Francisco dice de qué murió, y la palabra es rara: «fiebre sinocal». Así llamaban los médicos a una calentura continua, de las que no suben y bajan como las tercianas. En la familia se había tenido por una fiebre tifoidea. El papel dice otra cosa, y manda el papel."
+    },
+    {
+     "k": "p",
+     "x": "El diccionario recoge todavía esa palabra, y añade que la fiebre sinocal no suele ser grave. Francisco tenía setenta y tres años y seguía saliendo al campo. De dónde le vino, el acta no lo cuenta."
+    },
+    {
+     "k": "h",
      "x": "Los dos mellizos juntos"
     },
     {
@@ -5713,8 +5725,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "7eb5e6c8251a4134141fcece362195287ba52637a7081af1cdc0937b2edb8410",
-   "chars": 17761
+   "huella": "8ada663ad7733ba839d517b6362cc44f26b6ad53ecdece9daf5a9ce057fb5d25",
+   "chars": 18255
   },
   {
    "clave": "lib:epilogo",
@@ -5940,7 +5952,7 @@
     },
     {
      "k": "p",
-     "x": "Al final de su vida tenía un par de mulas, unas tierras y una casilla —una casa pequeña de labor, en mitad del campo— que después fue de Venus, y la casilla se repartió entre los hijos. Murió el 8 de agosto de 1912, a las diez de la mañana, en su casa, de unas fiebres tifoideas, una infección que venía del agua y de la comida en mal estado y que en aquellos años se llevaba a mucha gente en los pueblos. Tenía setenta y tres años. Había hecho testamento ante el notario Zapata. Esa misma tarde fue al juzgado a declarar la muerte no un pariente, sino un amigo: el alguacil Manuel Lorente Izquierdo, que vivía en la calle de Mendizábal."
+     "x": "Al final de su vida tenía un par de mulas, unas tierras y una casilla —una casa pequeña de labor, en mitad del campo— que después fue de Venus, y la casilla se repartió entre los hijos. Murió el 8 de agosto de 1912, a las diez de la mañana, en su casa, de una «fiebre sinocal», que era como los médicos llamaban a una calentura continua, de las que no suben y bajan como las tercianas. De dónde le vino, el papel no lo dice. Tenía setenta y tres años. Había hecho testamento ante el notario Zapata. Esa misma tarde fue al juzgado a declarar la muerte no un pariente, sino un amigo: el alguacil Manuel Lorente Izquierdo, que vivía en la calle de Mendizábal."
     },
     {
      "k": "p",
@@ -5951,8 +5963,8 @@
      "x": "Allí siguen los dos, bajo la piedra que su hijo Venus labró con roca de la cueva de las canteras. La inscripción lo nombra «Francisco Azabarte Galindo», con el segundo apellido que las actas solo dejaban adivinar, repite el día de su muerte y sus setenta y tres años, y es de las más viejas que se conservan en el recinto. Se puede ir a verla. Y de aquel jornalero menudo que no se echaba atrás arrancan las ramas que hoy se reparten por el pueblo: los de Venus, los de la Boni, los de la Podruana, los Cabreros y los que salieron de su hija mayor."
     }
    ],
-   "huella": "5b4bb220dbb97fd33fe786ee54aeb5e72f697fb1bbe3246220029524929c0d52",
-   "chars": 6455
+   "huella": "87ccb6f32b75261dee0a0279760cfbe30f9d10ee1e4c0cab5b565321b9ba48ca",
+   "chars": 6474
   },
   {
    "clave": "pj:P086",
