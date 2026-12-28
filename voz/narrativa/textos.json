@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 598521,
+ "total_caracteres": 598590,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -1343,7 +1343,7 @@
     },
     {
      "k": "p",
-     "x": "Camila vivía en el callejón de la portada de Paquito Molina, en una casa partida a los dos lados de la calle. Tuvo cinco hijos: Vicenta, la mayor, Teresa, Encarna, Domingo y Francisco. De Camila vienen «los Habichuelos», que llevan el mote de la abuela de ella, Vicenta «la Habichuela». Encarna se casó con Julián Salcedo, hijo de Eugenia, que era hija de Venus: las dos madres se habían criado juntas en la misma casa y acabaron siendo consuegras."
+     "x": "Camila vivía en el callejón de la portada de Paquito Molina, en una casa partida a los dos lados de la calle. Tuvo cinco hijos: Vicenta, la mayor, Teresa, Encarna, Domingo y Francisco. De Camila vienen «los Habichuelos», que llevan el mote de la abuela de ella, Vicenta «la Habichuela». Encarna se casó con Julián Salcedo, hijo de Eugenia, que era hija de Venus: las dos madres se habían criado juntas en la misma casa, y habrían sido consuegras si Eugenia hubiera vivido para verlo."
     },
     {
      "k": "h",
@@ -1514,8 +1514,8 @@
      "x": "Ese papel resolvió además una cuenta que no salía. La lápida de Isidora López Azabarte, en el cementerio del pueblo, dice que murió en 1986 con setenta y ocho años: nació, por tanto, en 1907 o en 1908. Como la familia recuerda a Vicenta como la mayor de las hijas de la casa, se la había hecho nacer hacia 1860, y una mujer de esa edad difícilmente daba a luz en 1908. El acta le da treinta y ocho años al morir: nació hacia 1873 y tenía unos treinta y cuatro cuando nació Isidora. Pudo ser la mayor de las hijas que llegaron a mayores, y antes de ella pudo haber hermanos que murieron pequeños. Faltan todavía sus dos bodas y el nacimiento de Camila, que dirían cuándo murió Domingo Lorente."
     }
    ],
-   "huella": "c5973abd26ef68d666fecd7d0aa06875f79c81fa44b381eb97b2d61f6d4894f2",
-   "chars": 21320
+   "huella": "631d1d04dc432cab0b109c477df5a2ccac50c5d0a446171b2053e344736e0b5f",
+   "chars": 21355
   },
   {
    "clave": "cap:actas",
@@ -3800,7 +3800,7 @@
     },
     {
      "k": "p",
-     "x": "El papel más antiguo de la familia en Las Pedroñeras es otra boda, veintitrés años anterior a la de Pedro. El 20 de noviembre de 1775 se casó en la misma iglesia su hermano Francisco con Isabel María Albendea, hija de un natural de San Clemente. Las amonestaciones se habían leído tres domingos de octubre, y los novios salieron casados y velados. El cura escribió que el novio era hijo de «Francisco Azabarte, este natural de Belmonte, y de María Cantero, naturales de esta villa»: el padre era de Belmonte, y la madre, del pueblo. Al novio lo dio también por natural de la villa, y en eso no acertó."
+     "x": "El papel más antiguo de la familia en Las Pedroñeras es otra boda, veintidós años anterior a la de Pedro. El 20 de noviembre de 1775 se casó en la misma iglesia su hermano Francisco con Isabel María Albendea, hija de un natural de San Clemente. Las amonestaciones se habían leído tres domingos de octubre, y los novios salieron casados y velados. El cura escribió que el novio era hijo de «Francisco Azabarte, este natural de Belmonte, y de María Cantero, naturales de esta villa»: el padre era de Belmonte, y la madre, del pueblo. Al novio lo dio también por natural de la villa, y en eso no acertó."
     },
     {
      "k": "p",
@@ -3887,8 +3887,8 @@
      "x": "Pedro y Manuela tuvieron, que se sepa, un solo hijo. Nació en febrero de 1809, en plena guerra contra los ejércitos de Napoleón, y el cura que lo bautizó se tomó el trabajo de apuntar a sus cuatro abuelos. En uno de aquellos renglones hay una línea que, por primera vez, mira fuera del pueblo."
     }
    ],
-   "huella": "e1e74827b5c51aff8444d3c35b0ba99ed86239c12f1c4ae281317cb4b439b7b2",
-   "chars": 14675
+   "huella": "6c5fe90242cc5c6ddd33c1b166f4fbe2d02affdc0efb860a4ad6556da9fd6817",
+   "chars": 14674
   },
   {
    "clave": "lib:pascasio",
@@ -4323,7 +4323,7 @@
     },
     {
      "k": "p",
-     "x": "Francisco y Vicenta tuvieron muchos hijos. Nueve, dijo primero su bisnieto Juan; once, cuando volvió a contarlo de viva voz dos semanas después. La mayoría se les murieron pequeños. En aquel siglo era corriente, en cualquier pueblo de España, que una casa enterrara a varios niños, y de los de esta la familia no recordaba ni cuántos fueron ni cómo se llamaban. Los libros del juzgado han empezado a decirlo: Ángel Mercedes murió en 1880 con diez meses, y Cristóbal y Juana, nacidos los dos en el verano de 1884, murieron con tres y con catorce meses. Los demás deben de estar en los libros de bautismos y de entierros de la parroquia."
+     "x": "Francisco y Vicenta tuvieron muchos hijos. Nueve, dijo primero su bisnieto Juan; once, cuando volvió a contarlo de viva voz dos semanas después. Unos cuantos se les murieron pequeños. En aquel siglo era corriente, en cualquier pueblo de España, que una casa enterrara a varios niños, y de los de esta la familia no recordaba ni cuántos fueron ni cómo se llamaban. Los libros del juzgado han empezado a decirlo: Ángel Mercedes murió en 1880 con diez meses, y Cristóbal y Juana, nacidos los dos en el verano de 1884, murieron con tres y con catorce meses. Los demás deben de estar en los libros de bautismos y de entierros de la parroquia."
     },
     {
      "k": "p",
@@ -4366,8 +4366,8 @@
      "x": "Aquella suerte, según la familia, tenía otro nombre. Era el de un hermano de Vicenta que, años después de marcharse, se presentó una noche a caballo ante la ventana de sus padres. En Las Pedroñeras lo llamaban «el Polaco»."
     }
    ],
-   "huella": "c31afbec654ab44d5732d6a90ba36372bee28b12f4649a4bbd1d8c83d198406b",
-   "chars": 10157
+   "huella": "5557b1e84e26683aacfee5c6181ba9fae7579e778f7eb79d14e5668a68b48880",
+   "chars": 10159
   },
   {
    "clave": "lib:polaco",
@@ -4947,7 +4947,7 @@
     },
     {
      "k": "pull",
-     "x": "Así las dos mujeres acabaron siendo consuegras."
+     "x": "La boda de los hijos volvió a unir a las dos primas que se habían criado juntas."
     },
     {
      "k": "p",
@@ -4979,7 +4979,7 @@
     },
     {
      "k": "p",
-     "x": "Era mayor que su hermano Julián, y cuando este se casó, Paco tenía ya hijos. Juan Ortiz Pacheco, el nieto de la Boni, conoció al investigador, nieto de Emiliano, en septiembre de 2026, y nada más verlo le encontró el parecido con el tío Paco. Su sobrino Francisco Gallardo Azabarte guarda su fotografía: un hombre guapo, de pelo ondulado. Paco perdió muy joven a una hija, Encarnita, y también a un hijo jovencito."
+     "x": "Era mayor que su hermano Julián, y cuando este se casó, Paco tenía ya hijos. Juan Ortiz Pacheco, el nieto de la Boni, conoció al investigador, nieto de Emiliano, en septiembre de 2026, y nada más verlo le encontró el parecido con el tío Paco. Su sobrino Francisco Gallardo Azabarte guarda su fotografía: un hombre guapo, de pelo ondulado. Paco perdió a una hija muy joven, Encarnita, y también a un hijo jovencito."
     },
     {
      "k": "p",
@@ -5114,8 +5114,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "b2e688d02882f496da69693cb388c197bc73accbb3425621b250ce0020973f7e",
-   "chars": 23413
+   "huella": "d008504a00d391e9a46afa45da1132adeea7e9e2582b5bd7b43b41105f983f11",
+   "chars": 23446
   },
   {
    "clave": "lib:guerra",
