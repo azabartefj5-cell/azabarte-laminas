@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 598590,
+ "total_caracteres": 598967,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -224,7 +224,7 @@
     },
     {
      "k": "p",
-     "x": "En la calle Fray Luis de León, cuando todavía se llamaba de Belmonte, vivían ya en 1880 Francisco y Vicenta, y pocos años después Felipe, el hermano de Francisco. En ella vivieron luego Vicenta, ya viuda, su hijo Venus, su nieta Camila, los Salcedo y «los Cabreros», y alrededor de ella, en la misma manzana, casi todos los parientes que recuerda la familia. Camila vivía en un callejón sin salida que entraba desde la calle hasta la finca de la casa palacio de los Molina. La casa, del siglo dieciocho y con balcones de forja, no era de la familia, pero se eligió como fondo de su retrato. Toda la familia cabía en una calle, y la memoria del pueblo todavía la reparte por portales y esquinas."
+     "x": "En la calle Fray Luis de León, cuando todavía se llamaba de Belmonte, vivían ya en 1880 Francisco y Vicenta, y pocos años después Felipe, el hermano de Francisco. En ella vivieron luego Vicenta, ya viuda, su hijo Venus, su nieta Camila, los Salcedo y «los Cabreros», y alrededor de ella, en la misma manzana, casi todos los parientes que recuerda la familia. Camila vivía en un callejón que salía de la calle y acababa en la portada de la casa palacio de los Molina, por donde entraban las mulas. La casa, del siglo dieciocho y con balcones de forja, no era de la familia, pero se eligió como fondo de su retrato. Toda la familia cabía en una calle, y la memoria del pueblo todavía la reparte por portales y esquinas."
     },
     {
      "k": "p",
@@ -323,8 +323,8 @@
      "x": "La otra mitad de la historia transcurre en Álava y Gipuzkoa: la aldea de Ondategi con su iglesia de San Lorenzo y su lavadero, una casa-torre del tipo que poblaba los valles alaveses, y Vitoria, la ciudad del archivo donde se guardan los libros. Están dibujados con el mismo estilo, para que las dos orillas de la historia se parezcan, y se cuentan despacio en los dos capítulos dedicados a Álava."
     }
    ],
-   "huella": "cf0415ca8f7e5869a7c5120a0517ddd516403a1a9cd3d32b2e0d30da44e5911e",
-   "chars": 12296
+   "huella": "1fcfe9e292edb10493faa367e173e1192e9969f323e34eb52b637e4a96674a59",
+   "chars": 12319
   },
   {
    "clave": "cap:hipotesis",
@@ -1343,7 +1343,7 @@
     },
     {
      "k": "p",
-     "x": "Camila vivía en el callejón de la portada de Paquito Molina, en una casa partida a los dos lados de la calle. Tuvo cinco hijos: Vicenta, la mayor, Teresa, Encarna, Domingo y Francisco. De Camila vienen «los Habichuelos», que llevan el mote de la abuela de ella, Vicenta «la Habichuela». Encarna se casó con Julián Salcedo, hijo de Eugenia, que era hija de Venus: las dos madres se habían criado juntas en la misma casa, y habrían sido consuegras si Eugenia hubiera vivido para verlo."
+     "x": "Camila vivía en el callejón de la portada de Paquito Molina, en una casa partida a los dos lados del callejón. Tuvo cinco hijos: Vicenta, la mayor, Teresa, Encarna, Domingo y Francisco. De Camila vienen «los Habichuelos», que llevan el mote de la abuela de ella, Vicenta «la Habichuela». Encarna se casó con Julián Salcedo, hijo de Eugenia, que era hija de Venus: las dos madres se habían criado juntas en la misma casa, y habrían sido consuegras si Eugenia hubiera vivido para verlo."
     },
     {
      "k": "h",
@@ -1403,7 +1403,7 @@
     },
     {
      "k": "p",
-     "x": "La finca de la casa palacio era, según se recuerda, toda la manzana menos algún rincón, y el plano lo confirma en lo que puede: la casa, sus dependencias y la ermita ocupan todavía hoy nueve décimas partes, y fuera quedan unas pocas casas pequeñas, casi todas hacia Fray Luis de León. Por ese lado entraba un callejón corto y sin salida, que se ve en una fotografía aérea de 1956 o 1957. Lo más probable es que fuera el de Camila. Hoy cierra ese sitio una portada."
+     "x": "La finca de la casa palacio era, según se recuerda, toda la manzana menos algún rincón, y el plano lo confirma en lo que puede: la casa, sus dependencias y la ermita ocupan todavía hoy nueve décimas partes, y fuera quedan unas pocas casas pequeñas, casi todas hacia Fray Luis de León. Por ese lado entraba el callejón de Camila, que se ve en una fotografía aérea de 1956 o 1957. Ella tenía casa a los dos lados, y al fondo estaba la portada de un porche grande, por donde entraban las mulas y los encargados de la casa palacio, la de don Paco Mogorrón primero y la de los Molina después. El portón que hoy da a la calle no existía: la entrada del callejón estaba abierta."
     },
     {
      "k": "p",
@@ -1514,8 +1514,8 @@
      "x": "Ese papel resolvió además una cuenta que no salía. La lápida de Isidora López Azabarte, en el cementerio del pueblo, dice que murió en 1986 con setenta y ocho años: nació, por tanto, en 1907 o en 1908. Como la familia recuerda a Vicenta como la mayor de las hijas de la casa, se la había hecho nacer hacia 1860, y una mujer de esa edad difícilmente daba a luz en 1908. El acta le da treinta y ocho años al morir: nació hacia 1873 y tenía unos treinta y cuatro cuando nació Isidora. Pudo ser la mayor de las hijas que llegaron a mayores, y antes de ella pudo haber hermanos que murieron pequeños. Faltan todavía sus dos bodas y el nacimiento de Camila, que dirían cuándo murió Domingo Lorente."
     }
    ],
-   "huella": "631d1d04dc432cab0b109c477df5a2ccac50c5d0a446171b2053e344736e0b5f",
-   "chars": 21355
+   "huella": "638d8a91ed6d2e898f3bd18cf2054d889c62d6230349bca8b83f6278e550577f",
+   "chars": 21563
   },
   {
    "clave": "cap:actas",
@@ -4569,7 +4569,7 @@
     },
     {
      "k": "p",
-     "x": "Camila se quedó sin padre ni madre. La recogieron sus abuelos, Francisco y Vicenta, y cuando murieron ellos, en 1912 y 1914, pasó a vivir a la casa de su tío Venus, con sus primos. Allí estuvo hasta casarse con Juan Haro, según se recuerda; tuvo cinco hijos y vivió en un callejón de la misma calle Fray Luis de León, metido en la finca de la casa palacio. De ella vienen «los Habichuelos», que llevan todavía el mote de su abuela, «la Habichuela». En el pueblo la llamaban «la hermana Camila», que no era un parentesco sino un tratamiento corriente entonces, como «la hermana Boli» o «la hermana Podruana». Murió el 30 de junio de 1972, con setenta y nueve años, y en su lápida del cementerio del pueblo, la que le pusieron sus hijos, se conserva una fotografía suya, ya mayor: sobre ella está hecho su retrato."
+     "x": "Camila se quedó sin padre ni madre. La recogieron sus abuelos, Francisco y Vicenta, y cuando murieron ellos, en 1912 y 1914, pasó a vivir a la casa de su tío Venus, con sus primos. Allí estuvo hasta casarse con Juan Haro, según se recuerda; tuvo cinco hijos y vivió en un callejón de la misma calle Fray Luis de León, el que acababa en la portada de la casa palacio. De ella vienen «los Habichuelos», que llevan todavía el mote de su abuela, «la Habichuela». En el pueblo la llamaban «la hermana Camila», que no era un parentesco sino un tratamiento corriente entonces, como «la hermana Boli» o «la hermana Podruana». Murió el 30 de junio de 1972, con setenta y nueve años, y en su lápida del cementerio del pueblo, la que le pusieron sus hijos, se conserva una fotografía suya, ya mayor: sobre ella está hecho su retrato."
     },
     {
      "k": "p",
@@ -4668,8 +4668,8 @@
      "x": "En agosto de 1912, un secretario del juzgado iba a escribir en una hoja impresa los nombres de los hijos que le quedaban a Francisco, y año y medio después, en otra, los que le quedaban a Vicenta. Las dos mayores no estarían en ninguna, y la del medio saldría cada vez con un nombre distinto."
     }
    ],
-   "huella": "3fbf504d434ef9abbac890f148ea594189bfa8a6baeef740a7118d848ebe6ab8",
-   "chars": 11763
+   "huella": "62f392b1926f9c57c2091462b26f013e7e9a630860020d856d5f01136cc0ff69",
+   "chars": 11773
   },
   {
    "clave": "lib:actas",
@@ -5031,7 +5031,7 @@
     },
     {
      "k": "p",
-     "x": "La casa palacio está a la vuelta, en lo alto de la cuesta del Santo Cristo, y su finca era, según se recuerda, casi toda la manzana. Por el lado de Fray Luis de León entraba en ella un callejón corto, estrecho y sin salida. Allí, con toda probabilidad, vivía Camila, en una casa partida: las habitaciones a un lado, la cocina grande al otro y el paso por la portada de los Molina. Enfrente tenía a su hija Encarna, casada con Julián Salcedo, el hijo de Eugenia."
+     "x": "La casa palacio está a la vuelta, en lo alto de la cuesta del Santo Cristo, y su finca era, según se recuerda, casi toda la manzana. Por el lado de Fray Luis de León salía de la calle un callejón ancho que acababa en la portada de un porche grande, y por allí entraban las mulas y los encargados de la finca. En ese callejón vivía Camila, en una casa partida: las habitaciones a un lado y la cocina, grande, al otro. Enfrente tenía a su hija Encarna, casada con Julián Salcedo, el hijo de Eugenia."
     },
     {
      "k": "p",
@@ -5114,8 +5114,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "d008504a00d391e9a46afa45da1132adeea7e9e2582b5bd7b43b41105f983f11",
-   "chars": 23446
+   "huella": "2bb4eecfc1cf127b0a62a34a5e422599fc3a41cc75e02fcc100b39c50403e3b7",
+   "chars": 23482
   },
   {
    "clave": "lib:guerra",
@@ -5486,11 +5486,11 @@
     },
     {
      "k": "p",
-     "x": "De la casa de Camila se recordaba que estaba en un callejón, junto a la portada de los Molina, repartida a los dos lados, y que la casa palacio era toda la manzana menos algún rincón. En la calle de hoy no hay callejón a la vista, pero una fotografía tomada desde un avión en 1956 o 1957 enseña uno. Tiene unos quince metros de largo y tres de ancho, entra desde Fray Luis de León y termina dentro de la finca. Lo más probable es que sea el suyo."
+     "x": "Camila tenía casa a los dos lados de un callejón de la calle Fray Luis de León. Al fondo estaba la portada de un porche grande, y por ella entraban las mulas y los encargados de la casa palacio, en tiempos de don Paco Mogorrón y después en los de los Molina. En la calle de hoy no hay callejón a la vista, porque lo tapa un portón que entonces no existía. Pero una fotografía tomada desde un avión en 1956 o 1957 lo enseña todavía: sale de Fray Luis de León, tiene unos quince metros de largo y termina dentro de la finca."
     },
     {
      "k": "p",
-     "x": "La finca casa también con el recuerdo. En el plano actual, la casa palacio, sus dependencias y la ermita suman nueve décimas partes de la manzana, y lo demás son unas pocas casas pequeñas. Donde empezaba el callejón hay ahora una portada, a pocos pasos de donde estuvo la casa de Venus."
+     "x": "También se recuerda que la finca era toda la manzana, menos algún rincón, y el plano lo confirma en lo que puede. La casa palacio, sus dependencias y la ermita suman hoy nueve décimas partes, y lo demás son unas pocas casas pequeñas. El callejón empezaba a pocos pasos de donde estuvo la casa de Venus."
     },
     {
      "k": "h",
@@ -5745,8 +5745,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "ffdb9c62df1c5a737ab73c30b3f12ccaed28128626342b42e9420bd8f349d73c",
-   "chars": 19008
+   "huella": "795a75fbe9986d3c59f55f5af9a9ad7826ccb80b28c3d26dee40bb5b812acc28",
+   "chars": 19100
   },
   {
    "clave": "lib:epilogo",
@@ -6303,7 +6303,7 @@
     },
     {
      "k": "p",
-     "x": "Se casó con Juan Haro, según se recuerda en la rama de Venus, y tuvo cinco hijos: Vicenta, Teresa, Encarna, Domingo y Francisco, el más joven. Vivió en el callejón de la portada de Paquito Molina, en la calle Fray Luis de León, en una casa repartida a los dos lados de la calle: las habitaciones a un lado y la cocina, grande, al otro, con derecho de paso por la portada de los Molina. Una fotografía aérea de 1956 o 1957 enseña un callejón corto y sin salida que entraba desde la calle hasta la finca de la casa palacio, y lo más probable es que fuera el suyo. Hoy cierra ese sitio una portada. Teresa se casó con un Torral. Encarna se casó con Julián Salcedo, el hijo de Eugenia, la prima de Camila, de modo que Camila y Eugenia acabaron consuegras."
+     "x": "Se casó con Juan Haro, según se recuerda en la rama de Venus, y tuvo cinco hijos: Vicenta, Teresa, Encarna, Domingo y Francisco, el más joven. Vivió en el callejón de la portada de Paquito Molina, en la calle Fray Luis de León, en una casa repartida a los dos lados del callejón: las habitaciones a uno y la cocina, grande, al otro. La portada estaba al fondo y daba a un porche grande, por donde entraban las mulas y los encargados de la casa palacio. El callejón se ve todavía en una fotografía aérea de 1956 o 1957. El portón que hoy cierra ese sitio es posterior; entonces la entrada estaba abierta. Teresa se casó con un Torral. Encarna se casó con Julián Salcedo, el hijo de Eugenia, la prima de Camila, de modo que Camila y Eugenia acabaron consuegras."
     },
     {
      "k": "p",
@@ -6318,8 +6318,8 @@
      "x": "Murió el 30 de junio de 1972, con setenta y nueve años. Sus hijos le pusieron en el cementerio del pueblo una lápida con su nombre entero y una fotografía suya, ya mayor, que es la única cara de Camila que ha llegado hasta hoy."
     }
    ],
-   "huella": "5bfe06f19debca9c38b6698b0ae87d10275459ec33978a6c3e8cd9ae71888e2c",
-   "chars": 3206
+   "huella": "4dfb166563c5ab1c2d8cd07a6a525985218b21bf687d29e9f65e0b752f8ac4d3",
+   "chars": 3214
   },
   {
    "clave": "pj:P101",
