@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 601378,
+ "total_caracteres": 601374,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -240,7 +240,7 @@
     },
     {
      "k": "p",
-     "x": "Por eso la lápida de los dos, de piedra clara, está hoy en el cementerio nuevo, con sus nombres completos. Es una losa blanca y redondeada, con una cruz grabada en lo alto, y la cierra la dedicatoria de quien la puso: «su desconsolado hijo les dedica este recuerdo». La labró Venus él solo, con sus manos, y cuando sus hermanas se enteraron ya estaba hecha. Es una de las piedras más antiguas que se conservan allí, y es el primer documento de esta historia que cualquiera puede ir a ver."
+     "x": "Por eso la lápida de los dos, de piedra clara, está hoy en el cementerio nuevo, con sus nombres completos. Es una losa clara y redondeada, con una cruz grabada en lo alto, y la cierra la dedicatoria de quien la puso: «su desconsolado hijo les dedica este recuerdo». La labró Venus él solo, con sus manos, y cuando sus hermanas se enteraron ya estaba hecha. Es una de las piedras más antiguas que se conservan allí, y es el primer documento de esta historia que cualquiera puede ir a ver."
     },
     {
      "k": "pie",
@@ -252,7 +252,7 @@
     },
     {
      "k": "p",
-     "x": "El día de Todos los Santos de 2026 se juntaron ante la piedra blanca descendientes de Francisco y Vicenta de tres ramas de la casa de Venus. De la de Francisca vino su hija Eugenia Cano Azabarte, nieta de Venus y la mayor de todos, con su hijo, Paco Escudero Cano, y el hijo de este. De la de Venus, el mellizo, vinieron dos de sus nietos, Ricardo Angulo Azabarte y su primo Luis Miguel Calvo Azabarte, hijo de Luisa, una de las hijas de Venus. Y de la de Emiliano, su hija Pilar Azabarte Arellano con dos de sus hijos, José Luis y Francisco Javier García Azabarte, el que reúne esta historia."
+     "x": "El día de Todos los Santos de 2026 se juntaron ante la piedra clara descendientes de Francisco y Vicenta de tres ramas de la casa de Venus. De la de Francisca vino su hija Eugenia Cano Azabarte, nieta de Venus y la mayor de todos, con su hijo, Paco Escudero Cano, y el hijo de este. De la de Venus, el mellizo, vinieron dos de sus nietos, Ricardo Angulo Azabarte y su primo Luis Miguel Calvo Azabarte, hijo de Luisa, una de las hijas de Venus. Y de la de Emiliano, su hija Pilar Azabarte Arellano con dos de sus hijos, José Luis y Francisco Javier García Azabarte, el que reúne esta historia."
     },
     {
      "k": "p",
@@ -323,8 +323,8 @@
      "x": "La otra mitad de la historia transcurre en Álava y Gipuzkoa: la aldea de Ondategi con su iglesia de San Lorenzo y su lavadero, una casa-torre del tipo que poblaba los valles alaveses, y Vitoria, la ciudad del archivo donde se guardan los libros. Están dibujados con el mismo estilo, para que las dos orillas de la historia se parezcan, y se cuentan despacio en los dos capítulos dedicados a Álava."
     }
    ],
-   "huella": "1fcfe9e292edb10493faa367e173e1192e9969f323e34eb52b637e4a96674a59",
-   "chars": 12319
+   "huella": "fdd83ad82c7c41fa56aaaae7d8313a1929168055f26a9d2f5f16b5d4904c1d86",
+   "chars": 12317
   },
   {
    "clave": "cap:hipotesis",
@@ -2882,7 +2882,7 @@
     },
     {
      "k": "p",
-     "x": "La piedra está hoy en el cementerio nuevo del pueblo, y es una de las más antiguas que se conservan allí. Lleva grabados los nombres enteros de los dos, cada uno con sus dos apellidos. Es una losa blanca y redondeada, con una cruz grabada en lo alto. Es el primer documento de esta historia que cualquiera puede ir a ver, y el punto desde el que este libro echa a andar hacia atrás."
+     "x": "La piedra está hoy en el cementerio nuevo del pueblo, y es una de las más antiguas que se conservan allí. Lleva grabados los nombres enteros de los dos, cada uno con sus dos apellidos. Es una losa clara y redondeada, con una cruz grabada en lo alto. Es el primer documento de esta historia que cualquiera puede ir a ver, y el punto desde el que este libro echa a andar hacia atrás."
     },
     {
      "k": "p",
@@ -2961,8 +2961,8 @@
      "x": "Para empezar por el principio hay que dejar la piedra clara donde está e irse muy lejos y muy atrás: unos cuatrocientos kilómetros al norte, a un valle de Gipuzkoa donde, hace más de quinientos años, un caserío daba su nombre a quienes vivían en él."
     }
    ],
-   "huella": "7faaa0f9572099903ce038bac16ef6f04293d3d8b06e66c612b60f2cceca5252",
-   "chars": 5230
+   "huella": "510face2db4f45e0b17391fc9c0e79ea382b19a77eb1bcbe187362c74d41d0e9",
+   "chars": 5229
   },
   {
    "clave": "lib:casa",
@@ -5947,15 +5947,15 @@
     },
     {
      "k": "pie",
-     "x": "Junto a la piedra blanca · 1 de noviembre de 2026 · Descendientes de Francisco y Vicenta de las ramas de Francisca, de Venus el mellizo y de Emiliano, ante su lápida."
+     "x": "Junto a la piedra clara · 1 de noviembre de 2026 · Descendientes de Francisco y Vicenta de las ramas de Francisca, de Venus el mellizo y de Emiliano, ante su lápida."
     },
     {
      "k": "p",
      "x": "Más de quinientos años después, el caserío de Zabarte sigue en su sitio, en el barrio de Partegoitia de Angiozar, con la casita de Zabarte al lado. La calle Fray Luis de León sigue arrancando de la plaza de la iglesia de Las Pedroñeras, y en el cementerio del pueblo sigue la piedra clara que, según se recuerda en casa, labró Venus para sus padres. Entre el caserío y la calle quedan dos tramos sin papel, y cada documento que llegue puede andar uno de ellos o demostrar que el camino era otro. Esta historia está contada tal como se sabía en noviembre de 2026, y seguirá. Mientras tanto, los dos nombres están en la piedra, para quien quiera ir a leerlos."
     }
    ],
-   "huella": "1242d6fed79d40d56a41d25d92db2ccec51cb73060bf7ffdb71384943c8b9a80",
-   "chars": 14494
+   "huella": "4592e5775d1b0a32e36abb29b524688307c9f300e5c6422fbf35ac746d0d9348",
+   "chars": 14493
   },
   {
    "clave": "pj:P001",
