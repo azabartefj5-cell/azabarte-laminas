@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 601374,
+ "total_caracteres": 602656,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -180,7 +180,7 @@
     },
     {
      "k": "cl",
-     "x": "Una villa más vieja que sus papeles: existía antes de 1400, y en 1479 se alzó en nombre de los Reyes Católicos."
+     "x": "De aldea a villa: era aldea ya en 1280, y en 1479, en la guerra por el trono de Isabel la Católica, dejó de depender de Belmonte."
     },
     {
      "k": "cl",
@@ -204,7 +204,7 @@
     },
     {
      "k": "p",
-     "x": "Las Pedroñeras existía ya antes de 1400. En 1479 la villa se alzó, junto con El Pedernoso y Las Mesas, en nombre de los Reyes Católicos, y en su término quedan noticias y restos de al menos tres pequeños poblados medievales que se despoblaron. De uno de ellos, el Robledillo de Záncara, procede la portada de piedra que hoy luce la ermita del Santo Sepulcro: la trajeron de una iglesia abandonada y la volvieron a montar. En el pueblo se cuenta de toda la vida que Las Pedroñeras nació de aquellos poblados: una enfermedad dejó casi vacíos Navalcaballo, el Robledillo y San Blas, los pocos que quedaron se juntaron aquí, en una finca que llamaban de Pedro Heras, y de ella le vendría el nombre. Es tradición, sin papel que la confirme. El ajo morado, que da fama al pueblo, está hasta en el escudo, junto a un árbol y dos perdices."
+     "x": "Las Pedroñeras era ya una aldea en 1280, primero de Alarcón y después de Belmonte. En 1479, en la guerra por el trono de Isabel la Católica, la tomó con El Pedernoso y Las Mesas el poeta Jorge Manrique, que les prometió hacerlas villas, con justicia propia; el pueblo recordó siempre que se había alzado por los reyes. En su término quedan noticias y restos de al menos tres pequeños poblados medievales que se despoblaron. De uno de ellos, el Robledillo de Záncara, procede la portada de piedra que hoy luce la ermita del Santo Sepulcro: la trajeron de una iglesia abandonada y la volvieron a montar. En el pueblo se cuenta de toda la vida que Las Pedroñeras nació de aquellos poblados: una enfermedad dejó casi vacíos Navalcaballo, el Robledillo y San Blas, los pocos que quedaron se juntaron aquí, en una finca que llamaban de Pedro Heras, y de ella le vendría el nombre. Es tradición, sin papel que la confirme. El ajo morado, que da fama al pueblo, está hasta en el escudo, junto a un árbol y dos perdices."
     },
     {
      "k": "p",
@@ -323,8 +323,8 @@
      "x": "La otra mitad de la historia transcurre en Álava y Gipuzkoa: la aldea de Ondategi con su iglesia de San Lorenzo y su lavadero, una casa-torre del tipo que poblaba los valles alaveses, y Vitoria, la ciudad del archivo donde se guardan los libros. Están dibujados con el mismo estilo, para que las dos orillas de la historia se parezcan, y se cuentan despacio en los dos capítulos dedicados a Álava."
     }
    ],
-   "huella": "fdd83ad82c7c41fa56aaaae7d8313a1929168055f26a9d2f5f16b5d4904c1d86",
-   "chars": 12317
+   "huella": "4edf515d46f628328089403e32ce24576802bd5a6522fbbe9f5f00f54a8ef02f",
+   "chars": 12515
   },
   {
    "clave": "cap:hipotesis",
@@ -3724,7 +3724,7 @@
     },
     {
      "k": "p",
-     "x": "Existía ya antes de 1400, y en 1479, en los años de la guerra del marquesado de Villena, se alzó junto con El Pedernoso y Las Mesas en nombre de los Reyes Católicos. En su término quedan noticias y restos de al menos tres pequeños poblados medievales que se quedaron vacíos. De uno de ellos, el Robledillo de Záncara, viene la portada de piedra que luce hoy la ermita del Santo Sepulcro: la trajeron de una iglesia abandonada y la volvieron a montar. En casa se la creía de los siglos doce o trece. Es del dieciséis, aunque venga, eso sí, de un lugar más antiguo que el propio pueblo."
+     "x": "En 1280 era ya una aldea, primero de Alarcón y después de Belmonte. En 1479, en la guerra por el trono de Isabel la Católica, la tomó junto con El Pedernoso y Las Mesas el poeta Jorge Manrique, que les prometió hacerlas villas, con alcaldes y justicia propios. El pueblo recordó siempre que se había alzado por los reyes. En su término quedan noticias y restos de al menos tres pequeños poblados medievales que se quedaron vacíos. De uno de ellos, el Robledillo de Záncara, viene la portada de piedra que luce hoy la ermita del Santo Sepulcro: la trajeron de una iglesia abandonada y la volvieron a montar. En casa se la creía de los siglos doce o trece. Es del dieciséis, aunque venga, eso sí, de un lugar más antiguo que el propio pueblo."
     },
     {
      "k": "p",
@@ -3736,7 +3736,7 @@
     },
     {
      "k": "p",
-     "x": "Era un pueblo de labradores y jornaleros. Sus papeles hablan de la calle Mayor, de la calle de Mendizábal y, sobre todo, de la calle Fray Luis de León, que arranca de la plaza de la iglesia y hasta 1900 se llamó de Belmonte; en ella, andando el tiempo, llegó a caber casi toda la familia. De la casa de los primeros Azabarte, en cambio, ningún papel dice en qué calle estaba. Lo primero que de ellos se conserva no es una casa, sino un nombre, escrito en el libro de matrimonios de la parroquia un día de enero."
+     "x": "Era un pueblo de labradores y jornaleros. A finales de 1752, cuando el Catastro de Ensenada lo contó todo, tenía quinientas cinco casas, médico, boticario, maestro y dos tiendas, y más de nueve mil ovejas y cabras. Sus papeles hablan de la calle Mayor, de la calle de Mendizábal y, sobre todo, de la calle Fray Luis de León, que arranca de la plaza de la iglesia y hasta 1900 se llamó de Belmonte; en ella, andando el tiempo, llegó a caber casi toda la familia. De la casa de los primeros Azabarte, en cambio, ningún papel dice en qué calle estaba. Lo primero que de ellos se conserva no es una casa, sino un nombre, escrito en el libro de matrimonios de la parroquia un día de enero."
     },
     {
      "k": "ct",
@@ -3887,8 +3887,8 @@
      "x": "Pedro y Manuela tuvieron, que se sepa, un solo hijo. Nació en febrero de 1809, en plena guerra contra los ejércitos de Napoleón, y el cura que lo bautizó se tomó el trabajo de apuntar a sus cuatro abuelos. En uno de aquellos renglones hay una línea que, por primera vez, mira fuera del pueblo."
     }
    ],
-   "huella": "6c5fe90242cc5c6ddd33c1b166f4fbe2d02affdc0efb860a4ad6556da9fd6817",
-   "chars": 14674
+   "huella": "ddf20cd97e67925eb476f155b1cf9d7223639ff9479f30f3565d2a3a71de4063",
+   "chars": 15003
   },
   {
    "clave": "lib:pascasio",
@@ -5502,6 +5502,18 @@
     },
     {
      "k": "h",
+     "x": "El pueblo, en los mismos años"
+    },
+    {
+     "k": "p",
+     "x": "La historia de Las Pedroñeras, puesta al lado de la de la familia, enseña cosas que las partidas no dicen. En febrero de 1809 nació Pablo Pascasio, y ese mismo mes la caballería española atacó a unos franceses entre el pueblo y El Provencio: les quitó trece carros y dejó libres a cuarenta prisioneros. Pablo creció en un pueblo que vivía ya del ajo. En 1826 la cosecha valía más de doscientos mil reales al año."
+    },
+    {
+     "k": "p",
+     "x": "Había además otra labor, y era de las mujeres. Hacia 1848 se contaron más de trescientos ochenta telares, más de uno por cada dos casas, en los que se tejían ligas, fajas y bolsillos. Antes de acabar el siglo, aquel oficio había desaparecido. Que las mujeres de la familia tejieran también no lo dice ningún papel."
+    },
+    {
+     "k": "h",
      "x": "Las manos de Venus"
     },
     {
@@ -5777,8 +5789,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "b64d935f9dc13d9b2d875a656ecd1ebaa7e0ad9af9c0e054683d87b54c877431",
-   "chars": 19779
+   "huella": "14478e80e3d12a26ea2da2ad18e388b797acc883616ab7048f00b228ef667e5a",
+   "chars": 20534
   },
   {
    "clave": "lib:epilogo",
