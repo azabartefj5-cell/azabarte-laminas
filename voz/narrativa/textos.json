@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 598967,
+ "total_caracteres": 601378,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5268,6 +5268,26 @@
     },
     {
      "k": "h",
+     "x": "Las manos de Venus"
+    },
+    {
+     "k": "p",
+     "x": "Venus, el hijo, volvió de la guerra con dedos de menos. Lo cuenta uno de sus nietos: una granada le reventó en la mano antes de tiempo, porque venía defectuosa o porque los tubos se calentaban y estallaban solos."
+    },
+    {
+     "k": "p",
+     "x": "Con las manos así fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
+    },
+    {
+     "k": "p",
+     "x": "Con otros vecinos fundó la cooperativa del vino y se ocupó mucho de llevar las cuentas. Tiene que ser la de San Isidro Labrador, que echó a andar en 1958. En 2008 cumplió cincuenta años, y eso casa con otro recuerdo del nieto: Venus tenía casi noventa cuando dieron una placa de homenaje a los fundadores, y él estaba entre ellos."
+    },
+    {
+     "k": "p",
+     "x": "Murió en julio de 2011, con noventa y dos años. Fue el último de los ocho hermanos."
+    },
+    {
+     "k": "h",
      "x": "Paco, en el batallón"
     },
     {
@@ -5319,8 +5339,8 @@
      "x": "Cuando acabó la guerra, en la casa de la calle Fray Luis de León seguía el pequeño, el muchacho que a los catorce años había ido con su padre en el carro hasta el frente. En el papel se llamaba Juan de Mata; en la vida, Emiliano. Iba a ser el abuelo de quien, muchos años después, se puso a preguntar."
     }
    ],
-   "huella": "c47cd7bf43e95fe67b8d692fa538600ffa417e975ac4e7cb56905ec585c9d45d",
-   "chars": 18556
+   "huella": "00d52e8424c0a2ed521f4eee9d233ed511f16fa2efad59fa941b866339474319",
+   "chars": 19480
   },
   {
    "clave": "lib:emiliano",
@@ -5479,6 +5499,18 @@
     {
      "k": "lede",
      "x": "Este capítulo no está terminado, ni lo estará mientras siga la investigación. Reúne lo último que se ha encontrado y se escribe de nuevo con cada hallazgo."
+    },
+    {
+     "k": "h",
+     "x": "Las manos de Venus"
+    },
+    {
+     "k": "p",
+     "x": "De Venus, el mellizo de Julián, se sabía que fue sargento en la defensa de Madrid y poco más. Uno de sus nietos lo recuerda en lo que vino después. Volvió con dedos de menos, porque una granada le reventó en la mano antes de tiempo, y con las manos así lo arreglaba todo, sobre todo si era de madera."
+    },
+    {
+     "k": "p",
+     "x": "Fue matarife, dio clases de leer, de escribir y de matemáticas a mucha gente y fundó con otros la cooperativa del vino, donde se ocupó mucho de las cuentas. Con casi noventa años estuvo entre los fundadores a los que dieron una placa de homenaje. La cooperativa tiene que ser la de San Isidro Labrador, que echó a andar en 1958 y cumplió cincuenta años en 2008."
     },
     {
      "k": "h",
@@ -5745,8 +5777,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "795a75fbe9986d3c59f55f5af9a9ad7826ccb80b28c3d26dee40bb5b812acc28",
-   "chars": 19100
+   "huella": "b64d935f9dc13d9b2d875a656ecd1ebaa7e0ad9af9c0e054683d87b54c877431",
+   "chars": 19779
   },
   {
    "clave": "lib:epilogo",
@@ -6844,11 +6876,19 @@
     },
     {
      "k": "p",
+     "x": "De la guerra volvió con dedos de menos. Lo cuenta uno de sus nietos: una granada le reventó en la mano antes de tiempo, porque venía defectuosa o porque los tubos se calentaban y estallaban solos. Con las manos así fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
+    },
+    {
+     "k": "p",
+     "x": "Con otros vecinos fundó la cooperativa del vino y se ocupó mucho de llevar las cuentas. Tiene que ser la de San Isidro Labrador, que echó a andar en 1958. En 2008 cumplió cincuenta años, y eso casa con otro recuerdo del nieto: Venus tenía casi noventa cuando dieron una placa de homenaje a los fundadores, y él estaba entre ellos."
+    },
+    {
+     "k": "p",
      "x": "De él se sabe ya el día en que nació, el mismo que el de Julián. Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Mientras tanto queda lo que recuerdan los primos: un hombre que llegaba a la matanza con sus hermanos y que llevó, como su padre, un nombre que en La Mancha no llevaba casi nadie."
     }
    ],
-   "huella": "a41c7567a37eaa8c10ba437c56edba0d6bd4a5438310b139e54ce0b3a74adf30",
-   "chars": 4338
+   "huella": "d20d250a25e1cbc01f9c8a429fb9b5452c5e2cf01ca458b86375ebcd43cb1c12",
+   "chars": 5146
   },
   {
    "clave": "pj:P130",
