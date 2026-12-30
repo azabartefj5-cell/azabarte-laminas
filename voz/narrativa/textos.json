@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 602656,
+ "total_caracteres": 618541,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -1459,7 +1459,7 @@
     },
     {
      "k": "p",
-     "x": "Según recuerda la familia, los mellizos de la casa de Venus, Julián y Venus, se fueron voluntarios a defender la República con diecisiete años: habían nacido en noviembre de 1918, el día 30 según los papeles de la guerra y el 3 según el acta de defunción de Julián. Se fueron sin decir nada en casa: Pilar cuenta que por el pueblo pasó un camión recogiendo voluntarios, que los dos se subieron a él y que, cuando sus padres se enteraron, ya iban camino del frente, sin que pudieran hacer nada por impedirlo. Paco, el mayor de los varones, no fue voluntario: a él lo llamaron a filas, y fue al frente obligado. Que los mellizos fueron voluntarios lo confirman los papeles. Las fichas que el régimen de Franco hizo con los papeles incautados a la República dicen que Julián, campesino, de la UGT desde 1935 y de las Juventudes Socialistas Unificadas, fue «voluntario en la cuarta Brigada Mixta», y que Venus, hijo de Venus y Encarnación, era sargento y estaba afiliado a la UGT y al Partido Comunista. En noviembre de 1938 el periódico de su brigada, la 44, lo contaba entre los defensores de Madrid: «Venus Azabarte, hoy sargento»."
+     "x": "Según recuerda la familia, los mellizos de la casa de Venus, Julián y Venus, se fueron voluntarios a defender la República con diecisiete años: habían nacido en noviembre de 1918, el día 30 según los papeles de la guerra y el 3 según el acta de defunción de Julián. Se fueron sin permiso. Pilar cuenta que por el pueblo pasó un camión recogiendo voluntarios y que se subieron a él; su primo Antonio dejó escrito que salieron una noche, cada uno con sus amigos, y cogieron en Socuéllamos el tren de Madrid. Paco, el mayor de los varones, no fue voluntario: a él lo llamaron a filas, y fue al frente obligado. Que los mellizos fueron voluntarios lo confirman los papeles. Las fichas que el régimen de Franco hizo con los papeles incautados a la República dicen que Julián, campesino, de la UGT desde 1935 y de las Juventudes Socialistas Unificadas, fue «voluntario en la cuarta Brigada Mixta», y que Venus, hijo de Venus y Encarnación, era sargento y estaba afiliado a la UGT y al Partido Comunista. En noviembre de 1938 el periódico de su brigada, la 44, lo contaba entre los defensores de Madrid: «Venus Azabarte, hoy sargento»."
     },
     {
      "k": "p",
@@ -1467,7 +1467,7 @@
     },
     {
      "k": "p",
-     "x": "A Paco, el mayor de los varones, la posguerra se lo llevó a un batallón disciplinario de soldados trabajadores, el número 13, que trabajó en Navarra y después en Ceuta de 1940 a 1942. Su sobrino Francisco Gallardo Azabarte, que guarda su fotografía, lo recuerda igual: el que estuvo en la guerra y luego preso en un campo de concentración, todavía muy joven. En casa se recuerda que el suelo era todo barro, que dormían subidos a los árboles y que volvió con un mal de la piel que ya no lo dejó en toda su vida. Julián, que murió joven, en 1958, con treinta y nueve años, tiene también un expediente de aquellos años en el Archivo General Militar de Guadalajara, y figura en un libro de detenidos de la policía militar de la República en Madrid."
+     "x": "A Paco, el mayor de los varones, la posguerra se lo llevó a un batallón disciplinario de soldados trabajadores, el número 13, que trabajó en Navarra y después en Ceuta de 1940 a 1942. Su sobrino Francisco Gallardo Azabarte, que guarda su fotografía, lo recuerda igual: el que estuvo en la guerra y luego preso en un campo de concentración, todavía muy joven. En casa se recuerda que el suelo era todo barro, que dormían subidos a los árboles y que volvió con un mal de la piel que ya no lo dejó en toda su vida. Su sobrino Antonio escribió que Julián se fue a África con él. Julián, que murió joven, en 1958, con treinta y nueve años, tiene también un expediente de aquellos años en el Archivo General Militar de Guadalajara, y figura en un libro de detenidos de la policía militar de la República en Madrid."
     },
     {
      "k": "p",
@@ -1514,8 +1514,8 @@
      "x": "Ese papel resolvió además una cuenta que no salía. La lápida de Isidora López Azabarte, en el cementerio del pueblo, dice que murió en 1986 con setenta y ocho años: nació, por tanto, en 1907 o en 1908. Como la familia recuerda a Vicenta como la mayor de las hijas de la casa, se la había hecho nacer hacia 1860, y una mujer de esa edad difícilmente daba a luz en 1908. El acta le da treinta y ocho años al morir: nació hacia 1873 y tenía unos treinta y cuatro cuando nació Isidora. Pudo ser la mayor de las hijas que llegaron a mayores, y antes de ella pudo haber hermanos que murieron pequeños. Faltan todavía sus dos bodas y el nacimiento de Camila, que dirían cuándo murió Domingo Lorente."
     }
    ],
-   "huella": "638d8a91ed6d2e898f3bd18cf2054d889c62d6230349bca8b83f6278e550577f",
-   "chars": 21563
+   "huella": "ec7c830aef711cdc48929fbfd5204fbfefe81a241b96565109dc063334755e2a",
+   "chars": 21624
   },
   {
    "clave": "cap:actas",
@@ -4951,11 +4951,11 @@
     },
     {
      "k": "p",
-     "x": "La segunda fue Vicenta, que nació el 31 de marzo de 1907. Llevó el nombre de su abuela, «la Habichuela», y el de su tía Vicenta, la hija mayor de Francisco y Vicenta. Se casó con Antonio Gallardo Parra. De su suegro, Francisco Gallardo Buedo, se contaba que había ido tocando la trompeta a la guerra de Cuba, la que terminó en 1898 con la pérdida de la isla. «No tiraba tiros», cuenta su nieto Ubaldo, hijo de Vicenta, y volvió muy delgado. Después fue cochero de la condesa, como se la nombra todavía en el pueblo, y por las tardes la llevaba de visita a casa del marqués del Pedernoso o de la condesa de Belmonte."
+     "x": "La segunda fue Vicenta, que nació el 31 de marzo de 1907. Llevó el nombre de su abuela, «la Habichuela», y el de su tía Vicenta, la hija mayor de Francisco y Vicenta. Se casó hacia 1928 con Antonio Gallardo Parra, que tocaba en la banda del pueblo. De su suegro, Francisco Gallardo Buedo, se contaba que había ido tocando la trompeta a la guerra de Cuba, la que terminó en 1898 con la pérdida de la isla. «No tiraba tiros», cuenta su nieto Ubaldo, hijo de Vicenta, y volvió muy delgado. Después fue cochero de la condesa, como se la nombra todavía en el pueblo, y por las tardes la llevaba de visita a casa del marqués del Pedernoso o de la condesa de Belmonte."
     },
     {
      "k": "p",
-     "x": "La música volvió a aquella casa con los hijos. Ubaldo fue toda su vida el maestro de música del pueblo y el director de su banda, «El Iris». Su hermano Francisco, el mayor, es el que escribió de su puño y letra la carta que dio nombre a Juan «el Polaco». Y su hermano Antonio investigó la familia mucho antes que nadie, dejó escrita la historia de cinco generaciones y murió en 2026 sin llegar a ver estas páginas. De la casa de Vicenta, que vivió hasta los años noventa, salieron tres de las voces de esta historia. Con aquella boda volvió a entrar en la familia el apellido Gallardo, el de la madre de Encarnación, sin parentesco conocido entre las dos familias."
+     "x": "La música siguió en aquella casa con los hijos. Ubaldo fue toda su vida el maestro de música del pueblo y el director de su banda, «El Iris». Su hermano Francisco, el mayor, es el que escribió de su puño y letra la carta que dio nombre a Juan «el Polaco». Y su hermano Antonio investigó la familia mucho antes que nadie, dejó escrita la historia de cinco generaciones y murió en 2026 sin llegar a ver estas páginas. De la casa de Vicenta, que vivió hasta los años noventa, salieron tres de las voces de esta historia. Con aquella boda volvió a entrar en la familia el apellido Gallardo, el de la madre de Encarnación, sin parentesco conocido entre las dos familias."
     },
     {
      "k": "pie",
@@ -4995,7 +4995,7 @@
     },
     {
      "k": "p",
-     "x": "Aquellos años de crianza fueron también los de la gripe de 1918. Llegó a la provincia de Cuenca a mediados de mayo, y en septiembre empezó una segunda oleada que se llevó muchas vidas en los pueblos; El Provencio, que linda con Las Pedroñeras, la sufrió mucho. Qué pasó aquel otoño en la casa de Venus no lo cuenta ningún recuerdo. Tres años después, en el verano de 1921, murieron en Marruecos miles de soldados españoles en el desastre de Annual, y la guerra del Rif llevó a África a muchos quintos de la provincia. Los hijos varones de Venus eran todavía niños."
+     "x": "Aquellos años de crianza fueron también los de la gripe de 1918. Llegó a la provincia de Cuenca a mediados de mayo, y en septiembre empezó una segunda oleada que se llevó muchas vidas en los pueblos; El Provencio, que linda con Las Pedroñeras, la sufrió mucho. De la gripe en la casa de Venus no ha quedado recuerdo. De la alegría, sí, y se cuenta más abajo. Tres años después, en el verano de 1921, murieron en Marruecos miles de soldados españoles en el desastre de Annual, y la guerra del Rif llevó a África a muchos quintos de la provincia. Los hijos varones de Venus eran todavía niños."
     },
     {
      "k": "p",
@@ -5016,6 +5016,42 @@
     {
      "k": "p",
      "x": "El otro mellizo llevó el nombre de su padre. En la fotografía de los dos, que es de los años treinta, salen cuatro hombres delante de una puerta. Según la familia, Venus está de pie, el primero por la izquierda, con la chaqueta abierta sobre la camisa blanca, y Julián, el último por la derecha; de los otros dos, con gorra de cuartel, no se sabe el nombre. El último de los hijos nació el 8 de febrero de 1922, ocho años justos después de la muerte de la abuela Vicenta. En el juzgado lo inscribieron Juan de Mata, pero en casa lo llamaron siempre Emiliano, y su vida se contará a su tiempo."
+    },
+    {
+     "k": "p",
+     "x": "Lo dejó escrito Antonio, el hijo de Vicenta que investigó la familia antes que nadie, en una carta a las hijas de Venus, el mellizo. Buena parte de lo que cuenta en ella se la había oído a él. En la casa había cuatro niñas y un solo chico, de tres años, y llegaron dos de una vez. Las dos hermanas mayores se ofrecieron enseguida a cuidar cada una de un niño. Eugenia tenía quince años. Vicenta tenía once, y se quedó con Venusete. La madre llevaba el horno y no les quitaba ojo."
+    },
+    {
+     "k": "p",
+     "x": "Con siete u ocho años, Venus gastaba la ropa de su abuelo Francisco. La tenían guardada, porque entonces no se tiraba nada, y como el abuelo había sido pequeño, se la arreglaban y le venía bien. Él la llevaba sin ningún apuro, y los demás chicos tampoco le decían nada. Los dos hermanos iban juntos a todas partes, y Antonio asegura que nunca se enfadaron ni se tuvieron envidia."
+    },
+    {
+     "k": "p",
+     "x": "Tenían nueve cuando se casó Vicenta. Su marido tocaba en la banda, y los días que la música salía a otros pueblos eran los mellizos quienes llevaban a beber al pilar las mulas de la suegra, que se llamaba Felisa. Les daba una peseta para los dos. Un día Julián se cayó de la mula y no volvió más. Venus siguió yendo, él solo con las dos, y la peseta fue toda para él."
+    },
+    {
+     "k": "h",
+     "x": "Cinco días fuera de casa"
+    },
+    {
+     "k": "p",
+     "x": "En 1929 estrenaron el cine en Las Pedroñeras. Los mellizos tenían entonces diez u once años y no perdían un domingo. Quien no juntaba para la entrada buscaba la manera de colarse."
+    },
+    {
+     "k": "p",
+     "x": "Una noche, cuando Venus había cumplido los quince, el portero no quiso dejarlo pasar. Llevaba la entrada en la mano. El hombre le sacaba diez años, y Venus lo cogió de la corbata y lo puso en la calle; por la puerta libre entraron sin pagar todos los que estaban fuera. Al terminar la película lo esperaba un guardia. Salió arropado por sus amigos, dio un empujón y echó a correr. Otro guardia le dio el alto en la calle, y no se paró."
+    },
+    {
+     "k": "p",
+     "x": "A los pocos días estaba jugando al billar en el casino de la plaza, y alguien avisó a los guardias de que llevaba un revólver. Lo registraron, se lo quitaron y lo mandaron a la cárcel de Belmonte, y tres días después, a la de Cuenca. Su padre llamó por teléfono al contratista de las carreteras para las que acarreaba piedra, que vivía en la capital y lo apreciaba mucho. El contratista prometió ir a ver el expediente. A la mañana siguiente, a las ocho, soltaron al muchacho y le dijeron que ya podía irse a su casa."
+    },
+    {
+     "k": "pull",
+     "x": "Lo soltaron, y corrió como si todavía lo siguieran."
+    },
+    {
+     "k": "p",
+     "x": "Se lo tomó al pie de la letra. Preguntó por la salida de Olivares y echó a correr, convencido de que venían detrás para cogerlo otra vez. Cuando el contratista fue a buscarlo con el coche, ya no había rastro de él. Llegó de un trote a La Parrilla, se sorbió dos huevos crudos y siguió andando. De Cuenca a Las Pedroñeras hay más de ochenta kilómetros en línea recta. Dejó atrás seis pueblos, y en el puente del Záncara se encontró con los peones de la casa de los frailes, vecinos suyos, que volvían del trabajo. Traía los pies destrozados. Lo subieron a una borrica, y en la puerta de su casa tuvieron que bajarlo entre dos, «con los pies como botas»."
     },
     {
      "k": "h",
@@ -5051,7 +5087,7 @@
     },
     {
      "k": "p",
-     "x": "En la rama de Venus no se cree que lo que llegó a tener le viniera del oro de su tío Juan, el de la carta. Allí se dice sin dudarlo que el abuelo era muy trabajador, y de una fuerza que todavía se recuerda: «podía más que una borrica», se oía contar en casa. Con lo que fue ganando compró casas. A la condesa, como se la sigue nombrando en el pueblo, le compró una que tenía horno, arrendado un tiempo a otra familia. Compró también la que llamaban «la fragua», donde nacieron después varios de sus nietos, y una era en lo alto del pueblo con la idea de hacer en ella una casa para cada hijo. Al abrir la calle que iba al pozo nuevo le cortaron un trozo enorme, y en lo que quedó solo llegó a edificar Paco."
+     "x": "En la rama de Venus no se cree que lo que llegó a tener le viniera del oro de su tío Juan, el de la carta. Allí se dice sin dudarlo que el abuelo era muy trabajador, y de una fuerza que todavía se recuerda: «podía más que una borrica», se oía contar en casa. Con lo que fue ganando compró casas. A la condesa, como se la sigue nombrando en el pueblo, le compró una que tenía horno, arrendado un tiempo a otra familia, y al frente del horno estuvo siempre Encarnación. Compró también la que llamaban «la fragua», donde nacieron después varios de sus nietos, y una era en lo alto del pueblo con la idea de hacer en ella una casa para cada hijo. Al abrir la calle que iba al pozo nuevo le cortaron un trozo enorme, y en lo que quedó solo llegó a edificar Paco."
     },
     {
      "k": "pull",
@@ -5059,11 +5095,11 @@
     },
     {
      "k": "p",
-     "x": "La casa propia la partió en dos, una parte arriba y otra abajo: la mitad para Emiliano, el pequeño, que vivió en ella con Adela, y la otra mitad para el hijo mayor de Eugenia, el nieto que había criado. Viudo ya, pasó su último tiempo en la casa del horno, con Julián, que todavía estaba soltero, y Julián se quedó con la casa y con el horno cuando se casó. Así se entienden dos papeles que no tenían dónde ponerse: el acta de la muerte de Julián, en 1958, lo llama industrial, y una guía de comercios de 1933 trae entre las panaderías del pueblo dos nombres mal escritos que se parecen al apellido. Falta el papel que diga quién amasaba aquel pan."
+     "x": "La casa propia la partió en dos, una parte arriba y otra abajo: la mitad para Emiliano, el pequeño, que vivió en ella con Adela, y la otra mitad para el hijo mayor de Eugenia, el nieto que había criado. Viudo ya, pasó su último tiempo en la casa del horno, con Julián, que todavía estaba soltero, y Julián se quedó con la casa y con el horno cuando se casó. Así se entienden dos papeles que no tenían dónde ponerse: el acta de la muerte de Julián, en 1958, lo llama industrial, y una guía de comercios de 1933 trae entre las panaderías del pueblo dos nombres mal escritos que se parecen al apellido."
     },
     {
      "k": "p",
-     "x": "Para la carretera de Las Mesas, cuando dejó de ser un camino de tierra, Venus y su cuñado, con toda probabilidad Juan López, el de los Higuerillas, acarrearon toda la piedra que se echó en ella. Para aquel trabajo se hizo él mismo un volquete: medio carro, con la mula enganchada, que se descargaba solo al quitarle una aguja de delante. Le tocó a su hija Vicenta, y en su casa lo guardan todavía."
+     "x": "Para la carretera de Las Mesas, cuando dejó de ser un camino de tierra, Venus y su cuñado, con toda probabilidad Juan López, el de los Higuerillas, acarrearon toda la piedra que se echó en ella. Para aquel trabajo se hizo él mismo un volquete: medio carro, con la mula enganchada, que se descargaba solo al quitarle una aguja de delante. Le tocó a su hija Vicenta, y en su casa lo guardan todavía. Otro de sus nietos escribió que hacia 1930 trabajaba con un volquete en el que cabía un metro cúbico y dos mulas grandes, y que los mellizos, con once o doce años, iban con él."
     },
     {
      "k": "h",
@@ -5083,7 +5119,11 @@
     },
     {
      "k": "p",
-     "x": "El árbol de la familia pone la muerte de Encarnación en 1943, tres años antes que la de Venus; en casa se recuerda un año antes. Lo dirá su acta de defunción, que tiene que estar en el Registro Civil del pueblo."
+     "x": "En la casa se preparaba una boda. Venus, el mellizo, se iba a casar con Luisa Araque, y ya habían celebrado el otorgo, la noche en que las dos familias dan su palabra. Su nieto Antonio no había visto nunca arreglada a la abuela. Aquella noche la vio, y muy contenta, porque tenía otra vez en casa a todos los hijos, que habían pasado tantos años fuera. No llegó a la boda. Los novios se casaron, escribe él, «en medio de un llanto sin consuelo»."
+    },
+    {
+     "k": "p",
+     "x": "El árbol de la familia pone la muerte de Encarnación en 1943, tres años antes que la de Venus; en casa se recuerda un año antes, y su nieto Antonio escribió que fueron dos. Lo dirá su acta de defunción, que tiene que estar en el Registro Civil del pueblo."
     },
     {
      "k": "h",
@@ -5114,8 +5154,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "2bb4eecfc1cf127b0a62a34a5e422599fc3a41cc75e02fcc100b39c50403e3b7",
-   "chars": 23482
+   "huella": "462a43d2591bffcbac2492f39ffca7f8583f1c3411ec0d53f125490a20fdcec8",
+   "chars": 27306
   },
   {
    "clave": "lib:guerra",
@@ -5160,7 +5200,15 @@
     },
     {
      "k": "p",
-     "x": "Los mellizos, Julián y Venus, habían nacido en noviembre de 1918, el día 30 según una ficha de Julián y el 3 según su acta de defunción, y cuando empezó la guerra tenían diecisiete años. Los dos se fueron voluntarios a defender la República, y se fueron sin decir nada en casa. Según cuenta Pilar, por el pueblo pasó un camión recogiendo voluntarios y los dos se subieron a él; cuando sus padres se enteraron, ya iban camino del frente, y no pudieron hacer nada por impedirlo. Que fueron voluntarios lo ha contado siempre la familia, y ahora lo dice también un papel: esa ficha de Julián lo llama con estas palabras «voluntario en la cuarta Brigada Mixta». Pilar recuerda que volvieron con veinte años, y las cuentas salen: veinte tenían en marzo de 1939. Paco, el mayor de los varones, no fue voluntario: a él lo llamaron a filas, y estuvo en el frente obligado."
+     "x": "Los mellizos, Julián y Venus, habían nacido en noviembre de 1918, el día 30 según una ficha de Julián y el 3 según su acta de defunción, y cuando empezó la guerra tenían diecisiete años. Los mellizos se fueron voluntarios, y se fueron sin permiso. En eso coinciden los dos recuerdos que han llegado. Una nieta de Venus oyó contar que por el pueblo pasó un camión recogiendo voluntarios y que los dos se subieron a él. Antonio, en la carta a las hijas del mellizo, lo dejó escrito con más detalle."
+    },
+    {
+     "k": "p",
+     "x": "Al que se alistaba le pagaban diez pesetas, el doble de lo corriente, y muchos mozos que trabajaban para otros se iban por eso. En la casa de Venus no hacía falta, porque los hijos salían cada día al campo con el padre, y él no pensaba en semejante cosa. Fue Paco, el hermano mayor, el que se fijó en las juntas que tenían por las noches y avisó de que cualquier día se marchaban. El padre fue al ayuntamiento a informarse. Le dijeron que sin su autorización no podían alistarse, y que si aparecían en el castillo de Belmonte, donde se hacía la instrucción, podía ir a por ellos."
+    },
+    {
+     "k": "p",
+     "x": "Pocas noches después se fueron los dos, y ninguno pasó por Belmonte. Cada uno salió con sus amigos, sin saber nada del otro. Llegaron a Socuéllamos y se montaron en el tren de Madrid. «Échales un galgo», escribe Antonio. Tenían diecisiete años. Que fueron voluntarios lo dice también un papel: una ficha de Julián lo llama, con esas palabras, «voluntario en la cuarta Brigada Mixta». Paco, el mayor de los varones, no fue voluntario: a él lo llamaron a filas."
     },
     {
      "k": "pull",
@@ -5185,6 +5233,26 @@
     {
      "k": "cp",
      "x": "Al empezar la guerra, la República combatió con columnas de milicianos voluntarios. En el otoño de 1936 empezó a organizarlas en brigadas mixtas, unidades de unos cuatro batallones con su artillería y sus servicios. La 4, la de Julián, se formó en Albacete en noviembre de aquel año con los batallones 13 a 16. La 44, a la que pertenecía el 176 Batallón de Venus, nació el último día de 1936 de los hombres que habían defendido Madrid en noviembre. Las dos pasaron buena parte de la guerra en el frente de Madrid, a las puertas de la capital."
+    },
+    {
+     "k": "h",
+     "x": "El profesor"
+    },
+    {
+     "k": "p",
+     "x": "A los pocos días de llegar a Madrid, Venus se apuntó al curso de sargento. Se libró así de pasar en la trinchera aquel invierno, que fue de mucha lluvia. Le tomó gusto a aprender, y se hizo amigo del profesor."
+    },
+    {
+     "k": "p",
+     "x": "Un día el profesor le dijo que no iba a poder seguir yendo. Al empezar la guerra habían matado a su padre por no ser republicano, y alguno de los del curso se había enterado. Venus le contestó que entendía su miedo. En la academia, le prometió, ya se ocuparía él de que nadie molestara, y por la calle no volvería a ir solo. Desde entonces lo recogió todos los días en su puerta y lo devolvió a ella, hasta que terminó el curso. El profesor le pidió una fotografía. Venus estaba en ella con el puño cerrado, como se estilaba, y Antonio escribe que el puño no le hacía justicia."
+    },
+    {
+     "k": "pull",
+     "x": "Todo un curso yendo y viniendo a su lado."
+    },
+    {
+     "k": "p",
+     "x": "Con el curso acabado quiso ser piloto. Se presentó al ingreso de la academia de aviación de Alcantarilla, en Murcia, y no pudo entrar porque pedían el título de bachiller. Volvió a su brigada, de sargento. Un día que libraba entró en una sala de billar de Madrid y se encontró frente a frente con el guardia que le había quitado el revólver en el pueblo. El hombre se quedó blanco. No acertó más que a decir su nombre, y se marchó dejándole la mesa. Venus no le pidió cuentas."
     },
     {
      "k": "h",
@@ -5232,6 +5300,18 @@
     },
     {
      "k": "h",
+     "x": "Una visita de noche"
+    },
+    {
+     "k": "p",
+     "x": "También el padre tuvo lo suyo. Los mellizos llevaban unos meses en la guerra cuando Venus discutió con los que mandaban entonces en el ayuntamiento. Les dijo a la cara lo que pensaba de ellos, y lo encerraron en el calabozo como enemigo del régimen, que era el de la República. El alcalde estaba en Madrid, de capitán en una brigada. Vino al pueblo, se informó del caso y mandó que lo soltaran sin perder tiempo."
+    },
+    {
+     "k": "p",
+     "x": "Aquella misma noche llegó del frente el otro Venus, el hijo, que se había enterado de todo y venía decidido a sacarlo. Entró en la casa y vio a su padre durmiendo en su cama. Se volvió a su puesto sin despertar a nadie, y nadie supo que había venido."
+    },
+    {
+     "k": "h",
      "x": "La casa defendida"
     },
     {
@@ -5272,19 +5352,47 @@
     },
     {
      "k": "p",
-     "x": "Venus, el hijo, volvió de la guerra con dedos de menos. Lo cuenta uno de sus nietos: una granada le reventó en la mano antes de tiempo, porque venía defectuosa o porque los tubos se calentaban y estallaban solos."
+     "x": "El otro mellizo volvió de la guerra con dedos de menos. En la familia se hablaba de una granada. Lo que Venus le contó a su sobrino Antonio es que fue un descuido suyo, cargando un mortero. El gatillo tenía que estar en el seguro y estaba montado, y al soltar el proyectil las aspas se le llevaron los dedos. Pasó mucho tiempo en el hospital, y salió con un certificado del tribunal médico de Madrid que lo daba por inútil total. No tendría más de veinte años."
     },
     {
      "k": "p",
-     "x": "Con las manos así fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
+     "x": "Al acabar la guerra tuvo que presentarse en Cuenca, porque los de su quinta no habían hecho el servicio militar. Llevaba todos los papeles, y solo le faltaba la firma de una persona del pueblo que respondiera por él. Estaba en eso cuando se tropezó con un vecino, que se extrañó de verlo por Cuenca y firmó sin ningún reparo, y él se volvió a casa con el asunto resuelto."
     },
     {
      "k": "p",
-     "x": "Con otros vecinos fundó la cooperativa del vino y se ocupó mucho de llevar las cuentas. Tiene que ser la de San Isidro Labrador, que echó a andar en 1958. En 2008 cumplió cincuenta años, y eso casa con otro recuerdo del nieto: Venus tenía casi noventa cuando dieron una placa de homenaje a los fundadores, y él estaba entre ellos."
+     "x": "Con los primeros dineros de la paga de sargento se había comprado una máquina de escribir, una Olivetti de las mejores. La tenía en la mesa de la cocina del horno, a la vista de todo el que pasaba por allí. Un día se presentó el sargento de la Guardia Civil a preguntar qué hacía un aparato como aquel en una casa de gente del campo. El padre le enseñó la factura, la carta de pago, la garantía y el libro de instrucciones. Todo estaba en regla. El sargento dijo entonces que les hacía falta en el cuartel, que la devolverían cuando les mandaran otra, y se la llevó. Venus se conformó, porque eran tiempos en que había males mayores."
     },
     {
      "k": "p",
-     "x": "Murió en julio de 2011, con noventa y dos años. Fue el último de los ocho hermanos."
+     "x": "Volvió al campo, y poco a poco los dedos que le quedaban fueron cogiendo fuerza. Fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Y enseñó a mucha gente: daba clases de leer, de escribir y de matemáticas."
+    },
+    {
+     "k": "p",
+     "x": "Fundó con otros la cooperativa del vino, y se ocupó mucho de llevar las cuentas. Tiene que ser la de San Isidro Labrador, que echó a andar en 1958. En 2008 cumplió cincuenta años, y eso casa con otro recuerdo: Venus tenía casi noventa cuando dieron una placa de homenaje a los fundadores, y él estaba entre ellos."
+    },
+    {
+     "k": "h",
+     "x": "El retrato del cajero"
+    },
+    {
+     "k": "p",
+     "x": "Venus se casó con Luisa Araque y empezó con muy poco: una mula pequeña, un carro y las ganas. Trabajo no le faltó ningún día. Pasó años con unas molestias a las que los médicos no encontraban la causa, y las fue venciendo. Entre los dos, y con la ayuda de sus hijas, sacaron adelante la casa y juntaron unas cuantas fincas."
+    },
+    {
+     "k": "p",
+     "x": "Un mozo del pueblo trabajaba por entonces en un cine de Madrid, y todos los días llevaba la recaudación a la caja del Monte de Piedad. Hablando con él, el cajero supo de dónde era, y le preguntó por un Venus Azabarte. El muchacho contestó que en el pueblo había una familia a la que llamaban los Venus. Al día siguiente el cajero trajo un retrato pequeño, de los de carné, y el mozo lo reconoció enseguida: estaba casado y tenía hijas. El cajero era el profesor del curso de sargentos. Llevaba todos aquellos años guardando el retrato del muchacho que lo acompañaba hasta su puerta, y desde entonces volvieron a tratarse como buenos amigos."
+    },
+    {
+     "k": "pull",
+     "x": "El profesor no lo había olvidado."
+    },
+    {
+     "k": "p",
+     "x": "En la segunda mitad de su vida, Venus dio dos sorpresas. Se hizo católico practicante, y lo fue hasta el final con la misma constancia que ponía en todo. Y se sacó el carné y se compró un Seiscientos. Antonio pensaba que en aquel coche iba algo del avión que no llegó a pilotar. Cuando se casaron las hijas, partió lo que tenía en tres partes iguales. Le quedó tiempo para jugar a las bolas en el parque, y le gustaba mucho ganar."
+    },
+    {
+     "k": "p",
+     "x": "Murió en julio de 2011, con noventa y dos años. Fue el último de los ocho hermanos. Antonio, el hijo de la niña de once que lo había criado, cerró la carta con unos versos. «Una vejez duradera / toda la gente prefiere», dicen, y a las hijas les escribe que él lo hizo muy bien con ellas y que ellas se lo devolvieron."
     },
     {
      "k": "h",
@@ -5305,6 +5413,10 @@
     {
      "k": "pull",
      "x": "Dormían en los árboles, porque abajo no había más que barro."
+    },
+    {
+     "k": "p",
+     "x": "Con él se marchó Julián. Su sobrino Antonio dejó escrito que los dos hermanos se tuvieron que ir a África, a un batallón de trabajadores. En el archivo militar de Guadalajara hay un expediente a nombre de Julián Azabarte Galindo, en la misma serie que el de Paco, y dirá si estuvieron juntos."
     },
     {
      "k": "p",
@@ -5339,8 +5451,8 @@
      "x": "Cuando acabó la guerra, en la casa de la calle Fray Luis de León seguía el pequeño, el muchacho que a los catorce años había ido con su padre en el carro hasta el frente. En el papel se llamaba Juan de Mata; en la vida, Emiliano. Iba a ser el abuelo de quien, muchos años después, se puso a preguntar."
     }
    ],
-   "huella": "00d52e8424c0a2ed521f4eee9d233ed511f16fa2efad59fa941b866339474319",
-   "chars": 19480
+   "huella": "ec21910d64170ec4a6b1451c26320df00bc1b38c165049746f82f411ecc11b96",
+   "chars": 25409
   },
   {
    "clave": "lib:emiliano",
@@ -5502,6 +5614,22 @@
     },
     {
      "k": "h",
+     "x": "La vida de Venus, el mellizo"
+    },
+    {
+     "k": "p",
+     "x": "De Venus, el mellizo de Julián, se sabía que fue sargento en la defensa de Madrid y poco más. Ahora se conoce su vida entera. La dejó escrita a mano su sobrino Antonio, en siete hojas dirigidas a las hijas de Venus. Cuenta quién lo crio, por qué volvió andando desde Cuenca con quince años, cómo se marcharon los dos hermanos a la guerra y cómo perdió los dedos, que fue cargando un mortero."
+    },
+    {
+     "k": "p",
+     "x": "Cuenta también la amistad con el profesor del curso de sargentos, al que acompañó cada día hasta su casa para que nadie le hiciera daño, y que muchos años después preguntaba por él en Madrid con su retrato en la mano. Dice que Julián estuvo en África con Paco, en un batallón de trabajadores, y que Encarnación murió cuando se preparaba la boda de Venus y Luisa."
+    },
+    {
+     "k": "p",
+     "x": "Fue matarife, dio clases de leer, de escribir y de matemáticas a mucha gente y fundó con otros la cooperativa del vino, donde se ocupó mucho de las cuentas. Con casi noventa años estuvo entre los fundadores a los que dieron una placa de homenaje. La cooperativa tiene que ser la de San Isidro Labrador, que echó a andar en 1958 y cumplió cincuenta años en 2008."
+    },
+    {
+     "k": "h",
      "x": "El pueblo, en los mismos años"
     },
     {
@@ -5511,18 +5639,6 @@
     {
      "k": "p",
      "x": "Había además otra labor, y era de las mujeres. Hacia 1848 se contaron más de trescientos ochenta telares, más de uno por cada dos casas, en los que se tejían ligas, fajas y bolsillos. Antes de acabar el siglo, aquel oficio había desaparecido. Que las mujeres de la familia tejieran también no lo dice ningún papel."
-    },
-    {
-     "k": "h",
-     "x": "Las manos de Venus"
-    },
-    {
-     "k": "p",
-     "x": "De Venus, el mellizo de Julián, se sabía que fue sargento en la defensa de Madrid y poco más. Uno de sus nietos lo recuerda en lo que vino después. Volvió con dedos de menos, porque una granada le reventó en la mano antes de tiempo, y con las manos así lo arreglaba todo, sobre todo si era de madera."
-    },
-    {
-     "k": "p",
-     "x": "Fue matarife, dio clases de leer, de escribir y de matemáticas a mucha gente y fundó con otros la cooperativa del vino, donde se ocupó mucho de las cuentas. Con casi noventa años estuvo entre los fundadores a los que dieron una placa de homenaje. La cooperativa tiene que ser la de San Isidro Labrador, que echó a andar en 1958 y cumplió cincuenta años en 2008."
     },
     {
      "k": "h",
@@ -5789,8 +5905,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "14478e80e3d12a26ea2da2ad18e388b797acc883616ab7048f00b228ef667e5a",
-   "chars": 20534
+   "huella": "beda6be8441796a572dd136a2514a6e9572d0b6541104c935988a45fbcef8d3b",
+   "chars": 20997
   },
   {
    "clave": "lib:epilogo",
@@ -6142,7 +6258,7 @@
     },
     {
      "k": "p",
-     "x": "En los años de la República era, según recuerda su nieta Pilar, un hombre de peso en el pueblo y muy querido, de los que daban cobijo a quien lo necesitaba y ayudaban a parientes y amigos. Simpatizaba con el socialismo, aunque ningún papel le da un cargo y nunca se vio en ningún proceso. Cuando llegó la guerra, sus mellizos, Julián y Venus, se fueron voluntarios con diecisiete años sin decir nada en casa: por el pueblo pasó un camión recogiendo voluntarios, se subieron a él, y cuando sus padres se enteraron ya iban camino del frente. Paco, el mayor de los varones, no fue voluntario: a él lo llamaron a filas. Venus cargaba un carro de mulas con comida y se iba hasta el frente, a la Cuesta de la Reina, a llevársela a los mellizos y a ver cómo estaban. Eran unos cuatro días de camino, y con él iba Emiliano, el pequeño, de catorce años."
+     "x": "En los años de la República era, según recuerda su nieta Pilar, un hombre de peso en el pueblo y muy querido, de los que daban cobijo a quien lo necesitaba y ayudaban a parientes y amigos. Simpatizaba con el socialismo, aunque ningún papel le da un cargo y nunca se vio en ningún proceso. Cuando llegó la guerra, sus mellizos, Julián y Venus, se fueron voluntarios con diecisiete años y sin permiso: él había preguntado en el ayuntamiento cómo impedirlo, y una noche se marcharon. También lo encerraron a él unos días, por discutir con los que mandaban en el pueblo, hasta que el alcalde vino de Madrid y lo mandó soltar. Paco, el mayor de los varones, no fue voluntario: a él lo llamaron a filas. Venus cargaba un carro de mulas con comida y se iba hasta el frente, a la Cuesta de la Reina, a llevársela a los mellizos y a ver cómo estaban. Eran unos cuatro días de camino, y con él iba Emiliano, el pequeño, de catorce años."
     },
     {
      "k": "p",
@@ -6161,8 +6277,8 @@
      "x": "Murió el 25 de mayo de 1946, a las dos de la madrugada, en su casa de la calle de Fray Luis de León, de una obstrucción intestinal, viudo. Fue a declarar la muerte su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían: Vicenta, Francisca, Florencia, Francisco, Venus, Julián y Emiliano. Cuando se cerró el cementerio viejo él ya no estaba, y, según se recuerda en casa, fueron sus hijos quienes pagaron el traslado de los restos de sus padres al nuevo, y de los suyos, que descansaban con ellos, con aquella misma piedra a cuestas; los llevó en el carro de la casa su nieto Francisco Gallardo Azabarte. No todas las familias lo costearon, y los cuerpos por los que nadie pagó siguen bajo lo que hoy es el parque. Los de Francisco y Vicenta no: descansan bajo la piedra que talló su hijo, con los dos nombres que él mismo grabó."
     }
    ],
-   "huella": "60faf59d5569fe5a1cc3fabdae247d74044650a91c069a7d0a5e20eab7fa6517",
-   "chars": 8872
+   "huella": "8fb10a5276529b91c07c3d3b7758a81cbf86b41095aa1b7d275ac498716347de",
+   "chars": 8954
   },
   {
    "clave": "pj:P094",
@@ -6827,11 +6943,11 @@
     },
     {
      "k": "p",
-     "x": "Vicenta nació el 31 de marzo de 1907 en Las Pedroñeras, en la casa de la calle Fray Luis de León, la de Venus Azabarte Navarro y Encarnación Galindo Gallardo. Su hijo Ubaldo la cuenta la segunda de los ocho hermanos, detrás de Eugenia, y era casi quince años mayor que el pequeño, Emiliano. Su nombre era el de su abuela, Vicenta Navarro Fides, «la Habichuela», y el de su tía Vicenta, la hermana mayor de su padre. En esta familia las Vicentas se repiten en cada generación, y en esta historia cada una tiene su propia página."
+     "x": "Vicenta nació el 31 de marzo de 1907 en Las Pedroñeras, en la casa de la calle Fray Luis de León, la de Venus Azabarte Navarro y Encarnación Galindo Gallardo. Su hijo Ubaldo la cuenta la segunda de los ocho hermanos, detrás de Eugenia, y era casi quince años mayor que el pequeño, Emiliano. Con once años cuidó a su hermano Venus, uno de los mellizos, mientras la madre llevaba el horno. Su nombre era el de su abuela, Vicenta Navarro Fides, «la Habichuela», y el de su tía Vicenta, la hermana mayor de su padre. En esta familia las Vicentas se repiten en cada generación, y en esta historia cada una tiene su propia página."
     },
     {
      "k": "p",
-     "x": "Se casó con Antonio Gallardo Parra, hijo de Francisco Gallardo Buedo, y entró así en una casa con historia propia. De aquel suegro se contaba en la familia que había estado en la guerra de Cuba, la que terminó en 1898 con la pérdida de la isla, tocando la trompeta. «No tiraba tiros», recuerda su nieto Ubaldo, y volvió muy delgado. Antonio no fue músico, pero la música volvió a aquella casa con los hijos."
+     "x": "Se casó con Antonio Gallardo Parra, hijo de Francisco Gallardo Buedo, y entró así en una casa con historia propia. De aquel suegro se contaba en la familia que había estado en la guerra de Cuba, la que terminó en 1898 con la pérdida de la isla, tocando la trompeta. «No tiraba tiros», recuerda su nieto Ubaldo, y volvió muy delgado. Antonio tocó también en la banda del pueblo, y la música siguió en aquella casa con los hijos."
     },
     {
      "k": "p",
@@ -6846,8 +6962,8 @@
      "x": "Sin su rama, media historia se habría perdido. De la casa de Vicenta salieron la memoria de las hermanas de Venus, el recuerdo de los mellizos y la primera carta escrita a mano que ha recibido esta investigación, y todavía queda por leer lo que Antonio dejó escrito."
     }
    ],
-   "huella": "4ab91436064d2fceab86810ff587bc8e19354da843717cbb23fc26ceef2cb7a6",
-   "chars": 2558
+   "huella": "3f9256433d2949a6a503c074edd729908d27c87bd6f95261cbb4743a9a74bcbd",
+   "chars": 2675
   },
   {
    "clave": "pj:P138",
@@ -6860,7 +6976,7 @@
     },
     {
      "k": "lede",
-     "x": "El segundo Venus: hijo de Venus Azabarte Navarro y de Encarnación Galindo Gallardo, mellizo de Julián y hermano de Emiliano. Se fue voluntario con diecisiete años, defendió Madrid desde noviembre de 1936 y en 1938 era sargento."
+     "x": "El segundo Venus: hijo de Venus Azabarte Navarro y de Encarnación Galindo Gallardo, mellizo de Julián y hermano de Emiliano. Se fue voluntario con diecisiete años, fue sargento en la defensa de Madrid, perdió varios dedos cargando un mortero y volvió al campo. Su vida la escribió un sobrino en una carta a sus hijas."
     },
     {
      "k": "p",
@@ -6868,7 +6984,15 @@
     },
     {
      "k": "p",
-     "x": "Fue uno de los ocho hijos que se criaron en la casa de la calle Fray Luis de León, hermano de Eugenia, Vicenta, Florencia, Francisco, Francisca, Julián y Emiliano. Su sobrino Ubaldo Gallardo Azabarte contó en septiembre de 2026 que Venus y Julián eran mellizos, hermanos nacidos del mismo parto, y una ficha de la guerra ha dado después el día: el 30 de noviembre de 1918. El acta de defunción de Julián dice el 3 de noviembre: un cero de más o de menos que aclarará la inscripción de nacimiento. Julián murió joven, en 1958, con treinta y nueve años; Venus vivió hasta 2011, lo bastante para que lo recuerden los niños de la generación siguiente."
+     "x": "Fue uno de los ocho hijos que se criaron en la casa de la calle Fray Luis de León, hermano de Eugenia, Vicenta, Florencia, Francisco, Francisca, Julián y Emiliano. Su sobrino Ubaldo Gallardo Azabarte contó en septiembre de 2026 que Venus y Julián eran mellizos, hermanos nacidos del mismo parto, y una ficha de la guerra ha dado después el día: el 30 de noviembre de 1918. El acta de defunción de Julián dice el 3 de noviembre: un cero de más o de menos que aclarará la inscripción de nacimiento. Cuando nacieron había en la casa cuatro niñas y un solo chico, de tres años, y las dos hermanas mayores se ofrecieron a cuidar cada una de un niño. Eugenia tenía quince años; Vicenta, once, y se quedó con Venusete. Julián murió joven, en 1958, con treinta y nueve años; Venus vivió hasta 2011, lo bastante para que lo recuerden los niños de la generación siguiente."
+    },
+    {
+     "k": "p",
+     "x": "Casi todo lo que se cuenta aquí de su vida lo dejó escrito Antonio, el hijo de aquella niñera de once años, en siete hojas a mano para las hijas de Venus. Mucho se lo había oído a él. Escribe que los mellizos iban juntos a todas partes y que nunca se enfadaron ni se tuvieron envidia. Con siete u ocho años, Venus gastaba la ropa de su abuelo Francisco, que la familia guardaba porque entonces no se tiraba nada. El abuelo había sido pequeño, y se la arreglaban. Con nueve, los dos llevaban a beber al pilar las mulas de la suegra de Vicenta los días que la banda salía a tocar fuera, por una peseta para los dos. Julián se cayó un día de la mula y no volvió más, y desde entonces la peseta fue entera para Venus."
+    },
+    {
+     "k": "p",
+     "x": "En 1929 se estrenó el cine en el pueblo, y los mellizos no perdían un domingo. Una noche, con quince años, Venus llegó con su entrada en la mano y el portero no quiso dejarlo pasar. Lo cogió de la corbata, lo sacó a la calle y entraron sin pagar todos los que estaban fuera. A los pocos días lo registraron en el billar del casino y le encontraron un revólver. Pasó tres días en la cárcel de Belmonte y lo llevaron después a la de Cuenca. Su padre avisó al contratista de las carreteras para las que acarreaba piedra, que vivía allí y lo apreciaba, y a la mañana siguiente lo soltaron. Le dijeron que podía irse, y echó a correr hacia Olivares, convencido de que lo seguían, mientras el contratista lo buscaba con el coche. En La Parrilla se sorbió dos huevos crudos. Pasó por seis pueblos, y en el puente del Záncara lo encontraron unos vecinos con los pies destrozados y lo llevaron a casa en una borrica."
     },
     {
      "k": "p",
@@ -6876,7 +7000,23 @@
     },
     {
      "k": "p",
-     "x": "Cuando empezó la guerra tenía diecisiete años, y se fue voluntario al frente de Madrid con su mellizo, sin decir nada en casa: según cuenta su sobrina Pilar, los dos se subieron a un camión que pasó por el pueblo recogiendo voluntarios, y cuando sus padres se enteraron ya iban de camino. El 7 de noviembre de 1938, al cumplirse dos años de la defensa de la ciudad, «Escucha», el periódico de la 44 Brigada Mixta del ejército de la República, repasó batallón por batallón a los hombres que habían defendido Madrid en noviembre de 1936 y seguían en sus filas, y en el párrafo del 176 Batallón aparece «Venus Azabarte, hoy sargento». Su ficha del Centro Documental de la Memoria Histórica, hecha después de la guerra con papeles de la República que se incautaron, lo confirma con todas las señas: natural de Pedroñeras, hijo de Venus y Encarnación, sargento, afiliado a la UGT y al Partido Comunista. Su brigada había salido de una de las columnas que defendieron Madrid por la Casa de Campo, y pasó el resto de la guerra en el frente del norte de la ciudad, entre El Pardo y la sierra."
+     "x": "Cuando empezó la guerra tenía diecisiete años. Paco, el hermano mayor, avisó en casa de que los mellizos andaban con ganas de alistarse, y el padre preguntó en el ayuntamiento: sin su permiso no podían. Pocas noches después se fueron los dos, cada uno con sus amigos y sin saber nada del otro. Llegaron a Socuéllamos y cogieron el tren de Madrid. Así lo escribió Antonio; en otra casa de la familia se cuenta que pasó por el pueblo un camión recogiendo voluntarios y que se subieron a él. A los pocos días Venus se apuntó al curso de sargento."
+    },
+    {
+     "k": "p",
+     "x": "En aquel curso se hizo amigo del profesor. Al empezar la guerra habían matado al padre de aquel hombre por no ser republicano, algún alumno se había enterado, y él tenía miedo de volver. Venus le prometió que en la academia no lo molestaría nadie y que por la calle no iría solo. Lo recogió en su puerta todos los días y lo devolvió a ella hasta que acabó el curso. El profesor le pidió una fotografía. Quiso después ser piloto, y en la academia de Alcantarilla, en Murcia, no pudo entrar porque pedían el bachillerato. Un día que libraba se encontró en un billar de Madrid con el guardia que le había quitado el revólver. El hombre se quedó blanco y le dejó la mesa. Venus no le pidió cuentas."
+    },
+    {
+     "k": "p",
+     "x": "El 7 de noviembre de 1938, al cumplirse dos años de la defensa de la ciudad, «Escucha», el periódico de la 44 Brigada Mixta del ejército de la República, repasó batallón por batallón a los hombres que habían defendido Madrid en noviembre de 1936 y seguían en sus filas, y en el párrafo del 176 Batallón aparece «Venus Azabarte, hoy sargento». Su ficha del Centro Documental de la Memoria Histórica, hecha después de la guerra con papeles de la República que se incautaron, lo confirma con todas las señas: natural de Pedroñeras, hijo de Venus y Encarnación, sargento, afiliado a la UGT y al Partido Comunista. Su brigada había salido de una de las columnas que defendieron Madrid por la Casa de Campo, y pasó el resto de la guerra en el frente del norte de la ciudad, entre El Pardo y la sierra."
+    },
+    {
+     "k": "p",
+     "x": "También el padre tuvo lo suyo en aquellos meses. Discutió con los que mandaban entonces en el ayuntamiento, y lo encerraron en el calabozo. El alcalde, que estaba en Madrid de capitán en una brigada, vino al pueblo y mandó que lo soltaran. Aquella noche llegó del frente Venus, el hijo, dispuesto a sacarlo. Vio a su padre durmiendo en su cama, se volvió sin despertar a nadie, y nadie supo que había venido."
+    },
+    {
+     "k": "p",
+     "x": "De la guerra volvió con dedos de menos. En la familia se hablaba de una granada; lo que él le contó a su sobrino Antonio es que fue un descuido suyo, cargando un mortero. El gatillo estaba montado, y al soltar el proyectil las aspas se le llevaron los dedos. Pasó mucho tiempo en el hospital y salió con un certificado que lo daba por inútil total. No tendría más de veinte años."
     },
     {
      "k": "p",
@@ -6884,11 +7024,15 @@
     },
     {
      "k": "p",
-     "x": "Juan Ortiz Pacheco, nieto de su tía la Boni, se acuerda de verlo llegar, cuando él era niño, a la matanza del cerdo en casa de Juan Vicente Ortiz, su padre, junto con sus hermanos Emiliano y Francisco y con el primo Aurelio. Era uno de los días grandes del invierno en muchas casas del pueblo, cuando se mataba el cerdo y se juntaba la familia para preparar la carne y los embutidos de todo el año."
+     "x": "Con las primeras pagas de sargento se había comprado una máquina de escribir, una Olivetti de las buenas, y la tenía en la mesa de la cocina del horno. Acabada la guerra, el sargento de la Guardia Civil preguntó por ella. Los papeles estaban en regla, pero dijo que hacía falta en el cuartel, que la devolverían cuando les mandaran otra, y se la llevó. Venus se conformó, porque eran tiempos en que había males mayores."
     },
     {
      "k": "p",
-     "x": "De la guerra volvió con dedos de menos. Lo cuenta uno de sus nietos: una granada le reventó en la mano antes de tiempo, porque venía defectuosa o porque los tubos se calentaban y estallaban solos. Con las manos así fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
+     "x": "La boda con Luisa Araque llegó en los peores días de la casa. Cuando la estaban preparando murió Encarnación, la madre, que había vuelto a tener juntos a todos sus hijos después de muchos años. Se casaron, escribe Antonio, «en medio de un llanto sin consuelo». Empezaron con una mula pequeña, un carro y las ganas. Venus pasó años con unas molestias a las que los médicos no encontraban la causa, y las fue venciendo. Con la ayuda de sus hijas sacaron adelante la casa y juntaron unas cuantas fincas."
+    },
+    {
+     "k": "p",
+     "x": "Poco a poco los dedos que le quedaban fueron cogiendo fuerza. Fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y uno de sus nietos se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
     },
     {
      "k": "p",
@@ -6896,11 +7040,23 @@
     },
     {
      "k": "p",
-     "x": "De él se sabe ya el día en que nació, el mismo que el de Julián. Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Mientras tanto queda lo que recuerdan los primos: un hombre que llegaba a la matanza con sus hermanos y que llevó, como su padre, un nombre que en La Mancha no llevaba casi nadie."
+     "x": "Juan Ortiz Pacheco, nieto de su tía la Boni, se acuerda de verlo llegar, cuando él era niño, a la matanza del cerdo en casa de Juan Vicente Ortiz, su padre, junto con sus hermanos Emiliano y Francisco y con el primo Aurelio. Era uno de los días grandes del invierno en muchas casas del pueblo, cuando se mataba el cerdo y se juntaba la familia para preparar la carne y los embutidos de todo el año."
+    },
+    {
+     "k": "p",
+     "x": "Muchos años después de la guerra, un mozo del pueblo que trabajaba en un cine de Madrid llevaba cada día la recaudación al Monte de Piedad. El cajero supo de dónde era y le preguntó por un Venus Azabarte. Al día siguiente trajo un retrato pequeño, de los de carné, y el mozo lo reconoció. Aquel cajero era el profesor del curso de sargentos, que había guardado el retrato todos aquellos años. Volvieron a tratarse, y como buenos amigos."
+    },
+    {
+     "k": "p",
+     "x": "En la segunda mitad de su vida se hizo católico practicante, y lo fue con la misma constancia que ponía en todo. Se sacó el carné y se compró un Seiscientos; Antonio pensaba que en aquel coche iba algo del avión que no llegó a pilotar. Cuando se casaron las hijas, partió lo que tenía en tres partes iguales. Jugaba a las bolas en el parque, y le gustaba mucho ganar. Murió en julio de 2011, con noventa y dos años, el último de los ocho hermanos."
+    },
+    {
+     "k": "p",
+     "x": "Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Lo demás está en la carta. Antonio la cerró con unos versos, y a las hijas de Venus les dice en ella que él lo hizo muy bien con ellas y que ellas se lo devolvieron."
     }
    ],
-   "huella": "d20d250a25e1cbc01f9c8a429fb9b5452c5e2cf01ca458b86375ebcd43cb1c12",
-   "chars": 5146
+   "huella": "9e3d9b4b62c1bad06ee4afe89fff85a3a39f97c32c6fe6dea329fd876d4bc61e",
+   "chars": 10385
   },
   {
    "clave": "pj:P130",
@@ -7048,7 +7204,7 @@
     },
     {
      "k": "p",
-     "x": "Acabada la guerra, la posguerra se lo llevó lejos. En la casa de Emiliano se recuerda que estuvo en un campo de trabajos forzados, quizá en Ceuta, y un papel dice lo mismo por su cuenta: una base de datos reunida por historiadores recoge a un Francisco Azabarte Galindo, labrador, natural de Las Pedroñeras y nacido hacia 1915, en el Batallón Disciplinario de Soldados Trabajadores número 13. Eran unas unidades en las que se ponía a trabajar en carreteras y fortificaciones, sin juicio ni condena, a mozos que habían servido en el ejército de la República y a los que el nuevo régimen tenía por desafectos."
+     "x": "Acabada la guerra, la posguerra se lo llevó lejos. En la casa de Emiliano se recuerda que estuvo en un campo de trabajos forzados, quizá en Ceuta, y un papel dice lo mismo por su cuenta: una base de datos reunida por historiadores recoge a un Francisco Azabarte Galindo, labrador, natural de Las Pedroñeras y nacido hacia 1915, en el Batallón Disciplinario de Soldados Trabajadores número 13. Su sobrino Antonio escribió que se fue a África con su hermano Julián. Eran unas unidades en las que se ponía a trabajar en carreteras y fortificaciones, sin juicio ni condena, a mozos que habían servido en el ejército de la República y a los que el nuevo régimen tenía por desafectos."
     },
     {
      "k": "p",
@@ -7075,8 +7231,8 @@
      "x": "Su nombre y sus dos apellidos son los mismos que los de su abuelo, así que cada papel que los lleva hay que leerlo con cuidado para saber de cuál de los dos habla. El de esta página es Paco, el mayor de los varones de Venus, al que, según Juan Ortiz, se parece el nieto de su hermano pequeño."
     }
    ],
-   "huella": "d827a393b8cb5c57361c214fcf9565ef481a93cee95602a49582a154193a3264",
-   "chars": 4747
+   "huella": "28abe4fab3bf9f1b394c0ca9bbf1a7b3cf4cb0bb059085ab06f708b6e39d3c21",
+   "chars": 4818
   },
   {
    "clave": "pj:P136",
@@ -7134,7 +7290,7 @@
     },
     {
      "k": "p",
-     "x": "Aquella ficha, que guarda en Salamanca el Centro Documental de la Memoria Histórica y que se hizo después de la guerra con papeles de la República que se incautaron, dice que era campesino, que estaba afiliado a la UGT desde el 1 de agosto de 1935, con dieciséis años, y a las Juventudes Socialistas Unificadas, y que fue «voluntario en la cuarta Brigada Mixta». Aquella brigada se formó en Albacete en noviembre de 1936, combatió en la Ciudad Universitaria en los días de la defensa de Madrid y pasó 1937 y parte de 1938 en los frentes de la ciudad, a orillas del Manzanares. La familia lo recordaba así, voluntario con diecisiete años junto a su mellizo, y su sobrina Pilar recuerda que volvieron con veinte. Ella cuenta también cómo se fueron: por el pueblo pasó un camión recogiendo voluntarios, los dos se subieron a él sin decir nada en casa, y cuando sus padres se enteraron ya iban camino del frente."
+     "x": "Aquella ficha, que guarda en Salamanca el Centro Documental de la Memoria Histórica y que se hizo después de la guerra con papeles de la República que se incautaron, dice que era campesino, que estaba afiliado a la UGT desde el 1 de agosto de 1935, con dieciséis años, y a las Juventudes Socialistas Unificadas, y que fue «voluntario en la cuarta Brigada Mixta». Aquella brigada se formó en Albacete en noviembre de 1936, combatió en la Ciudad Universitaria en los días de la defensa de Madrid y pasó 1937 y parte de 1938 en los frentes de la ciudad, a orillas del Manzanares. La familia lo recordaba así, voluntario con diecisiete años junto a su mellizo, y su sobrina Pilar recuerda que volvieron con veinte. De cómo se fueron hay dos relatos. Pilar oyó que por el pueblo pasó un camión recogiendo voluntarios; su primo Antonio dejó escrito que salieron una noche, cada uno con sus amigos, y cogieron en Socuéllamos el tren de Madrid."
     },
     {
      "k": "p",
@@ -7142,7 +7298,7 @@
     },
     {
      "k": "p",
-     "x": "En el Archivo General Militar de Guadalajara hay además un expediente a su nombre, en una serie de la posguerra que reúne a soldados trabajadores, a los soldados que los custodiaban y a prisioneros, y que por eso no dice en qué condición estuvo. Si es suyo, Julián seguía vivo cuando se abrió, y eso ya no extraña: su acta de defunción, vista en el Registro Civil del pueblo en octubre de 2026, dice que murió el 2 de junio de 1958, casado, industrial de oficio, con treinta y nueve años. Murió joven, como recordaba la familia, pero mucho después de la guerra. Y queda su cara, que es mucho más de lo que ha quedado de casi todos los que aparecen en esta historia."
+     "x": "En el Archivo General Militar de Guadalajara hay además un expediente a su nombre, en una serie de la posguerra que reúne a soldados trabajadores, a los soldados que los custodiaban y a prisioneros, y que por eso no dice en qué condición estuvo. Lo que dice ese papel lo escribió también su sobrino Antonio: que Julián y Paco se tuvieron que ir a África, a un batallón de trabajadores. Su acta de defunción, vista en el Registro Civil del pueblo en octubre de 2026, dice que murió el 2 de junio de 1958, casado, industrial de oficio, con treinta y nueve años. Murió joven, como recordaba la familia, pero mucho después de la guerra. Y queda su cara, que es mucho más de lo que ha quedado de casi todos los que aparecen en esta historia."
     },
     {
      "k": "p",
@@ -7157,8 +7313,8 @@
      "x": "Su losa, con la fecha de 1958 y la despedida de su mujer y sus hijos, sigue en el cementerio del pueblo, y en la misma sepultura descansa su hijo Julián, que llevó su nombre y sus dos apellidos y murió el 28 de enero de 1974 con veinticuatro años, aún más joven que él. Una de sus hijas murió también joven, con treinta y tantos años."
     }
    ],
-   "huella": "33c0961b597b1f22e29d8efd9629f8cbc7d8f4f852b495408162a604dbecafc0",
-   "chars": 5209
+   "huella": "e06e3c8a2a88b3bbd8da7bfebe7d6f1f4885ff73a3ca4eba587ce38d5b7770fb",
+   "chars": 5308
   },
   {
    "clave": "pj:P098",
