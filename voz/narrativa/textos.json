@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 618541,
+ "total_caracteres": 622221,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5019,11 +5019,11 @@
     },
     {
      "k": "p",
-     "x": "Lo dejó escrito Antonio, el hijo de Vicenta que investigó la familia antes que nadie, en una carta a las hijas de Venus, el mellizo. Buena parte de lo que cuenta en ella se la había oído a él. En la casa había cuatro niñas y un solo chico, de tres años, y llegaron dos de una vez. Las dos hermanas mayores se ofrecieron enseguida a cuidar cada una de un niño. Eugenia tenía quince años. Vicenta tenía once, y se quedó con Venusete. La madre llevaba el horno y no les quitaba ojo."
+     "x": "Lo dejó escrito Antonio Gallardo Azabarte, el hijo de Vicenta que investigó la familia antes que nadie, en una carta dedicada a su tío Venus, el mellizo, y a su familia. Buena parte de lo que cuenta en ella se la había oído a él. En la casa había cuatro niñas y un solo chico, de tres años, y llegaron dos de una vez. Las dos hermanas mayores se ofrecieron enseguida a cuidar cada una de un niño. Eugenia tenía quince años. Vicenta tenía once, y se quedó con Venusete. La madre llevaba el horno y no les quitaba ojo. De Venus se dijo después que de chico había sido malo. Su niñera no estuvo nunca de acuerdo."
     },
     {
      "k": "p",
-     "x": "Con siete u ocho años, Venus gastaba la ropa de su abuelo Francisco. La tenían guardada, porque entonces no se tiraba nada, y como el abuelo había sido pequeño, se la arreglaban y le venía bien. Él la llevaba sin ningún apuro, y los demás chicos tampoco le decían nada. Los dos hermanos iban juntos a todas partes, y Antonio asegura que nunca se enfadaron ni se tuvieron envidia."
+     "x": "Con siete u ocho años, Venus gastaba la ropa de su abuelo Francisco. La tenían guardada, porque entonces no se tiraba nada, y como el abuelo había sido pequeño, se la arreglaban y le venía bien. Él la llevaba sin ningún apuro, y los demás chicos tampoco le decían nada. Los dos hermanos iban juntos a todas partes, y Antonio asegura que nunca se enfadaron ni se tuvieron envidia. Venus era el más fuerte y Julián, más flojillo, y los dos crecieron bien arropados por sus hermanas."
     },
     {
      "k": "p",
@@ -5035,7 +5035,7 @@
     },
     {
      "k": "p",
-     "x": "En 1929 estrenaron el cine en Las Pedroñeras. Los mellizos tenían entonces diez u once años y no perdían un domingo. Quien no juntaba para la entrada buscaba la manera de colarse."
+     "x": "En 1929 estrenaron el cine en Las Pedroñeras, y fue un bombazo. Los mellizos tenían entonces diez u once años y no perdían un domingo. Quien no juntaba para la entrada buscaba la manera de colarse."
     },
     {
      "k": "p",
@@ -5099,7 +5099,7 @@
     },
     {
      "k": "p",
-     "x": "Para la carretera de Las Mesas, cuando dejó de ser un camino de tierra, Venus y su cuñado, con toda probabilidad Juan López, el de los Higuerillas, acarrearon toda la piedra que se echó en ella. Para aquel trabajo se hizo él mismo un volquete: medio carro, con la mula enganchada, que se descargaba solo al quitarle una aguja de delante. Le tocó a su hija Vicenta, y en su casa lo guardan todavía. Otro de sus nietos escribió que hacia 1930 trabajaba con un volquete en el que cabía un metro cúbico y dos mulas grandes, y que los mellizos, con once o doce años, iban con él."
+     "x": "Para la carretera de Las Mesas, cuando dejó de ser un camino de tierra, Venus y su cuñado, con toda probabilidad Juan López, el de los Higuerillas, acarrearon toda la piedra que se echó en ella. Para aquel trabajo se hizo él mismo un volquete: medio carro, con la mula enganchada, que se descargaba solo al quitarle una aguja de delante. Le tocó a su hija Vicenta, y en su casa lo guardan todavía. Otro de sus nietos escribió que hacia 1930 trabajaba con un volquete en el que cabía un metro cúbico y dos mulas grandes, y que los mellizos, con once o doce años, iban con él. Entre los tres echaban más metros que los del oficio, porque bajaban a cargar donde los demás no podían."
     },
     {
      "k": "h",
@@ -5119,7 +5119,7 @@
     },
     {
      "k": "p",
-     "x": "En la casa se preparaba una boda. Venus, el mellizo, se iba a casar con Luisa Araque, y ya habían celebrado el otorgo, la noche en que las dos familias dan su palabra. Su nieto Antonio no había visto nunca arreglada a la abuela. Aquella noche la vio, y muy contenta, porque tenía otra vez en casa a todos los hijos, que habían pasado tantos años fuera. No llegó a la boda. Los novios se casaron, escribe él, «en medio de un llanto sin consuelo»."
+     "x": "En la casa se preparaba una boda. Venus, el mellizo, se iba a casar con Luisa Araque, y ya habían celebrado el otorgo, la noche en que las dos familias dan su palabra. Su nieto Antonio no había visto nunca arreglada a la abuela. Aquella noche la vio, y muy contenta, porque tenía otra vez en casa a todos los hijos, que habían pasado tantos años fuera. Era la mayor de siete hermanos, había tenido horno toda la vida y la quería mucha gente. No llegó a la boda. Los novios se casaron, escribe él, «en medio de un llanto sin consuelo»."
     },
     {
      "k": "p",
@@ -5154,8 +5154,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "462a43d2591bffcbac2492f39ffca7f8583f1c3411ec0d53f125490a20fdcec8",
-   "chars": 27306
+   "huella": "4a062967d9dcad8c91bbbd17e1ca31fa4613e01d9affc5a4dbe3861d44b3db2c",
+   "chars": 27749
   },
   {
    "clave": "lib:guerra",
@@ -5200,7 +5200,7 @@
     },
     {
      "k": "p",
-     "x": "Los mellizos, Julián y Venus, habían nacido en noviembre de 1918, el día 30 según una ficha de Julián y el 3 según su acta de defunción, y cuando empezó la guerra tenían diecisiete años. Los mellizos se fueron voluntarios, y se fueron sin permiso. En eso coinciden los dos recuerdos que han llegado. Una nieta de Venus oyó contar que por el pueblo pasó un camión recogiendo voluntarios y que los dos se subieron a él. Antonio, en la carta a las hijas del mellizo, lo dejó escrito con más detalle."
+     "x": "Los mellizos, Julián y Venus, habían nacido en noviembre de 1918, el día 30 según una ficha de Julián y el 3 según su acta de defunción, y cuando empezó la guerra tenían diecisiete años. Los mellizos se fueron voluntarios, y se fueron sin permiso. En eso coinciden los dos recuerdos que han llegado. Una nieta de Venus oyó contar que por el pueblo pasó un camión recogiendo voluntarios y que los dos se subieron a él. Antonio, en la carta dedicada a su tío, lo dejó escrito con más detalle."
     },
     {
      "k": "p",
@@ -5364,7 +5364,7 @@
     },
     {
      "k": "p",
-     "x": "Volvió al campo, y poco a poco los dedos que le quedaban fueron cogiendo fuerza. Fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Y enseñó a mucha gente: daba clases de leer, de escribir y de matemáticas."
+     "x": "Volvió al campo, y poco a poco los dedos que le quedaban fueron cogiendo fuerza. Hubo quien lo llamó «manco», pero fueron pocos, y en la familia nadie se dio por ofendido, porque en los pueblos cualquier falta sirve para señalar a uno. Todos lo conocían por Venus, y la mano no contaba mucho. Fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y su nieto se acuerda de verlo en la faena. Y enseñó a mucha gente: daba clases de leer, de escribir y de matemáticas."
     },
     {
      "k": "p",
@@ -5376,7 +5376,7 @@
     },
     {
      "k": "p",
-     "x": "Venus se casó con Luisa Araque y empezó con muy poco: una mula pequeña, un carro y las ganas. Trabajo no le faltó ningún día. Pasó años con unas molestias a las que los médicos no encontraban la causa, y las fue venciendo. Entre los dos, y con la ayuda de sus hijas, sacaron adelante la casa y juntaron unas cuantas fincas."
+     "x": "Venus se casó con Luisa Araque y empezó con muy poco: una mula pequeña, un carro y las ganas. Trabajo no le faltó ningún día. Pasó años con unas molestias a las que los médicos no encontraban la causa, y las fue venciendo. En aquellos años perdió además a Julián, su mellizo, que no había cumplido los cuarenta. Entre los dos, y con la ayuda de sus hijas, sacaron adelante la casa y juntaron unas cuantas fincas."
     },
     {
      "k": "p",
@@ -5392,7 +5392,11 @@
     },
     {
      "k": "p",
-     "x": "Murió en julio de 2011, con noventa y dos años. Fue el último de los ocho hermanos. Antonio, el hijo de la niña de once que lo había criado, cerró la carta con unos versos. «Una vejez duradera / toda la gente prefiere», dicen, y a las hijas les escribe que él lo hizo muy bien con ellas y que ellas se lo devolvieron."
+     "x": "El último disgusto llegó cuando mejor iban las cosas. Sin que nadie lo esperara murió uno de sus yernos, y una de las hijas se quedó viuda en la mitad de la vida, con los hijos. Para los abuelos, escribe Antonio, tuvo que ser «el mayor descalabro de sus vidas»."
+    },
+    {
+     "k": "p",
+     "x": "Murió en julio de 2011, con noventa y dos años. Fue el último de los ocho hermanos. Antonio, el hijo de la niña de once que lo había criado, cerró la carta con unos versos. «Una vejez duradera / toda la gente prefiere», dicen, y a las hijas les escribe que él lo hizo muy bien con ellas y que ellas se lo devolvieron. Los últimos versos lo recuerdan amortajado, con la cara en paz y un crucifijo descansando en el pecho."
     },
     {
      "k": "h",
@@ -5451,8 +5455,8 @@
      "x": "Cuando acabó la guerra, en la casa de la calle Fray Luis de León seguía el pequeño, el muchacho que a los catorce años había ido con su padre en el carro hasta el frente. En el papel se llamaba Juan de Mata; en la vida, Emiliano. Iba a ser el abuelo de quien, muchos años después, se puso a preguntar."
     }
    ],
-   "huella": "ec21910d64170ec4a6b1451c26320df00bc1b38c165049746f82f411ecc11b96",
-   "chars": 25409
+   "huella": "753faea10de12127b589e420dafde597eef3c28b2a2db268ff99f595b9f6cc57",
+   "chars": 26068
   },
   {
    "clave": "lib:emiliano",
@@ -5618,7 +5622,7 @@
     },
     {
      "k": "p",
-     "x": "De Venus, el mellizo de Julián, se sabía que fue sargento en la defensa de Madrid y poco más. Ahora se conoce su vida entera. La dejó escrita a mano su sobrino Antonio, en siete hojas dirigidas a las hijas de Venus. Cuenta quién lo crio, por qué volvió andando desde Cuenca con quince años, cómo se marcharon los dos hermanos a la guerra y cómo perdió los dedos, que fue cargando un mortero."
+     "x": "De Venus, el mellizo de Julián, se sabía que fue sargento en la defensa de Madrid y poco más. Ahora se conoce su vida entera. La dejó escrita a mano su sobrino Antonio Gallardo Azabarte, en una carta de siete hojas dedicada a su tío y a su familia. Cuenta quién lo crio, por qué volvió andando desde Cuenca con quince años, cómo se marcharon los dos hermanos a la guerra y cómo perdió los dedos, que fue cargando un mortero."
     },
     {
      "k": "p",
@@ -5905,8 +5909,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "beda6be8441796a572dd136a2514a6e9572d0b6541104c935988a45fbcef8d3b",
-   "chars": 20997
+   "huella": "4ed6e3e83e4caea675cf977efb23fbc13dbe7d3a444720a0e9cdfc45b0f4a8c8",
+   "chars": 21030
   },
   {
    "clave": "lib:epilogo",
@@ -6266,7 +6270,7 @@
     },
     {
      "k": "p",
-     "x": "Se le recuerda muy trabajador y de mucha fuerza, y en su rama no se cree que lo que llegó a tener le viniera del oro de su tío Juan «el Polaco». Compró a la condesa, como se la nombra en el pueblo, una casa con horno, donde pasó sus últimos años, ya viudo, con su hijo Julián, todavía soltero. Compró también la casa que llamaban «la fragua» y una era para hacer una casa a cada hijo, y partió la suya en dos, para Emiliano y para el nieto mayor, el hijo de Eugenia, al que crió. Con su cuñado acarreó la piedra de la carretera de Las Mesas, en un volquete que él mismo se hizo y que conserva la familia. Así lo recuerda su nieto Francisco Gallardo Azabarte."
+     "x": "Se le recuerda muy trabajador y de mucha fuerza, y en su rama no se cree que lo que llegó a tener le viniera del oro de su tío Juan «el Polaco». Compró a la condesa, como se la nombra en el pueblo, una casa con horno, donde pasó sus últimos años, ya viudo, con su hijo Julián, todavía soltero. Compró también la casa que llamaban «la fragua» y una era para hacer una casa a cada hijo, y partió la suya en dos, para Emiliano y para el nieto mayor, el hijo de Eugenia, al que crió. Con su cuñado acarreó la piedra de la carretera de Las Mesas, en un volquete que él mismo se hizo y que conserva la familia. Así lo recuerda su nieto Francisco Gallardo Azabarte. Su nieto Antonio escribió que el volquete lo encargó, que compró para él dos mulas grandes y que los mellizos, con once o doce años, iban con su padre a cargar. El contratista lo apreciaba porque era «muy hombre y culto»."
     },
     {
      "k": "p",
@@ -6277,8 +6281,8 @@
      "x": "Murió el 25 de mayo de 1946, a las dos de la madrugada, en su casa de la calle de Fray Luis de León, de una obstrucción intestinal, viudo. Fue a declarar la muerte su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían: Vicenta, Francisca, Florencia, Francisco, Venus, Julián y Emiliano. Cuando se cerró el cementerio viejo él ya no estaba, y, según se recuerda en casa, fueron sus hijos quienes pagaron el traslado de los restos de sus padres al nuevo, y de los suyos, que descansaban con ellos, con aquella misma piedra a cuestas; los llevó en el carro de la casa su nieto Francisco Gallardo Azabarte. No todas las familias lo costearon, y los cuerpos por los que nadie pagó siguen bajo lo que hoy es el parque. Los de Francisco y Vicenta no: descansan bajo la piedra que talló su hijo, con los dos nombres que él mismo grabó."
     }
    ],
-   "huella": "8fb10a5276529b91c07c3d3b7758a81cbf86b41095aa1b7d275ac498716347de",
-   "chars": 8954
+   "huella": "f0fa03dfd4482e76c915dde9eb0d5b19c9c0867c2c8cfec206f9daf124abc39f",
+   "chars": 9176
   },
   {
    "clave": "pj:P094",
@@ -6943,11 +6947,11 @@
     },
     {
      "k": "p",
-     "x": "Vicenta nació el 31 de marzo de 1907 en Las Pedroñeras, en la casa de la calle Fray Luis de León, la de Venus Azabarte Navarro y Encarnación Galindo Gallardo. Su hijo Ubaldo la cuenta la segunda de los ocho hermanos, detrás de Eugenia, y era casi quince años mayor que el pequeño, Emiliano. Con once años cuidó a su hermano Venus, uno de los mellizos, mientras la madre llevaba el horno. Su nombre era el de su abuela, Vicenta Navarro Fides, «la Habichuela», y el de su tía Vicenta, la hermana mayor de su padre. En esta familia las Vicentas se repiten en cada generación, y en esta historia cada una tiene su propia página."
+     "x": "Vicenta nació el 31 de marzo de 1907 en Las Pedroñeras, en la casa de la calle Fray Luis de León, la de Venus Azabarte Navarro y Encarnación Galindo Gallardo. Su hijo Ubaldo la cuenta la segunda de los ocho hermanos, detrás de Eugenia, y era casi quince años mayor que el pequeño, Emiliano. Con once años cuidó a su hermano Venus, uno de los mellizos, mientras la madre llevaba el horno. De mayor no consentía que nadie dijera que aquel niño había sido malo. Su nombre era el de su abuela, Vicenta Navarro Fides, «la Habichuela», y el de su tía Vicenta, la hermana mayor de su padre. En esta familia las Vicentas se repiten en cada generación, y en esta historia cada una tiene su propia página."
     },
     {
      "k": "p",
-     "x": "Se casó con Antonio Gallardo Parra, hijo de Francisco Gallardo Buedo, y entró así en una casa con historia propia. De aquel suegro se contaba en la familia que había estado en la guerra de Cuba, la que terminó en 1898 con la pérdida de la isla, tocando la trompeta. «No tiraba tiros», recuerda su nieto Ubaldo, y volvió muy delgado. Antonio tocó también en la banda del pueblo, y la música siguió en aquella casa con los hijos."
+     "x": "Hacia 1928, cuando los mellizos tenían nueve años, se casó con Antonio Gallardo Parra, hijo de Francisco Gallardo Buedo, y entró así en una casa con historia propia. De aquel suegro se contaba en la familia que había estado en la guerra de Cuba, la que terminó en 1898 con la pérdida de la isla, tocando la trompeta. «No tiraba tiros», recuerda su nieto Ubaldo, y volvió muy delgado. Antonio tocó también en la banda del pueblo, y la música siguió en aquella casa con los hijos."
     },
     {
      "k": "p",
@@ -6962,8 +6966,8 @@
      "x": "Sin su rama, media historia se habría perdido. De la casa de Vicenta salieron la memoria de las hermanas de Venus, el recuerdo de los mellizos y la primera carta escrita a mano que ha recibido esta investigación, y todavía queda por leer lo que Antonio dejó escrito."
     }
    ],
-   "huella": "3f9256433d2949a6a503c074edd729908d27c87bd6f95261cbb4743a9a74bcbd",
-   "chars": 2675
+   "huella": "4459a021ba90b302ddfd651a55d7e91b4fe4a1db7e5aa90a7799f5bf4bcc267d",
+   "chars": 2797
   },
   {
    "clave": "pj:P138",
@@ -6988,7 +6992,7 @@
     },
     {
      "k": "p",
-     "x": "Casi todo lo que se cuenta aquí de su vida lo dejó escrito Antonio, el hijo de aquella niñera de once años, en siete hojas a mano para las hijas de Venus. Mucho se lo había oído a él. Escribe que los mellizos iban juntos a todas partes y que nunca se enfadaron ni se tuvieron envidia. Con siete u ocho años, Venus gastaba la ropa de su abuelo Francisco, que la familia guardaba porque entonces no se tiraba nada. El abuelo había sido pequeño, y se la arreglaban. Con nueve, los dos llevaban a beber al pilar las mulas de la suegra de Vicenta los días que la banda salía a tocar fuera, por una peseta para los dos. Julián se cayó un día de la mula y no volvió más, y desde entonces la peseta fue entera para Venus."
+     "x": "Casi todo lo que se cuenta aquí de su vida lo dejó escrito Antonio Gallardo Azabarte, el hijo de aquella niñera de once años, en una carta de siete hojas, a mano, dedicada a su tío y a su familia. Mucho se lo había oído a él. Escribe que los mellizos iban juntos a todas partes y que nunca se enfadaron ni se tuvieron envidia. Venus era el más fuerte y Julián, más flojillo, y los dos crecieron bien arropados por sus hermanas. Con siete u ocho años, Venus gastaba la ropa de su abuelo Francisco, que la familia guardaba porque entonces no se tiraba nada. El abuelo había sido pequeño, y se la arreglaban. Con nueve, los dos llevaban a beber al pilar las mulas de la suegra de Vicenta los días que la banda salía a tocar fuera, por una peseta para los dos. Julián se cayó un día de la mula y no volvió más, y desde entonces la peseta fue entera para Venus."
     },
     {
      "k": "p",
@@ -7028,11 +7032,11 @@
     },
     {
      "k": "p",
-     "x": "La boda con Luisa Araque llegó en los peores días de la casa. Cuando la estaban preparando murió Encarnación, la madre, que había vuelto a tener juntos a todos sus hijos después de muchos años. Se casaron, escribe Antonio, «en medio de un llanto sin consuelo». Empezaron con una mula pequeña, un carro y las ganas. Venus pasó años con unas molestias a las que los médicos no encontraban la causa, y las fue venciendo. Con la ayuda de sus hijas sacaron adelante la casa y juntaron unas cuantas fincas."
+     "x": "La boda con Luisa Araque llegó en los peores días de la casa. Cuando la estaban preparando murió Encarnación, la madre, que había vuelto a tener juntos a todos sus hijos después de muchos años. Se casaron, escribe Antonio, «en medio de un llanto sin consuelo». Empezaron con una mula pequeña, un carro y las ganas. Venus pasó años con unas molestias a las que los médicos no encontraban la causa, y las fue venciendo. En aquellos años perdió además a Julián, su mellizo, que no había cumplido los cuarenta. Con la ayuda de sus hijas sacaron adelante la casa y juntaron unas cuantas fincas."
     },
     {
      "k": "p",
-     "x": "Poco a poco los dedos que le quedaban fueron cogiendo fuerza. Fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y uno de sus nietos se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
+     "x": "Poco a poco los dedos que le quedaban fueron cogiendo fuerza. Hubo quien lo llamó «manco», pero fueron pocos, y en la familia nadie se dio por ofendido, porque en los pueblos cualquier falta sirve para señalar a uno. Todos lo conocían por Venus, y la mano no contaba mucho. Fue de los que lo arreglan todo, y lo que mejor se le daba era la madera. Era también matarife, el que mata los animales y los despieza, y uno de sus nietos se acuerda de verlo en la faena. Daba además clases de leer, de escribir y de matemáticas a mucha gente del pueblo."
     },
     {
      "k": "p",
@@ -7048,15 +7052,19 @@
     },
     {
      "k": "p",
-     "x": "En la segunda mitad de su vida se hizo católico practicante, y lo fue con la misma constancia que ponía en todo. Se sacó el carné y se compró un Seiscientos; Antonio pensaba que en aquel coche iba algo del avión que no llegó a pilotar. Cuando se casaron las hijas, partió lo que tenía en tres partes iguales. Jugaba a las bolas en el parque, y le gustaba mucho ganar. Murió en julio de 2011, con noventa y dos años, el último de los ocho hermanos."
+     "x": "En la segunda mitad de su vida se hizo católico practicante, y lo fue con la misma constancia que ponía en todo. Se sacó el carné y se compró un Seiscientos; Antonio pensaba que en aquel coche iba algo del avión que no llegó a pilotar. Cuando se casaron las hijas, partió lo que tenía en tres partes iguales. Jugaba a las bolas en el parque, y le gustaba mucho ganar."
     },
     {
      "k": "p",
-     "x": "Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Lo demás está en la carta. Antonio la cerró con unos versos, y a las hijas de Venus les dice en ella que él lo hizo muy bien con ellas y que ellas se lo devolvieron."
+     "x": "El último disgusto llegó cuando mejor iban las cosas. Sin que nadie lo esperara murió uno de sus yernos, y una de las hijas se quedó viuda en la mitad de la vida, con los hijos. Para los abuelos, escribe Antonio, tuvo que ser «el mayor descalabro de sus vidas». Murió en julio de 2011, con noventa y dos años, el último de los ocho hermanos."
+    },
+    {
+     "k": "p",
+     "x": "Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Lo demás está en la carta. Antonio la cerró con unos versos, y a las hijas de Venus les dice en ella que él lo hizo muy bien con ellas y que ellas se lo devolvieron. Los últimos versos lo recuerdan amortajado, con la cara en paz y un crucifijo descansando en el pecho."
     }
    ],
-   "huella": "9e3d9b4b62c1bad06ee4afe89fff85a3a39f97c32c6fe6dea329fd876d4bc61e",
-   "chars": 10385
+   "huella": "ee18d3e0fbd101cb89c3b375b0fb88a49d7aeefb5c47679cefa2524526e892a5",
+   "chars": 11193
   },
   {
    "clave": "pj:P130",
@@ -7081,11 +7089,11 @@
     },
     {
      "k": "p",
-     "x": "Los crió en la casa de la calle Fray Luis de León. En aquella casa vivió también, muertos los abuelos, Camila, la sobrina huérfana de su marido. Las dos familias volvieron a juntarse una generación después, cuando el hijo de Eugenia se casó con Encarna, la hija de Camila."
+     "x": "Los crió en la casa de la calle Fray Luis de León, y llevaba además el horno. Cuando nacieron los mellizos, en 1918, no podía con todo, y los dejó al cuidado de las dos hijas mayores: a Julián, con Eugenia, que tenía quince años, y a Venus, con Vicenta, que tenía once. En aquella casa vivió también, muertos los abuelos, Camila, la sobrina huérfana de su marido. Las dos familias volvieron a juntarse una generación después, cuando el hijo de Eugenia se casó con Encarna, la hija de Camila."
     },
     {
      "k": "p",
-     "x": "En la familia se la recuerda muy guapa y alta. Murió de un accidente en su propia casa: bajando a la bodega resbaló en un escalón y se golpeó la cabeza. Venus y su hijo Julián la encontraron sin sentido y la subieron a su cama, y el médico del pueblo, don Augusto, no pudo hacer nada por ella; para ahorrar a la familia una autopsia, certificó que le había fallado el corazón. Según se recuerda en casa, murió un año antes que su marido; el árbol de la familia lo pone en 1943. Su acta lo dirá."
+     "x": "En la familia se la recuerda muy guapa y alta. Murió de un accidente en su propia casa: bajando a la bodega resbaló en un escalón y se golpeó la cabeza. Venus y su hijo Julián la encontraron sin sentido y la subieron a su cama, y el médico del pueblo, don Augusto, no pudo hacer nada por ella; para ahorrar a la familia una autopsia, certificó que le había fallado el corazón. Fue en vísperas de la boda de su hijo Venus, escribió su nieto Antonio, y cuando acababa de tener otra vez a todos los hijos en casa. Según se recuerda en casa, murió un año antes que su marido; el árbol de la familia lo pone en 1943. Su acta lo dirá."
     },
     {
      "k": "p",
@@ -7096,8 +7104,8 @@
      "x": "Por ella, la mitad del apellido de la casa de Venus es el de los guardas de La Muela. Y por ella la familia quedó emparentada con mucha gente del pueblo: la casa de los Guardejas se extendió tanto que su nieto Ubaldo saluda a muchos por la calle con un «eh, pariente», y más de uno le pregunta por qué le llama así."
     }
    ],
-   "huella": "2b960c3d70b32addc415c7d34a4b95bfaf9a9efeb37aa6894d9cb91734e68161",
-   "chars": 3144
+   "huella": "331b573f1a078d3a0a3c1b81441638685826173c9038495e6e9ba8741d7ed5d3",
+   "chars": 3497
   },
   {
    "clave": "pj:P120",
@@ -7196,7 +7204,7 @@
     },
     {
      "k": "p",
-     "x": "Era mayor que su hermano Julián, y cuando Julián se casó, el mismo día que su primo hermano Juan Vicente Ortiz Azabarte, el hijo de la Boni, Paco tenía ya hijos."
+     "x": "Era tres años mayor que los mellizos, y en el verano de 1936 fue él quien se dio cuenta de que andaban en juntas por las noches y avisó a su padre de que cualquier día se marchaban. Cuando Julián se casó, el mismo día que su primo hermano Juan Vicente Ortiz Azabarte, el hijo de la Boni, Paco tenía ya hijos."
     },
     {
      "k": "p",
@@ -7231,8 +7239,8 @@
      "x": "Su nombre y sus dos apellidos son los mismos que los de su abuelo, así que cada papel que los lleva hay que leerlo con cuidado para saber de cuál de los dos habla. El de esta página es Paco, el mayor de los varones de Venus, al que, según Juan Ortiz, se parece el nieto de su hermano pequeño."
     }
    ],
-   "huella": "28abe4fab3bf9f1b394c0ca9bbf1a7b3cf4cb0bb059085ab06f708b6e39d3c21",
-   "chars": 4818
+   "huella": "be0ff2be9372ca23ab92df7062259abe968f85ed8b5132faa48f1ebcb0f0c9d8",
+   "chars": 4965
   },
   {
    "clave": "pj:P136",
@@ -7282,11 +7290,19 @@
     },
     {
      "k": "p",
+     "x": "Los mellizos llegaron cuando la madre llevaba el horno y había en casa cuatro niñas y un niño de tres años, así que se repartió el trabajo: Eugenia, la mayor, que tenía quince, se encargó de Julián, y Vicenta, de once, de Venus. Lo escribió su sobrino Antonio Gallardo Azabarte. Los dos hermanos iban juntos a todas partes, y asegura que nunca se enfadaron ni se tuvieron envidia. Cuando la banda salía a tocar a otro pueblo, llevaban a beber las mulas de la suegra de Vicenta, hasta que Julián se cayó de una y no quiso volver. Hacia 1930 acarrearon piedra con su padre para las carreteras, y los domingos no se perdían el cine."
+    },
+    {
+     "k": "p",
      "x": "De él se guardan cuatro fotografías. La primera que se conoció es una cartulina pequeña, de estudio, con un muchacho de unos veinte años de pie, la cara larga y enjuta, el pelo oscuro peinado hacia atrás, un pañuelo claro anudado al cuello sobre la camisa oscura y la chaqueta echada por encima, con una mano en el bolsillo. Mira de frente, muy serio. En aquellos años retratarse en un estudio era cosa de pocas veces en la vida, y se iba con la mejor ropa que se tenía."
     },
     {
      "k": "p",
      "x": "La cartulina no lleva nada escrito: quién es lo dice la familia, que la ha conservado. Se calcula que es de los años treinta, y encaja con lo que se recuerda de él, que no llegó a hacerse mayor. La aportó su sobrina Pilar en septiembre de 2026."
+    },
+    {
+     "k": "p",
+     "x": "La noche en que se marcharon a la guerra fue la misma para los dos, pero cada uno iba con sus amigos y ninguno sabía dónde paraba el otro. Llegaron a Socuéllamos y allí cogieron el tren de Madrid. Desde entonces cada mellizo hizo su guerra en una brigada distinta."
     },
     {
      "k": "p",
@@ -7313,8 +7329,8 @@
      "x": "Su losa, con la fecha de 1958 y la despedida de su mujer y sus hijos, sigue en el cementerio del pueblo, y en la misma sepultura descansa su hijo Julián, que llevó su nombre y sus dos apellidos y murió el 28 de enero de 1974 con veinticuatro años, aún más joven que él. Una de sus hijas murió también joven, con treinta y tantos años."
     }
    ],
-   "huella": "e06e3c8a2a88b3bbd8da7bfebe7d6f1f4885ff73a3ca4eba587ce38d5b7770fb",
-   "chars": 5308
+   "huella": "a2f9875fbe1ebbc28bfaa82bbf78d963c1e441c59c6fe24da6c13183c9b9a11d",
+   "chars": 6201
   },
   {
    "clave": "pj:P098",
