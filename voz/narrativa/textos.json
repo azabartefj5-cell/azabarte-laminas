@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 622221,
+ "total_caracteres": 622736,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5252,7 +5252,7 @@
     },
     {
      "k": "p",
-     "x": "Con el curso acabado quiso ser piloto. Se presentó al ingreso de la academia de aviación de Alcantarilla, en Murcia, y no pudo entrar porque pedían el título de bachiller. Volvió a su brigada, de sargento. Un día que libraba entró en una sala de billar de Madrid y se encontró frente a frente con el guardia que le había quitado el revólver en el pueblo. El hombre se quedó blanco. No acertó más que a decir su nombre, y se marchó dejándole la mesa. Venus no le pidió cuentas."
+     "x": "Con el curso acabado quiso ser piloto. Se presentó al ingreso de la academia de aviación de Alcantarilla, en Murcia, y no pudo entrar. En la familia se ha contado que fue porque no tenía el título de bachiller. Las convocatorias de pilotos que publicó la Gaceta en abril y en septiembre de 1937 no lo nombran, pero ponían un examen escrito que no era poca cosa: aritmética, geometría, un dictado, una redacción y la geografía de Europa y de España. Volvió a su brigada, de sargento. Un día que libraba entró en una sala de billar de Madrid y se encontró frente a frente con el guardia que le había quitado el revólver en el pueblo. El hombre se quedó blanco. No acertó más que a decir su nombre, y se marchó dejándole la mesa. Venus no le pidió cuentas."
     },
     {
      "k": "h",
@@ -5455,8 +5455,8 @@
      "x": "Cuando acabó la guerra, en la casa de la calle Fray Luis de León seguía el pequeño, el muchacho que a los catorce años había ido con su padre en el carro hasta el frente. En el papel se llamaba Juan de Mata; en la vida, Emiliano. Iba a ser el abuelo de quien, muchos años después, se puso a preguntar."
     }
    ],
-   "huella": "753faea10de12127b589e420dafde597eef3c28b2a2db268ff99f595b9f6cc57",
-   "chars": 26068
+   "huella": "691d56179381f785b72ce95bab64654976f1b221b23a54efc0d3e40b98df986e",
+   "chars": 26345
   },
   {
    "clave": "lib:emiliano",
@@ -7008,7 +7008,7 @@
     },
     {
      "k": "p",
-     "x": "En aquel curso se hizo amigo del profesor. Al empezar la guerra habían matado al padre de aquel hombre por no ser republicano, algún alumno se había enterado, y él tenía miedo de volver. Venus le prometió que en la academia no lo molestaría nadie y que por la calle no iría solo. Lo recogió en su puerta todos los días y lo devolvió a ella hasta que acabó el curso. El profesor le pidió una fotografía. Quiso después ser piloto, y en la academia de Alcantarilla, en Murcia, no pudo entrar porque pedían el bachillerato. Un día que libraba se encontró en un billar de Madrid con el guardia que le había quitado el revólver. El hombre se quedó blanco y le dejó la mesa. Venus no le pidió cuentas."
+     "x": "En aquel curso se hizo amigo del profesor. Al empezar la guerra habían matado al padre de aquel hombre por no ser republicano, algún alumno se había enterado, y él tenía miedo de volver. Venus le prometió que en la academia no lo molestaría nadie y que por la calle no iría solo. Lo recogió en su puerta todos los días y lo devolvió a ella hasta que acabó el curso. El profesor le pidió una fotografía. Quiso después ser piloto y se presentó al ingreso de la academia de Alcantarilla, en Murcia, pero no pudo entrar. En la familia se ha contado que le faltaba el bachillerato. Las convocatorias de pilotos que publicó la Gaceta en abril y en septiembre de 1937 no nombran ese título: pedían un examen escrito de aritmética, geometría, gramática y geografía. Un día que libraba se encontró en un billar de Madrid con el guardia que le había quitado el revólver. El hombre se quedó blanco y le dejó la mesa. Venus no le pidió cuentas."
     },
     {
      "k": "p",
@@ -7063,8 +7063,8 @@
      "x": "Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Lo demás está en la carta. Antonio la cerró con unos versos, y a las hijas de Venus les dice en ella que él lo hizo muy bien con ellas y que ellas se lo devolvieron. Los últimos versos lo recuerdan amortajado, con la cara en paz y un crucifijo descansando en el pecho."
     }
    ],
-   "huella": "ee18d3e0fbd101cb89c3b375b0fb88a49d7aeefb5c47679cefa2524526e892a5",
-   "chars": 11193
+   "huella": "68102d6ebfe434bb741c76585d82d647f36b578aba3914674bf65f9b72e4426a",
+   "chars": 11431
   },
   {
    "clave": "pj:P130",
