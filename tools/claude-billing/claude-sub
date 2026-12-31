@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Lanza Claude Code facturando contra la SUSCRIPCION (Pro/Max).
+# Usa un directorio de configuracion propio para no pisar las credenciales
+# de la sesion de API.
+set -euo pipefail
+
+# Si hay una API key en el entorno, Claude Code la usaria: la quitamos.
+unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN
+
+export CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR_SUB:-$HOME/.claude-sub}"
+mkdir -p "$CLAUDE_CONFIG_DIR"
+
+echo "[claude-sub] modo SUSCRIPCION  ·  config: $CLAUDE_CONFIG_DIR" >&2
+echo "[claude-sub] si pide login, elige la cuenta de claude.ai" >&2
+exec claude "$@"
