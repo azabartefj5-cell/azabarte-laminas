@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 629622,
+ "total_caracteres": 636321,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -1998,6 +1998,26 @@
      "x": "La hoja de Francisco aclara además el acta de nacimiento de Venus. En ella se había leído que el padre vivía en la «plazuela de Santena»; dice Santana, la plazuela de Santa Ana, donde tres años después tenía su casa."
     },
     {
+     "k": "p",
+     "x": "Santa Ana era una ermita de Las Pedroñeras que ya no existe. Estaba a la espalda de la iglesia, y de ella quedan el nombre de una calle y el de una costanilla. Es muy probable que la plazuela fuera el ensanche en que la costanilla se junta con la calle de García Izquierdo. La calle de la Arena es la que hoy se llama Montejano y corre justo detrás: la madre y el hijo vivían a la vuelta."
+    },
+    {
+     "k": "h",
+     "x": "Las compras de Francisco"
+    },
+    {
+     "k": "p",
+     "x": "La contribución obligaba a apuntar cada año lo que los vecinos compraban y vendían. Los cuadernos de Las Pedroñeras de 1880 a 1900 están en el mismo archivo de Cuenca, y Francisco aparece en tres."
+    },
+    {
+     "k": "p",
+     "x": "En el de 1882 cambia de casa. Había vendido con escritura la de Santa Ana a María de la Cruz Galindo y a su marido, Francisco López Olivares, y tenía por suya la número 7 de la calle de Belmonte, comprada a Juan Antonio Cano. A las dos les ponen la misma renta, veinte pesetas al año."
+    },
+    {
+     "k": "p",
+     "x": "En los de 1890 y 1894 compra tierra. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. Los papeles de la contribución no dicen lo que pagó ni lo que cobró."
+    },
+    {
      "k": "h",
      "x": "Cinco hojas de la parroquia"
     },
@@ -2074,8 +2094,8 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "3677fde5db53d4c7470c8f07735ee782f5094a7b40a0793df36d36cc8bbc5517",
-   "chars": 11064
+   "huella": "83eae47dfc2fcd996a66c49cf007a57e5f31d1f9028341d25a6079562c6498f0",
+   "chars": 12465
   },
   {
    "clave": "cap:barchin",
@@ -4259,7 +4279,23 @@
     },
     {
      "k": "p",
-     "x": "Se casó con Vicenta Navarro Fides, la muchacha de la casa de los Navarro, casi de su misma edad. No se sabe todavía en qué año fue la boda: ninguno de los papeles que se han leído hasta hoy lo dice, aunque la mayor de las hijas nació hacia 1873. Lo que sí se sabe es dónde vivieron. Los dos habían nacido en Las Pedroñeras, y los dos murieron allí. En febrero de 1879 tenían casa propia en Santa Ana, de un solo piso y unos veintidós metros de suelo, y una viña pequeña en el paraje de Canteras. El acta de nacimiento de su hijo Venus, de 1876, pone ya a la familia en la plazuela de Santa Ana, de modo que es muy probable que naciera en aquella casa. En 1880 vivían en la calle de Belmonte, la misma donde pocos años después vivía Felipe, el hermano de Francisco. Es la que arranca de la plaza de la iglesia, y en 1900 el Ayuntamiento le dio el nombre de Fray Luis de León: la familia no cambió de calle, la calle cambió de nombre. En ella murió Vicenta en 1914, y en ella o en su misma manzana vivieron después casi todos los parientes que recuerda la familia."
+     "x": "Se casó con Vicenta Navarro Fides, la muchacha de la casa de los Navarro, casi de su misma edad. No se sabe todavía en qué año fue la boda: ninguno de los papeles que se han leído hasta hoy lo dice, aunque la mayor de las hijas nació hacia 1873. Lo que sí se sabe es dónde vivieron. Los dos habían nacido en Las Pedroñeras, y los dos murieron allí. En febrero de 1879 tenían casa propia en Santa Ana, de un solo piso y unos veintidós metros de suelo, y una viña pequeña en el paraje de Canteras. El acta de nacimiento de su hijo Venus, de 1876, pone ya a la familia en la plazuela de Santa Ana, de modo que es muy probable que naciera en aquella casa."
+    },
+    {
+     "k": "p",
+     "x": "Santa Ana era una ermita que ya no existe. Estaba a la espalda de la iglesia, en mitad de la cuesta que sube desde la calle de la Arena. En 1798 la daban por buena de fábrica, pero muy deteriorada, y pedían que se reparase para evitar su ruina. En el siglo siguiente desapareció. Quedaron el nombre, que llevan todavía una calle y una costanilla, y un ensanche donde la cuesta se abre, que es muy probable que fuera la plazuela. A la vuelta, en la calle de la Arena, la que hoy se llama Montejano, tenía su casa María Galindo, la madre de Francisco."
+    },
+    {
+     "k": "p",
+     "x": "En 1880 Francisco y Vicenta vivían ya en la calle de Belmonte, la misma donde pocos años después vivía Felipe, el hermano de Francisco. Es la que arranca de la plaza de la iglesia, y en 1900 el Ayuntamiento le dio el nombre de Fray Luis de León: la familia no cambió de calle, la calle cambió de nombre. En ella murió Vicenta en 1914, y en ella o en su misma manzana vivieron después casi todos los parientes que recuerda la familia."
+    },
+    {
+     "k": "p",
+     "x": "La casa la compraron. En 1882 Francisco había vendido con escritura la casa de Santa Ana a María de la Cruz Galindo y a su marido, Francisco López Olivares, y tenía por suya la número 7 de la calle de Belmonte, comprada a Juan Antonio Cano. Los papeles de la contribución no dicen lo que pagó ni lo que cobró. Para la contribución valían lo mismo, veinte pesetas de renta al año cada una."
+    },
+    {
+     "k": "p",
+     "x": "Por entonces una casa del pueblo no valía mucho dinero, pero sí muchos días de trabajo. En 1848 una casita con cuadra y cueva, junto al camino real, se vendió en trescientos ochenta reales, que son noventa y cinco pesetas. En la calle de la Arena se vendieron dos, una en 1852, en cien pesetas, y otra en 1855, en ciento cincuenta y cinco. Una de la calle Mayor se valoró en 1857 en doscientas noventa y una. Un jornal del campo andaba en la provincia de Cuenca por una peseta y diez céntimos en 1870 y por una con treinta en 1887. Las ochenta pesetas en que se tasó en 1879 la casa de Santa Ana eran, pues, sesenta o setenta jornales."
     },
     {
      "k": "p",
@@ -4379,7 +4415,15 @@
     },
     {
      "k": "p",
-     "x": "Al final de su vida, Francisco tenía un par de mulas, unas tierras y una casilla, que en La Mancha es una casa pequeña de labor en mitad del campo, y aquella casilla acabó repartida entre los hijos. Para un hombre que había pasado la vida trabajando la tierra de otros, un par de mulas y unas tierras propias eran un cambio de suerte, y así lo recuerda la familia. Los papeles del juzgado lo cuentan a su manera: en diciembre de 1911, el acta de defunción de su hija mayor lo llama propietario, y ocho meses después la suya lo vuelve a llamar jornalero."
+     "x": "Al final de su vida, Francisco tenía un par de mulas, unas tierras y una casilla, que en La Mancha es una casa pequeña de labor en mitad del campo, y aquella casilla acabó repartida entre los hijos. Para un hombre que había pasado la vida trabajando la tierra de otros, un par de mulas y unas tierras propias eran un cambio de suerte, y así lo recuerda la familia."
+    },
+    {
+     "k": "p",
+     "x": "De las tierras, los papeles dan ya la cuenta. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. En la hoja de aquel año, justo encima de la suya, está la de don Juan Álvarez Mendizábal, uno de los hacendados del pueblo, con más de cinco mil quinientas."
+    },
+    {
+     "k": "p",
+     "x": "El juzgado lo contó a su manera: en diciembre de 1911, el acta de defunción de su hija mayor lo llama propietario, y ocho meses después la suya lo vuelve a llamar jornalero."
     },
     {
      "k": "p",
@@ -4390,8 +4434,8 @@
      "x": "Aquella suerte, según la familia, tenía otro nombre. Era el de un hermano de Vicenta que, años después de marcharse, se presentó una noche a caballo ante la ventana de sus padres. En Las Pedroñeras lo llamaban «el Polaco»."
     }
    ],
-   "huella": "82d372a874c985e93ee23e9df43e138aad1dd938e9a20a1908f99c09b23f51ff",
-   "chars": 10462
+   "huella": "7255da552d66bb415676419f6f615ea23db481f9f4d1a80f062aa18a0d55794b",
+   "chars": 12646
   },
   {
    "clave": "lib:polaco",
@@ -5646,6 +5690,26 @@
     },
     {
      "k": "h",
+     "x": "La casa de la calle de Belmonte y las tierras de Francisco"
+    },
+    {
+     "k": "p",
+     "x": "La casa de Santa Ana no se perdió: se vendió. En 1882 Francisco había vendido con escritura la casa de Santa Ana a María de la Cruz Galindo y a su marido, Francisco López Olivares, y tenía por suya la número 7 de la calle de Belmonte, comprada a Juan Antonio Cano. Es la primera vez que un papel dice cómo llegó la familia a aquella calle, que hoy es la de Fray Luis de León."
+    },
+    {
+     "k": "p",
+     "x": "También se sabe ya de dónde salieron las tierras que se recuerdan al final de su vida. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media."
+    },
+    {
+     "k": "p",
+     "x": "Los papeles de la contribución no dicen lo que pagó ni lo que cobró. Dicen lo que aquello le rentaba, según la contribución. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894."
+    },
+    {
+     "k": "p",
+     "x": "Para hacerse una idea de los precios quedan las ventas de otros vecinos. En 1848 una casita con cuadra y cueva, junto al camino real, se vendió en trescientos ochenta reales, que son noventa y cinco pesetas. En la calle de la Arena se vendieron dos, una en 1852, en cien pesetas, y otra en 1855, en ciento cincuenta y cinco. Una de la calle Mayor se valoró en 1857 en doscientas noventa y una. Un jornal del campo andaba en la provincia de Cuenca por una peseta y diez céntimos en 1870 y por una con treinta en 1887. En Madrid, en 1880, un kilo de pan costaba entre cuarenta y cuarenta y siete céntimos."
+    },
+    {
+     "k": "h",
      "x": "La casa de Santa Ana"
     },
     {
@@ -5655,6 +5719,10 @@
     {
      "k": "p",
      "x": "La hoja de Francisco resuelve una duda. En el acta de nacimiento de Venus, de 1876, se había leído que la familia vivía en la «plazuela de Santena». Dice Santana: la plazuela de Santa Ana. Es muy probable, por tanto, que Venus naciera en aquella casa de un solo piso."
+    },
+    {
+     "k": "p",
+     "x": "También se sabe ya dónde estaba Santa Ana. Era una ermita del pueblo, desaparecida en el siglo diecinueve, de la que quedan el nombre de una calle y el de una costanilla. En 1787 se contaba entre las de Las Pedroñeras, y en 1798 la daban por buena de fábrica, pero muy deteriorada. Se levantaba a la espalda de la iglesia, donde la costanilla se junta con la calle de García Izquierdo y se abre un ensanche, que es muy probable que fuera la plazuela. La calle de la Arena, la de María Galindo, es la que hoy se llama Montejano y corre justo detrás: la madre y el hijo vivían a la vuelta."
     },
     {
      "k": "p",
@@ -5973,8 +6041,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "9b21234a1efb1af2564e8ceb3de87ac81672f29b59339050ffbdc2818a10001a",
-   "chars": 23344
+   "huella": "6bed4d8bbf65b885a2f7ef47b8996b67f5abb1f560224c05ea6e2658035affd4",
+   "chars": 25581
   },
   {
    "clave": "lib:epilogo",
@@ -6180,7 +6248,11 @@
     },
     {
      "k": "p",
-     "x": "De la casa en que vivían hay papel. En febrero de 1879 los vecinos tuvieron que declarar sus casas para el reparto de la contribución, y Francisco declaró la suya: en Santa Ana, de un solo piso y treinta y dos varas cuadradas, que son unos veintidós metros de suelo, con un valor de ochenta pesetas. Lindaba con las casas de Eusebio Palacios, Francisco Ballesteros y León Moyano. Tres años antes, al inscribir a Venus, había dicho que vivía en la plazuela de Santa Ana, y es muy probable que el niño naciera allí. De tierras, aquella lista le pone una sola finca: una viña de dos celemines, algo más de mil metros cuadrados, en el paraje de Canteras."
+     "x": "De la casa en que vivían hay papel. En febrero de 1879 los vecinos tuvieron que declarar sus casas para el reparto de la contribución, y Francisco declaró la suya: en Santa Ana, de un solo piso y treinta y dos varas cuadradas, que son unos veintidós metros de suelo, con un valor de ochenta pesetas. Lindaba con las casas de Eusebio Palacios, Francisco Ballesteros y León Moyano. Tres años antes, al inscribir a Venus, había dicho que vivía en la plazuela de Santa Ana, y es muy probable que el niño naciera allí. La plazuela tomaba el nombre de una ermita, ya desaparecida, que estaba a la espalda de la iglesia, donde siguen la calle y la costanilla de Santa Ana. De tierras, aquella lista le pone una sola finca: una viña de dos celemines, algo más de mil metros cuadrados, en el paraje de Canteras."
+    },
+    {
+     "k": "p",
+     "x": "Aquella casa la vendió. En 1882 Francisco había vendido con escritura la casa de Santa Ana a María de la Cruz Galindo y a su marido, Francisco López Olivares, y tenía por suya la número 7 de la calle de Belmonte, comprada a Juan Antonio Cano. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894."
     },
     {
      "k": "p",
@@ -6215,8 +6287,8 @@
      "x": "Allí siguen los dos, bajo la piedra que su hijo Venus labró con roca de la cueva de las canteras. La inscripción lo nombra «Francisco Azabarte Galindo», con el segundo apellido que las actas solo dejaban adivinar, repite el día de su muerte y sus setenta y tres años, y es de las más viejas que se conservan en el recinto. Se puede ir a verla. Y de aquel jornalero menudo que no se echaba atrás arrancan las ramas que hoy se reparten por el pueblo: los de Venus, los de la Boni, los de la Podruana, los Cabreros y los que salieron de su hija mayor."
     }
    ],
-   "huella": "a153df4bbd274c29f5ad1ad0edd391f5e7e499772d39414949f6a295e8ca9e20",
-   "chars": 7124
+   "huella": "7fbb6f44f494088e9be5dcbfe8d81ce49e511bf672ab59c1f5fd1339775abeed",
+   "chars": 7922
   },
   {
    "clave": "pj:P086",
@@ -7637,7 +7709,7 @@
     },
     {
      "k": "p",
-     "x": "La casa de la calle de la Arena era suya. En febrero de 1879, viuda y con más de sesenta años, la declaró a su nombre para el reparto de la contribución: un solo piso y quince varas cuadradas, unos diez metros de suelo, que valían cincuenta pesetas. Lindaba por un lado con Justo Navarro y por la espalda con Juan Carrasco. Tampoco entonces firmó ella: lo hizo otro vecino, a su ruego."
+     "x": "La casa de la calle de la Arena, que hoy se llama Montejano, era suya, y quedaba a la vuelta de la de su hijo Francisco. En febrero de 1879, viuda y con más de sesenta años, la declaró a su nombre para el reparto de la contribución: un solo piso y quince varas cuadradas, unos diez metros de suelo, que valían cincuenta pesetas. Lindaba por un lado con Justo Navarro y por la espalda con Juan Carrasco. Tampoco entonces firmó ella: lo hizo otro vecino, a su ruego."
     },
     {
      "k": "p",
@@ -7656,8 +7728,8 @@
      "x": "No se sabe exactamente cuándo nació ni cuándo murió, ni cómo se llamaban sus padres; su segundo apellido, Fides, es el mismo de la madre de su nuera Vicenta, y quizá eran parientes. Pero su apellido sigue a la vista de todos: es el Galindo que su nieto Venus dejó escrito en la lápida que labró para sus padres, junto al nombre de Francisco Azabarte Galindo."
     }
    ],
-   "huella": "3c79b7efe8bc5a4885a57ba71ea20ea34edea240c8706774496f5c75c1f85b50",
-   "chars": 3172
+   "huella": "b7688106bfb725bc281951dddde76145972a506a2b01e7a65da1276da20bcb66",
+   "chars": 3251
   },
   {
    "clave": "pj:P092",
