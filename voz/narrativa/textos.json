@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 622736,
+ "total_caracteres": 624093,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -5027,6 +5027,10 @@
     },
     {
      "k": "p",
+     "x": "Otro recuerdo de cuando eran chicos lo cuentan los descendientes de Venus, el mellizo. Llegaron al pueblo unos titiriteros y sacaron a Julián de entre el público para reírse de él. Venus lo tomó como una afrenta. Le dijo a su hermano que se bajara, cogió una piedra y de una sola tirada les dio a dos. Los mellizos echaron a correr, con los titiriteros detrás, y no pillaron a ninguno."
+    },
+    {
+     "k": "p",
      "x": "Tenían nueve cuando se casó Vicenta. Su marido tocaba en la banda, y los días que la música salía a otros pueblos eran los mellizos quienes llevaban a beber al pilar las mulas de la suegra, que se llamaba Felisa. Les daba una peseta para los dos. Un día Julián se cayó de la mula y no volvió más. Venus siguió yendo, él solo con las dos, y la peseta fue toda para él."
     },
     {
@@ -5154,8 +5158,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "4a062967d9dcad8c91bbbd17e1ca31fa4613e01d9affc5a4dbe3861d44b3db2c",
-   "chars": 27749
+   "huella": "c92780a0c88636e7f33156ced8f106dafa26999a5010b8b6dd19afb756020713",
+   "chars": 28134
   },
   {
    "clave": "lib:guerra",
@@ -5618,6 +5622,14 @@
     },
     {
      "k": "h",
+     "x": "Los titiriteros"
+    },
+    {
+     "k": "p",
+     "x": "De la niñez de los mellizos se conocía lo que escribió su sobrino Antonio. Ahora hay un recuerdo más, que viene de los nietos de Venus. Unos titiriteros sacaron a Julián de entre el público para reírse de él, y su hermano salió a defenderlo con una piedra, que dio a dos. Corrieron más que los titiriteros."
+    },
+    {
+     "k": "h",
      "x": "La vida de Venus, el mellizo"
     },
     {
@@ -5909,8 +5921,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "4ed6e3e83e4caea675cf977efb23fbc13dbe7d3a444720a0e9cdfc45b0f4a8c8",
-   "chars": 21030
+   "huella": "dc6364058b8a41d0068ffc33dc4fd4418ac14544f8f29849cf90d88f1ff82d13",
+   "chars": 21351
   },
   {
    "clave": "lib:epilogo",
@@ -6996,6 +7008,10 @@
     },
     {
      "k": "p",
+     "x": "También de chicos es una historia que cuentan sus nietos, en cuya casa a los mellizos los llaman melgos, una palabra antigua que quiere decir lo mismo. Llegaron al pueblo unos titiriteros y sacaron a Julián de entre el público para reírse de él. Venus lo tomó como una afrenta. Le dijo a su hermano que se bajara, cogió una piedra y de una sola tirada les dio a dos. Los mellizos echaron a correr, con los titiriteros detrás, y no pillaron a ninguno."
+    },
+    {
+     "k": "p",
      "x": "En 1929 se estrenó el cine en el pueblo, y los mellizos no perdían un domingo. Una noche, con quince años, Venus llegó con su entrada en la mano y el portero no quiso dejarlo pasar. Lo cogió de la corbata, lo sacó a la calle y entraron sin pagar todos los que estaban fuera. A los pocos días lo registraron en el billar del casino y le encontraron un revólver. Pasó tres días en la cárcel de Belmonte y lo llevaron después a la de Cuenca. Su padre avisó al contratista de las carreteras para las que acarreaba piedra, que vivía allí y lo apreciaba, y a la mañana siguiente lo soltaron. Le dijeron que podía irse, y echó a correr hacia Olivares, convencido de que lo seguían, mientras el contratista lo buscaba con el coche. En La Parrilla se sorbió dos huevos crudos. Pasó por seis pueblos, y en el puente del Záncara lo encontraron unos vecinos con los pies destrozados y lo llevaron a casa en una borrica."
     },
     {
@@ -7063,8 +7079,8 @@
      "x": "Los papeles de su brigada, que guarda el Archivo General Militar de Ávila, y las fichas del tribunal, en Salamanca, pueden decir lo que falta. Lo demás está en la carta. Antonio la cerró con unos versos, y a las hijas de Venus les dice en ella que él lo hizo muy bien con ellas y que ellas se lo devolvieron. Los últimos versos lo recuerdan amortajado, con la cara en paz y un crucifijo descansando en el pecho."
     }
    ],
-   "huella": "68102d6ebfe434bb741c76585d82d647f36b578aba3914674bf65f9b72e4426a",
-   "chars": 11431
+   "huella": "b3b9e52d358929d7fe0023fd3ee5409474bb3035089024f87348ca2ff9fb1703",
+   "chars": 11881
   },
   {
    "clave": "pj:P130",
@@ -7290,7 +7306,7 @@
     },
     {
      "k": "p",
-     "x": "Los mellizos llegaron cuando la madre llevaba el horno y había en casa cuatro niñas y un niño de tres años, así que se repartió el trabajo: Eugenia, la mayor, que tenía quince, se encargó de Julián, y Vicenta, de once, de Venus. Lo escribió su sobrino Antonio Gallardo Azabarte. Los dos hermanos iban juntos a todas partes, y asegura que nunca se enfadaron ni se tuvieron envidia. Cuando la banda salía a tocar a otro pueblo, llevaban a beber las mulas de la suegra de Vicenta, hasta que Julián se cayó de una y no quiso volver. Hacia 1930 acarrearon piedra con su padre para las carreteras, y los domingos no se perdían el cine."
+     "x": "Los mellizos llegaron cuando la madre llevaba el horno y había en casa cuatro niñas y un niño de tres años, así que se repartió el trabajo: Eugenia, la mayor, que tenía quince, se encargó de Julián, y Vicenta, de once, de Venus. Lo escribió su sobrino Antonio Gallardo Azabarte. Los dos hermanos iban juntos a todas partes, y asegura que nunca se enfadaron ni se tuvieron envidia. Cuando la banda salía a tocar a otro pueblo, llevaban a beber las mulas de la suegra de Vicenta, hasta que Julián se cayó de una y no quiso volver. Una vez que unos titiriteros sacaron a Julián de entre el público para reírse de él, Venus le dijo que se bajara y les tiró una piedra que dio a dos. Los hermanos echaron a correr y no los alcanzaron. Hacia 1930 acarrearon piedra con su padre para las carreteras, y los domingos no se perdían el cine."
     },
     {
      "k": "p",
@@ -7329,8 +7345,8 @@
      "x": "Su losa, con la fecha de 1958 y la despedida de su mujer y sus hijos, sigue en el cementerio del pueblo, y en la misma sepultura descansa su hijo Julián, que llevó su nombre y sus dos apellidos y murió el 28 de enero de 1974 con veinticuatro años, aún más joven que él. Una de sus hijas murió también joven, con treinta y tantos años."
     }
    ],
-   "huella": "a2f9875fbe1ebbc28bfaa82bbf78d963c1e441c59c6fe24da6c13183c9b9a11d",
-   "chars": 6201
+   "huella": "58a3a35f2dc570d8704a3e945610917c603e4f472e4d327e8531861c41a8ca4f",
+   "chars": 6402
   },
   {
    "clave": "pj:P098",
