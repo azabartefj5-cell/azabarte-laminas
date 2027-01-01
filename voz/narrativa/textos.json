@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 624093,
+ "total_caracteres": 629622,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -1983,6 +1983,22 @@
     },
     {
      "k": "h",
+     "x": "Las casas y las tierras de 1879"
+    },
+    {
+     "k": "p",
+     "x": "El amillaramiento era la lista que cada ayuntamiento hacía de las casas y las tierras de sus vecinos para repartir la contribución. El de Las Pedroñeras de 1878 y 1879 se guarda en el Archivo Histórico Provincial de Cuenca, y con las listas van las hojas que declaró cada propietario. Dos de esas hojas son de la familia."
+    },
+    {
+     "k": "p",
+     "x": "La del 21 de febrero de 1879 es de Francisco Azabarte Galindo. Declara la casa en que vive, en Santa Ana: un piso, treinta y dos varas cuadradas, ochenta pesetas de valor. La otra, de aquellos mismos días, es de su madre, María Galindo Fides, y declara una casa en la calle de la Arena, de un piso y quince varas cuadradas, que valía cincuenta pesetas. Por los dos firmó otro vecino. En la lista de las tierras Francisco figura solo con una viña pequeña, en el paraje de Canteras."
+    },
+    {
+     "k": "p",
+     "x": "La hoja de Francisco aclara además el acta de nacimiento de Venus. En ella se había leído que el padre vivía en la «plazuela de Santena»; dice Santana, la plazuela de Santa Ana, donde tres años después tenía su casa."
+    },
+    {
+     "k": "h",
      "x": "Cinco hojas de la parroquia"
     },
     {
@@ -2058,8 +2074,8 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "fa460416291810ac6452323966b661469ad0c3f6cc828c01c14a0eb08287823b",
-   "chars": 10016
+   "huella": "3677fde5db53d4c7470c8f07735ee782f5094a7b40a0793df36d36cc8bbc5517",
+   "chars": 11064
   },
   {
    "clave": "cap:barchin",
@@ -2607,11 +2623,15 @@
     },
     {
      "k": "p",
-     "x": "Veintidós años después, en las quintas de 1890, figura en Benifairó un mozo llamado Silverio Magraner Zabarte, hijo de José y de María, nacido hacia 1870. El mismo pueblo, los mismos padres y un nacimiento dos años después de la boda: con toda probabilidad era hijo de María. Y su segundo apellido ya no lleva la A."
+     "x": "Veintidós años después, en las quintas de 1890, figura en Benifairó un mozo llamado Silverio Magraner Zabarte, hijo de José y de María. Por la edad a la que entonces se entraba en quintas, había nacido hacia 1871. El mismo pueblo, los mismos padres y un nacimiento dos o tres años después de la boda: con toda probabilidad era hijo de María. Y su segundo apellido ya no lleva la A."
     },
     {
      "k": "p",
-     "x": "No hizo falta ningún viaje de siglos para perderla. Bastó otra pluma, en otro pueblo, que oyó el apellido de una madre venida de fuera y lo escribió como le sonaba. Si la familia de María siguió en la Valldigna, sus descendientes llevarán hoy el apellido Magraner, y puede que no sepan que una de sus tatarabuelas nació en Las Pedroñeras."
+     "x": "No hizo falta ningún viaje de siglos para perderla. Bastó otra pluma, en otro pueblo, que oyó el apellido de una madre venida de fuera y lo escribió como le sonaba."
+    },
+    {
+     "k": "p",
+     "x": "Silverio se quedó en la Valldigna. El 9 de enero de 1921, en la lista de mozos de Benifairó, el segundo nombre es el de Antonio Magraner Serra, de veintiún años, hijo de Silverio y de Dolores, que vivía en la calle de la Acequia. Todo apunta a que era nieto de María, y en su nombre no quedaba ya nada del apellido de su abuela. Si la familia sigue hoy por allí, llevará el apellido Magraner, y puede que no sepa que una de sus antepasadas nació en Las Pedroñeras."
     },
     {
      "k": "h",
@@ -2674,8 +2694,8 @@
      "x": "Por esos caminos hay hoy personas que llevan el apellido Azabarte y que nunca han vivido en Las Pedroñeras. Sus historias también caben en estas páginas, y el capítulo de las preguntas abiertas explica cómo pueden llegar hasta aquí."
     }
    ],
-   "huella": "9f458fccd415a27821273a8a303a4aaae05d4132cee2cea1fac2e039cd6f234b",
-   "chars": 12684
+   "huella": "be3125ced1e2373e204b9e35b46850ef643d8111b2271a8185422994c7ddff00",
+   "chars": 13040
   },
   {
    "clave": "cap:pendiente",
@@ -3981,7 +4001,7 @@
     },
     {
      "k": "p",
-     "x": "De María se sabe ya bastante más que de él. Se llamaba María Galindo Fides, era natural del pueblo y, mientras se leyó sobre una fotografía el acta de su hijo, en esta historia se la llamó Blasa. En agosto de 1871 fue ella al juzgado a declarar la muerte de una nieta, se dijo viuda, así que Pablo había muerto ya, y no sabía firmar; en 1876 tenía sesenta y dos años, y en 1888 vivía todavía. Galindo es el apellido que Francisco heredó de ella, porque en España el segundo apellido de un hijo es el primero de su madre. Es el primer Galindo de la familia, pero no será el último: más adelante entrará en la casa otro, y a su tiempo se contará cuál es cuál."
+     "x": "De María se sabe ya bastante más que de él. Se llamaba María Galindo Fides, era natural del pueblo y, mientras se leyó sobre una fotografía el acta de su hijo, en esta historia se la llamó Blasa. En agosto de 1871 fue ella al juzgado a declarar la muerte de una nieta, se dijo viuda, así que Pablo había muerto ya, y no sabía firmar; en 1876 tenía sesenta y dos años, y en 1888 vivía todavía. Tenía casa propia en la calle de la Arena, de un solo piso y unos diez metros de suelo, que declaró a su nombre en febrero de 1879. Galindo es el apellido que Francisco heredó de ella, porque en España el segundo apellido de un hijo es el primero de su madre. Es el primer Galindo de la familia, pero no será el último: más adelante entrará en la casa otro, y a su tiempo se contará cuál es cuál."
     },
     {
      "k": "h",
@@ -4049,7 +4069,7 @@
     },
     {
      "k": "p",
-     "x": "Veintidós años después de la boda, en las quintas de 1890, figura en Benifairó un mozo llamado Silverio Magraner Zabarte, hijo de José y de María, nacido hacia 1870. Todo apunta a que era hijo suyo, y su segundo apellido ya no lleva la A."
+     "x": "Veintidós años después de la boda, en las quintas de 1890, figura en Benifairó un mozo llamado Silverio Magraner Zabarte, hijo de José y de María. Por la edad a la que entonces se entraba en quintas, había nacido hacia 1871. Todo apunta a que era hijo suyo, y su segundo apellido ya no lleva la A."
     },
     {
      "k": "pull",
@@ -4061,11 +4081,15 @@
     },
     {
      "k": "p",
+     "x": "Silverio se quedó en la Valldigna. El 9 de enero de 1921, en la lista de los mozos de Benifairó, el segundo es Antonio Magraner Serra, hijo de Silverio y de Dolores, que tenía veintiún años y vivía en la calle de la Acequia. Sería nieto de María, y en su nombre no quedaba ya nada del apellido de su abuela."
+    },
+    {
+     "k": "p",
      "x": "En aquel pueblo de jornaleros había crecido, entretanto, Francisco, el hijo de Pablo y de María. Y en el mismo pueblo, casi de su misma edad, se había criado una muchacha de la casa de los Navarro. Su madre llevaba un apellido que la familia creyó siempre venido de Valencia: Fides."
     }
    ],
-   "huella": "fc271f02146f66688c031040d8c4b8f94aa9347ef672e2c6610662b3ab530be9",
-   "chars": 13992
+   "huella": "5347c442f67fd03220416c5d2569060d036347a25c489e11fbce3243dd47aca6",
+   "chars": 14490
   },
   {
    "clave": "lib:fides",
@@ -4235,7 +4259,7 @@
     },
     {
      "k": "p",
-     "x": "Se casó con Vicenta Navarro Fides, la muchacha de la casa de los Navarro, casi de su misma edad. No se sabe todavía en qué año fue la boda: ninguno de los papeles que se han leído hasta hoy lo dice, aunque la mayor de las hijas nació hacia 1873. Lo que sí se sabe es dónde vivieron. Los dos habían nacido en Las Pedroñeras, y los dos murieron allí. En 1880 vivían en la calle de Belmonte, la misma donde pocos años después vivía Felipe, el hermano de Francisco. Es la que arranca de la plaza de la iglesia, y en 1900 el Ayuntamiento le dio el nombre de Fray Luis de León: la familia no cambió de calle, la calle cambió de nombre. En ella murió Vicenta en 1914, y en ella o en su misma manzana vivieron después casi todos los parientes que recuerda la familia."
+     "x": "Se casó con Vicenta Navarro Fides, la muchacha de la casa de los Navarro, casi de su misma edad. No se sabe todavía en qué año fue la boda: ninguno de los papeles que se han leído hasta hoy lo dice, aunque la mayor de las hijas nació hacia 1873. Lo que sí se sabe es dónde vivieron. Los dos habían nacido en Las Pedroñeras, y los dos murieron allí. En febrero de 1879 tenían casa propia en Santa Ana, de un solo piso y unos veintidós metros de suelo, y una viña pequeña en el paraje de Canteras. El acta de nacimiento de su hijo Venus, de 1876, pone ya a la familia en la plazuela de Santa Ana, de modo que es muy probable que naciera en aquella casa. En 1880 vivían en la calle de Belmonte, la misma donde pocos años después vivía Felipe, el hermano de Francisco. Es la que arranca de la plaza de la iglesia, y en 1900 el Ayuntamiento le dio el nombre de Fray Luis de León: la familia no cambió de calle, la calle cambió de nombre. En ella murió Vicenta en 1914, y en ella o en su misma manzana vivieron después casi todos los parientes que recuerda la familia."
     },
     {
      "k": "p",
@@ -4366,8 +4390,8 @@
      "x": "Aquella suerte, según la familia, tenía otro nombre. Era el de un hermano de Vicenta que, años después de marcharse, se presentó una noche a caballo ante la ventana de sus padres. En Las Pedroñeras lo llamaban «el Polaco»."
     }
    ],
-   "huella": "5557b1e84e26683aacfee5c6181ba9fae7579e778f7eb79d14e5668a68b48880",
-   "chars": 10159
+   "huella": "82d372a874c985e93ee23e9df43e138aad1dd938e9a20a1908f99c09b23f51ff",
+   "chars": 10462
   },
   {
    "clave": "lib:polaco",
@@ -5622,6 +5646,34 @@
     },
     {
      "k": "h",
+     "x": "La casa de Santa Ana"
+    },
+    {
+     "k": "p",
+     "x": "De Francisco y de su madre se sabía en qué calles vivieron, pero no cómo eran sus casas. Lo dicen dos hojas de febrero de 1879, cuando los vecinos tuvieron que declarar lo que tenían para el reparto de la contribución. Francisco declaró una casa en Santa Ana: un solo piso y treinta y dos varas cuadradas, unos veintidós metros de suelo, con un valor de ochenta pesetas. María Galindo, ya viuda, declaró la suya en la calle de la Arena, más pequeña todavía: unos diez metros, cincuenta pesetas. Ninguno de los dos firmó; lo hizo por ellos otro vecino."
+    },
+    {
+     "k": "p",
+     "x": "La hoja de Francisco resuelve una duda. En el acta de nacimiento de Venus, de 1876, se había leído que la familia vivía en la «plazuela de Santena». Dice Santana: la plazuela de Santa Ana. Es muy probable, por tanto, que Venus naciera en aquella casa de un solo piso."
+    },
+    {
+     "k": "p",
+     "x": "De tierras, Francisco tenía entonces una sola finca, una viña de algo más de mil metros cuadrados en el paraje de Canteras. De la cueva de las canteras, según se recuerda en la familia, sacó Venus muchos años después la piedra para la sepultura de sus padres. Si fue en aquel mismo paraje, ningún papel lo dice."
+    },
+    {
+     "k": "h",
+     "x": "Un nieto en la Valldigna"
+    },
+    {
+     "k": "p",
+     "x": "María Azabarte, la muchacha de Las Pedroñeras que se casó en 1868 en la provincia de Valencia, tuvo allí descendencia, y la familia seguía en el mismo pueblo medio siglo después. El 9 de enero de 1921 Benifairó de la Valldigna apuntó a los mozos que entraban en quintas aquel año, y el segundo de la lista es Antonio Magraner Serra, hijo de Silverio y de Dolores. Había nacido el 12 de enero de 1900 y vivía en la calle de la Acequia."
+    },
+    {
+     "k": "p",
+     "x": "Su padre es, con toda probabilidad, el Silverio Magraner Zabarte de las quintas de 1890, el hijo de José y de María al que escribieron sin la A. Silverio nació hacia 1871, y no un año antes, como se había calculado. El acta de su nacimiento, si se conserva en el Registro Civil de Benifairó, nombrará a sus cuatro abuelos, y dirá si los de su madre eran Manuel Azabarte y Vicenta López."
+    },
+    {
+     "k": "h",
      "x": "Los titiriteros"
     },
     {
@@ -5921,8 +5973,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "dc6364058b8a41d0068ffc33dc4fd4418ac14544f8f29849cf90d88f1ff82d13",
-   "chars": 21351
+   "huella": "9b21234a1efb1af2564e8ceb3de87ac81672f29b59339050ffbdc2818a10001a",
+   "chars": 23344
   },
   {
    "clave": "lib:epilogo",
@@ -6128,6 +6180,10 @@
     },
     {
      "k": "p",
+     "x": "De la casa en que vivían hay papel. En febrero de 1879 los vecinos tuvieron que declarar sus casas para el reparto de la contribución, y Francisco declaró la suya: en Santa Ana, de un solo piso y treinta y dos varas cuadradas, que son unos veintidós metros de suelo, con un valor de ochenta pesetas. Lindaba con las casas de Eusebio Palacios, Francisco Ballesteros y León Moyano. Tres años antes, al inscribir a Venus, había dicho que vivía en la plazuela de Santa Ana, y es muy probable que el niño naciera allí. De tierras, aquella lista le pone una sola finca: una viña de dos celemines, algo más de mil metros cuadrados, en el paraje de Canteras."
+    },
+    {
+     "k": "p",
      "x": "Lo recuerdan pequeño y delgado, y con todo muy fuerte y de un carácter que no se doblaba. «No era muy grande, pero era valiente y no se echaba para atrás», cuenta su bisnieto Juan, que lo había oído de su padre. Trabajador, reservado, muy cerrado y muy de pueblo, vivía orgulloso de sus hijos, y de ninguno tanto como de Venus, en quien puso el encargo de dejar a la familia bien alta. A su lado, Vicenta era una mujer abierta y bastante más moderna de lo que se estilaba en su tiempo."
     },
     {
@@ -6159,8 +6215,8 @@
      "x": "Allí siguen los dos, bajo la piedra que su hijo Venus labró con roca de la cueva de las canteras. La inscripción lo nombra «Francisco Azabarte Galindo», con el segundo apellido que las actas solo dejaban adivinar, repite el día de su muerte y sus setenta y tres años, y es de las más viejas que se conservan en el recinto. Se puede ir a verla. Y de aquel jornalero menudo que no se echaba atrás arrancan las ramas que hoy se reparten por el pueblo: los de Venus, los de la Boni, los de la Podruana, los Cabreros y los que salieron de su hija mayor."
     }
    ],
-   "huella": "87ccb6f32b75261dee0a0279760cfbe30f9d10ee1e4c0cab5b565321b9ba48ca",
-   "chars": 6474
+   "huella": "a153df4bbd274c29f5ad1ad0edd391f5e7e499772d39414949f6a295e8ca9e20",
+   "chars": 7124
   },
   {
    "clave": "pj:P086",
@@ -7581,6 +7637,10 @@
     },
     {
      "k": "p",
+     "x": "La casa de la calle de la Arena era suya. En febrero de 1879, viuda y con más de sesenta años, la declaró a su nombre para el reparto de la contribución: un solo piso y quince varas cuadradas, unos diez metros de suelo, que valían cincuenta pesetas. Lindaba por un lado con Justo Navarro y por la espalda con Juan Carrasco. Tampoco entonces firmó ella: lo hizo otro vecino, a su ruego."
+    },
+    {
+     "k": "p",
      "x": "Su boda con Pablo y el nacimiento de sus hijos cayeron en los años de los que no se conservan libros en la parroquia, entre 1822 y 1858, y por eso no se sabe cuándo se casó; por la edad que le da el acta de 1876, nació hacia 1813 o 1814. En el expediente que el obispado reunió en 1858 con las partidas que los curas se habían dejado sin asentar sale una sola Galindo, Raymunda, cuyo hijo se casó en febrero de 1834. Nada dice que fuera de su familia, pero enseña que el apellido estaba en el pueblo en aquellos años."
     },
     {
@@ -7596,8 +7656,8 @@
      "x": "No se sabe exactamente cuándo nació ni cuándo murió, ni cómo se llamaban sus padres; su segundo apellido, Fides, es el mismo de la madre de su nuera Vicenta, y quizá eran parientes. Pero su apellido sigue a la vista de todos: es el Galindo que su nieto Venus dejó escrito en la lápida que labró para sus padres, junto al nombre de Francisco Azabarte Galindo."
     }
    ],
-   "huella": "603f3398266d795b25a71049109f4bb7178fbd0b2679d0a4663b1e432b981a00",
-   "chars": 2787
+   "huella": "3c79b7efe8bc5a4885a57ba71ea20ea34edea240c8706774496f5c75c1f85b50",
+   "chars": 3172
   },
   {
    "clave": "pj:P092",
@@ -8466,11 +8526,15 @@
     },
     {
      "k": "p",
-     "x": "Hacia 1870 nació en Benifairó un Silverio Magraner, hijo de José y de María, al que en unas listas de mozos de 1890 escribieron «Zabarte», sin la A. Con toda probabilidad era su hijo. En una sola generación, en manos de otra pluma, la letra que distingue a la familia se perdió."
+     "x": "Hacia 1871 nació en Benifairó un Silverio Magraner, hijo de José y de María, al que en unas listas de mozos de 1890 escribieron «Zabarte», sin la A. Con toda probabilidad era su hijo. En una sola generación, en manos de otra pluma, la letra que distingue a la familia se perdió."
+    },
+    {
+     "k": "p",
+     "x": "Silverio hizo su vida en aquel pueblo. En enero de 1921 alistaron allí para quintas a su hijo Antonio, nacido el 12 de enero de 1900, que vivía en la calle de la Acequia. Se llamaba Antonio Magraner Serra, y era, según todos los indicios, nieto de la muchacha que había llegado de Las Pedroñeras."
     }
    ],
-   "huella": "c1a87aeb2bb1d843f23521c91f6e1fe14a1d5f43c60cc336ba11a0266e536a94",
-   "chars": 1327
+   "huella": "b173aa2bcfaff17396b58fb66411b6dfed44fdb640d46291cef9f7b244c5fc33",
+   "chars": 1623
   }
  ]
 }
