@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 641769,
+ "total_caracteres": 642713,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -2019,7 +2019,7 @@
     },
     {
      "k": "p",
-     "x": "En los de 1890 y 1894 compra tierra. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. Los papeles de la contribución no dicen lo que pagó ni lo que cobró."
+     "x": "En los de 1890 y 1894 compra tierra. En 1890 compró una tierra de casi una hectárea junto a la carretera, en un sitio que una hoja llama la Majadilla y otra la Veredilla. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. Los papeles de la contribución no dicen lo que pagó ni lo que cobró."
     },
     {
      "k": "h",
@@ -2122,8 +2122,8 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "cead3dd3bcf69cf8f877a4919a32546ae9e87f6f5ebbcd8f35cc63113a61d2b7",
-   "chars": 13663
+   "huella": "3c91dac4123be0f03287aa2400d9684e839afd4db8df0d2e7ae312a1a1bc4187",
+   "chars": 13711
   },
   {
    "clave": "cap:barchin",
@@ -4451,7 +4451,11 @@
     },
     {
      "k": "p",
-     "x": "De las tierras, los papeles dan ya la cuenta. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. En la hoja de aquel año, justo encima de la suya, está la de don Juan Álvarez Mendizábal, uno de los hacendados del pueblo, con más de cinco mil quinientas."
+     "x": "De las tierras, los papeles dan ya la cuenta. En 1890 compró una tierra de casi una hectárea junto a la carretera, en un sitio que una hoja llama la Majadilla y otra la Veredilla. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. En la hoja de aquel año, justo encima de la suya, está la de don Juan Álvarez Mendizábal, uno de los hacendados del pueblo, con más de cinco mil quinientas."
+    },
+    {
+     "k": "p",
+     "x": "En 1906 su nombre vuelve a salir en los cuadernos de la contribución, esta vez como vecino de una tierra que lindaba con la suya junto a la carretera. Lo más probable es que fuera la que compró en 1890, que dieciséis años después seguía en sus manos."
     },
     {
      "k": "p",
@@ -4466,8 +4470,8 @@
      "x": "Aquella suerte, según la familia, tenía otro nombre. Era el de un hermano de Vicenta que, años después de marcharse, se presentó una noche a caballo ante la ventana de sus padres. En Las Pedroñeras lo llamaban «el Polaco»."
     }
    ],
-   "huella": "1d3213f426ed94ded77439cbff509c8ce31ac6188bf55eff26562823368383d4",
-   "chars": 13251
+   "huella": "ce936d8d280d62afa5dfcba948c9af256919c54b6123f2a35731c2e4a427c275",
+   "chars": 13549
   },
   {
    "clave": "lib:polaco",
@@ -5770,7 +5774,7 @@
     },
     {
      "k": "p",
-     "x": "También se sabe ya de dónde salieron las tierras que se recuerdan al final de su vida. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media."
+     "x": "También se sabe ya de dónde salieron las tierras que se recuerdan al final de su vida. En 1890 compró una tierra de casi una hectárea junto a la carretera, en un sitio que una hoja llama la Majadilla y otra la Veredilla. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. En 1906 su nombre vuelve a salir en los cuadernos de la contribución, esta vez como vecino de una tierra que lindaba con la suya junto a la carretera. Lo más probable es que fuera la que compró en 1890, que dieciséis años después seguía en sus manos."
     },
     {
      "k": "p",
@@ -6113,8 +6117,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "deda2cd0709002d1d0b05aab231909b63a38fd6f385cb7d59a5fc296bf0b07a8",
-   "chars": 27700
+   "huella": "2612a4da4cb2cbc6f2a258ddc54949012eb75e490fe06ce93b153d211de87419",
+   "chars": 27999
   },
   {
    "clave": "lib:epilogo",
@@ -6324,7 +6328,7 @@
     },
     {
      "k": "p",
-     "x": "Aquella casa la vendió. En 1882 Francisco había vendido con escritura la casa de Santa Ana a María de la Cruz Galindo y a su marido, Francisco López Olivares, y tenía por suya la número 7 de la calle de Belmonte, comprada a Juan Antonio Cano. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894."
+     "x": "Aquella casa la vendió. En 1882 Francisco había vendido con escritura la casa de Santa Ana a María de la Cruz Galindo y a su marido, Francisco López Olivares, y tenía por suya la número 7 de la calle de Belmonte, comprada a Juan Antonio Cano. En 1890 compró una tierra de casi una hectárea junto a la carretera, en un sitio que una hoja llama la Majadilla y otra la Veredilla. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. En 1906 su nombre vuelve a salir en los cuadernos de la contribución, esta vez como vecino de una tierra que lindaba con la suya junto a la carretera. Lo más probable es que fuera la que compró en 1890, que dieciséis años después seguía en sus manos."
     },
     {
      "k": "p",
@@ -6359,8 +6363,8 @@
      "x": "Allí siguen los dos, bajo la piedra que su hijo Venus labró con roca de la cueva de las canteras. La inscripción lo nombra «Francisco Azabarte Galindo», con el segundo apellido que las actas solo dejaban adivinar, repite el día de su muerte y sus setenta y tres años, y es de las más viejas que se conservan en el recinto. Se puede ir a verla. Y de aquel jornalero menudo que no se echaba atrás arrancan las ramas que hoy se reparten por el pueblo: los de Venus, los de la Boni, los de la Podruana, los Cabreros y los que salieron de su hija mayor."
     }
    ],
-   "huella": "6c30119afcbaa86d054e0c0d895bbb89ceeb441df3c3877eec89bcbe7dcda60f",
-   "chars": 8171
+   "huella": "b43dc5bd50f42aa8bcd7fe00f2a7a3a743d3b00a61df963fc0c3d8c3d7348839",
+   "chars": 8470
   },
   {
    "clave": "pj:P086",
