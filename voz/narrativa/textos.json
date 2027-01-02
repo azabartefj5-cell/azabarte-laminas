@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 636321,
+ "total_caracteres": 641769,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -811,7 +811,11 @@
     },
     {
      "k": "p",
-     "x": "La familia recordaba además que Francisco tuvo un solo hermano, Andrés, y que los dos iban juntos a segar. Lo contaba la rama de la Boni, que añadía que de Andrés vienen «los Perreros», ganaderos del pueblo que vivían con desahogo. Los papeles del Registro Civil han traído otros tres hermanos que la memoria había perdido: Carmen, nacida hacia 1838 y casada con Joaquín Martínez; Felipe, nacido hacia 1850, que en 1885 declaró como tío la muerte de su sobrina Juana y del que vienen los Azabarte Guijarro, y otra Carmen, más joven, casada con Ezequiel Asensio. De Andrés, en cambio, no ha salido todavía ningún papel: su bautizo estará cerca del de Francisco, en el mismo libro perdido o en alguno de los que vinieron después."
+     "x": "La familia recordaba además que Francisco tuvo un solo hermano, al que llama Andrés, y que los dos iban juntos a segar. En la rama de la Boni se añade que de él vienen «los Perreros». Los papeles del Registro Civil dan a Francisco tres hermanos: Carmen, nacida hacia 1838 y casada con Joaquín Martínez; Felipe, nacido hacia 1850, que en 1885 declaró como tío la muerte de su sobrina Juana y del que vienen los Azabarte Guijarro, y otra Carmen, más joven, casada con Ezequiel Asensio. De un Andrés no ha salido ningún papel. Como Felipe es el único varón de los tres, lo más probable es que sea él a quien se recuerda con ese nombre."
+    },
+    {
+     "k": "p",
+     "x": "Con toda probabilidad fueron hijos de Felipe Juan, Florencio y Prudencio Azabarte Guijarro, y los tres se casaron. Juan tuvo dos mujeres, Josefa Izquierdo y Benita Mongay; Florencio casó con Amparo Castillo, y Prudencio, con Raimunda Hergueta. Entre los tres tuvieron por lo menos dieciséis hijos. Seis constan en las actas; los otros diez los da el índice de defunciones del Registro, que no nombra a los padres, y lo que los une a ellos son los apellidos."
     },
     {
      "k": "h",
@@ -858,8 +862,8 @@
      "x": "Al mirarlos juntos se ve lo que esta historia tiene resuelto y lo que no. El apellido hizo muy pronto el viaje del norte a Cuenca, hacia 1535, y en el siglo dieciocho había Zabarte a pocas leguas de Las Pedroñeras. Lo que ningún papel ha cruzado todavía son los tramos que unen a unos Zabarte con otros y a todos ellos con la casa de Francisco, el padre de Pedro. En la línea, esos tramos se ven vacíos: es el hueco que queda por llenar."
     }
    ],
-   "huella": "402710e7e519bf9e57eaa4815a8f1ce45184f0d5888352cc9b1c2c9e66e8d4c0",
-   "chars": 17930
+   "huella": "8159dce52cce25c0ad4839dcdc2c25a03eb76fb4d0db948b4c1d6928f5fd8c7f",
+   "chars": 18292
   },
   {
    "clave": "cap:alava",
@@ -1987,11 +1991,11 @@
     },
     {
      "k": "p",
-     "x": "El amillaramiento era la lista que cada ayuntamiento hacía de las casas y las tierras de sus vecinos para repartir la contribución. El de Las Pedroñeras de 1878 y 1879 se guarda en el Archivo Histórico Provincial de Cuenca, y con las listas van las hojas que declaró cada propietario. Dos de esas hojas son de la familia."
+     "x": "El amillaramiento era la lista que cada ayuntamiento hacía de las casas y las tierras de sus vecinos para repartir la contribución. El de Las Pedroñeras de 1878 y 1879 se guarda en el Archivo Histórico Provincial de Cuenca, y con las listas van las hojas que declaró cada propietario. Tres de esas hojas son de la familia."
     },
     {
      "k": "p",
-     "x": "La del 21 de febrero de 1879 es de Francisco Azabarte Galindo. Declara la casa en que vive, en Santa Ana: un piso, treinta y dos varas cuadradas, ochenta pesetas de valor. La otra, de aquellos mismos días, es de su madre, María Galindo Fides, y declara una casa en la calle de la Arena, de un piso y quince varas cuadradas, que valía cincuenta pesetas. Por los dos firmó otro vecino. En la lista de las tierras Francisco figura solo con una viña pequeña, en el paraje de Canteras."
+     "x": "La del 21 de febrero de 1879 es de Francisco Azabarte Galindo. Declara la casa en que vive, en Santa Ana: un piso, treinta y dos varas cuadradas, ochenta pesetas de valor. La otra, de aquellos mismos días, es de su madre, María Galindo Fides, y declara una casa en la calle de la Arena, de un piso y quince varas cuadradas, que valía cincuenta pesetas. Por los dos firmó otro vecino. Aquel mismo día Francisco declaró también sus tierras, y la hoja quedó casi en blanco: una viña de dos celemines en Canteras, junto al camino, que valía tres pesetas."
     },
     {
      "k": "p",
@@ -2016,6 +2020,30 @@
     {
      "k": "p",
      "x": "En los de 1890 y 1894 compra tierra. En 1890 compró una tierra de casi una hectárea en la Majadilla, junto a la carretera. En 1894 compró otras tres, una en Pozo Comadre y dos en Donadío. Las cuatro se las vendió don Rafael Fernández de Córdoba, y sumaban cerca de cinco hectáreas y media. La renta con que figuraba en la contribución pasó de veinte pesetas al año en 1882 a cincuenta y dos en 1890 y a ciento treinta y dos y media en 1894. Los papeles de la contribución no dicen lo que pagó ni lo que cobró."
+    },
+    {
+     "k": "h",
+     "x": "Las casas y las bestias, de 1905 a 1919"
+    },
+    {
+     "k": "p",
+     "x": "En agosto de 1905 el pueblo contó las bestias de labor, y a Francisco le anotaron tres asnos. Los tres seguían con él en 1911. Mula no le dan ninguna; la tenía su hijo Venus, en la misma calle, junto con un asno."
+    },
+    {
+     "k": "p",
+     "x": "Su casa la compró Venus a Felipa Martínez, con papel de finales de febrero de 1912. Se entraba por la calle del Sepulcro, y por la espalda daba a la de Fray Luis de León. Entre noviembre de 1912 y abril de 1913 compró sus primeras tierras, una fanega en los Chorros y otra en los Ardelejos, junto a la que compró el mismo día su cuñado Aurelio."
+    },
+    {
+     "k": "p",
+     "x": "En la primavera de 1914 Aurelio, el marido de Produana, compró a Rosalía Pacheco una casa en la calle de García Izquierdo, la misma calle en que moriría ella en 1957."
+    },
+    {
+     "k": "p",
+     "x": "La casa de Francisco no salió de la familia. Bonifacia heredó una parte de cinco, y ella y su marido, Desiderio Ortiz, compraron la de Venus y la de Produana. En 1919 el ayuntamiento lo puso al día, y tres quintas partes pasaron a nombre de Desiderio."
+    },
+    {
+     "k": "p",
+     "x": "Estos papeles dan la renta que se calculaba a cada finca para repartir la contribución, no lo que se pagó por ella."
     },
     {
      "k": "h",
@@ -2094,8 +2122,8 @@
      "x": "Los documentos del origen del apellido se cuentan en sus capítulos, y aquí basta con saber cuáles son. Del caserío de Angiozar hay escrituras de escribanos de 1517 a 1738 y pleitos de 1632 a 1773. De los hidalgos de Barchín del Hoyo y de Buenache, la ejecutoria de 1537 y su confirmación de 1595, en Granada, y de La Roda, tres partidas de 1557, 1581 y 1586. De la familia de Cañada Juncosa, escrituras firmadas en Madrid entre 1772 y 1802, un grado de la Universidad de Toledo de 1801 y un bautizo de Cartagena de 1767. De Álava, las copias de Vitoria de 1526, 1528, 1719, 1725 y 1736. De Udala, junto a Mondragón, una prueba de hidalguía de 1804 leída entera. La edición de investigación los cita con su archivo y explica qué dice cada uno."
     }
    ],
-   "huella": "83eae47dfc2fcd996a66c49cf007a57e5f31d1f9028341d25a6079562c6498f0",
-   "chars": 12465
+   "huella": "cead3dd3bcf69cf8f877a4919a32546ae9e87f6f5ebbcd8f35cc63113a61d2b7",
+   "chars": 13663
   },
   {
    "clave": "cap:barchin",
@@ -4319,15 +4347,19 @@
     },
     {
      "k": "p",
-     "x": "Juan Ortiz Pacheco contó en septiembre de 2026 que Francisco tenía un hermano, Andrés. De los dos se recuerda que iban juntos a segar, y que de Andrés vienen «los Perreros», ganaderos del pueblo. Es poco, pero es lo que la memoria ha guardado de los dos: dos hermanos que compartían el trabajo del campo."
+     "x": "En la familia se recuerda que Francisco tenía un hermano y que los dos iban juntos a segar. Es poco, pero es lo que la memoria ha guardado de los dos: dos hermanos que compartían el trabajo del campo."
     },
     {
      "k": "p",
-     "x": "De Andrés vienen «los Perreros», una familia de ganaderos del pueblo que siempre vivió bien, aunque de él no ha aparecido todavía ningún papel. En la rama de la Boni se le tenía por el único hermano de Francisco, pero los papeles del juzgado cuentan más. Carmen, nacida hacia 1838, se casó con Joaquín Martínez y murió viuda en 1910, en la calle de Santa Lucía; su acta nombra a sus padres, don Pablo y doña María, igual que la de Francisco."
+     "x": "El recuerdo lo llama Andrés, y en la rama de la Boni se dice que de él vienen «los Perreros». Ningún papel nombra a un Andrés. Los del juzgado dan a Francisco tres hermanos, y uno solo es varón: Felipe. Lo más probable es que el hermano de la siega fuera él. Carmen, nacida hacia 1838, se casó con Joaquín Martínez y murió viuda en 1910, en la calle de Santa Lucía; su acta nombra a sus padres, don Pablo y doña María, igual que la de Francisco."
     },
     {
      "k": "p",
-     "x": "Felipe, unos diez años menor que Francisco, jornalero como él y vecino de la calle de Belmonte, fue en 1885 a declarar la muerte de Juana, una niña de Francisco, y se dijo su «tío carnal»; de él vienen los Azabarte Guijarro. Y en 1888 aparece otra Carmen, más joven, casada con Ezequiel Asensio: al nacer su hija, el juzgado le dio por padres a Pablo, ya difunto, y a María, que vivía todavía. Dos hermanas con el mismo nombre eran cosa rara, aunque no imposible, y su boda lo aclarará. Pablo y María criaron, pues, por lo menos cuatro o cinco hijos, y de ellos salen varias ramas de Las Pedroñeras."
+     "x": "Felipe, unos diez años menor que Francisco, jornalero como él y vecino de la calle de Belmonte, fue en 1885 a declarar la muerte de Juana, una niña de Francisco, y se dijo su «tío carnal»; de él vienen los Azabarte Guijarro. Y en 1888 aparece otra Carmen, más joven, casada con Ezequiel Asensio: al nacer su hija, el juzgado le dio por padres a Pablo, ya difunto, y a María, que vivía todavía. Dos hermanas con el mismo nombre eran cosa rara, aunque no imposible, y su boda lo aclarará. Pablo y María criaron, pues, por lo menos cuatro hijos, y de ellos salen varias ramas de Las Pedroñeras."
+    },
+    {
+     "k": "p",
+     "x": "Con toda probabilidad fueron hijos de Felipe Juan, Florencio y Prudencio Azabarte Guijarro, y los tres se casaron. Juan tuvo dos mujeres, Josefa Izquierdo y Benita Mongay; Florencio casó con Amparo Castillo, y Prudencio, con Raimunda Hergueta. Entre los tres tuvieron por lo menos dieciséis hijos. Seis constan en las actas; los otros diez los da el índice de defunciones del Registro, que no nombra a los padres, y lo que los une a ellos son los apellidos."
     },
     {
      "k": "h",
@@ -4407,7 +4439,7 @@
     },
     {
      "k": "h",
-     "x": "Un par de mulas y una casilla"
+     "x": "Tres asnos, unas tierras y una casilla"
     },
     {
      "k": "pull",
@@ -4415,7 +4447,7 @@
     },
     {
      "k": "p",
-     "x": "Al final de su vida, Francisco tenía un par de mulas, unas tierras y una casilla, que en La Mancha es una casa pequeña de labor en mitad del campo, y aquella casilla acabó repartida entre los hijos. Para un hombre que había pasado la vida trabajando la tierra de otros, un par de mulas y unas tierras propias eran un cambio de suerte, y así lo recuerda la familia."
+     "x": "Al final de su vida, Francisco tenía unas tierras y una casilla, que en La Mancha es una casa pequeña de labor en mitad del campo, y aquella casilla acabó repartida entre los hijos. La familia lo recuerda también con un par de mulas; en los papeles vistos hasta hoy son tres asnos. En agosto de 1905 el pueblo contó las bestias de labor, y a Francisco le anotaron los tres. Seguían con él en 1911. La mula la tenía su hijo Venus, en la misma calle. Para un hombre que había pasado la vida trabajando la tierra de otros, unas bestias y unas tierras propias eran un cambio de suerte, y así lo recuerda la familia."
     },
     {
      "k": "p",
@@ -4434,8 +4466,8 @@
      "x": "Aquella suerte, según la familia, tenía otro nombre. Era el de un hermano de Vicenta que, años después de marcharse, se presentó una noche a caballo ante la ventana de sus padres. En Las Pedroñeras lo llamaban «el Polaco»."
     }
    ],
-   "huella": "7255da552d66bb415676419f6f615ea23db481f9f4d1a80f062aa18a0d55794b",
-   "chars": 12646
+   "huella": "1d3213f426ed94ded77439cbff509c8ce31ac6188bf55eff26562823368383d4",
+   "chars": 13251
   },
   {
    "clave": "lib:polaco",
@@ -4701,7 +4733,7 @@
     },
     {
      "k": "p",
-     "x": "Vivía en la cuesta de la iglesia, por donde suben las imágenes el Jueves Santo, pasada la esquina del cura, en una portada junto a un pequeño ensanche de la calle, como un pradillo. Juan Ortiz Pacheco llegó a conocerla: «a la hermana Boli y a la hermana Podruana sí que las he conocido», dice. Murió el 18 de agosto de 1957 en su casa de la calle de García Izquierdo, viuda y con setenta y dos años, así que había nacido hacia 1885. Dio parte de la muerte su sobrino Francisco, el hijo de Venus, y fue testigo don Francisco López Azabarte, con toda probabilidad el hijo de su hermana Vicenta: dos sobrinos de dos ramas de la casa junto a la tía."
+     "x": "Vivía en la cuesta de la iglesia, por donde suben las imágenes el Jueves Santo, pasada la esquina del cura, en una portada junto a un pequeño ensanche de la calle, como un pradillo. Juan Ortiz Pacheco llegó a conocerla: «a la hermana Boli y a la hermana Podruana sí que las he conocido», dice. En la primavera de 1914 su marido, Aurelio, compró a Rosalía Pacheco una casa en la calle de García Izquierdo. En esa calle murió ella el 18 de agosto de 1957, viuda y con setenta y dos años, así que había nacido hacia 1885. Dio parte de la muerte su sobrino Francisco, el hijo de Venus, y fue testigo don Francisco López Azabarte, con toda probabilidad el hijo de su hermana Vicenta: dos sobrinos de dos ramas de la casa junto a la tía."
     },
     {
      "k": "h",
@@ -4713,7 +4745,7 @@
     },
     {
      "k": "p",
-     "x": "Heredó la casa vieja de sus padres, la tercera desde la esquina yendo por las portadas de los Molina, y en ella vivió y murió. Al heredarla encontró un montón de libretas del pan fiado que nadie había pagado —«no lo pagaban porque no podían», dice su nieto— y decidió que aquel negocio se acababa con ella. Desiderio murió con unos sesenta y cuatro años. Una tarde merendó con su cuñado Venus, volvió a casa con un dolor y a los tres o cuatro días había muerto."
+     "x": "Heredó la casa vieja de sus padres, la tercera desde la esquina yendo por las portadas de los Molina, y en ella vivió y murió. Era suya una parte de cinco, y en enero de 1915 Desiderio y ella compraron la de Venus y la de Produana. Al heredarla encontró un montón de libretas del pan fiado que nadie había pagado —«no lo pagaban porque no podían», dice su nieto— y decidió que aquel negocio se acababa con ella. Desiderio murió con unos sesenta y cuatro años. Una tarde merendó con su cuñado Venus, volvió a casa con un dolor y a los tres o cuatro días había muerto."
     },
     {
      "k": "p",
@@ -4736,8 +4768,8 @@
      "x": "En agosto de 1912, un secretario del juzgado iba a escribir en una hoja impresa los nombres de los hijos que le quedaban a Francisco, y año y medio después, en otra, los que le quedaban a Vicenta. Las dos mayores no estarían en ninguna, y la del medio saldría cada vez con un nombre distinto."
     }
    ],
-   "huella": "62f392b1926f9c57c2091462b26f013e7e9a630860020d856d5f01136cc0ff69",
-   "chars": 11773
+   "huella": "ae05e116b4f81040a483edc6589370ef76f88c89dde4ab32851b446f39f2deba",
+   "chars": 11964
   },
   {
    "clave": "lib:actas",
@@ -5143,7 +5175,11 @@
     },
     {
      "k": "p",
-     "x": "Venus llevaba tierras en arriendo, como tantos labradores de entonces. Lo dice un papel de 1933. En abril de 1931 se había proclamado la Segunda República, y aquel verano un decreto permitió a los arrendatarios pedir al juez que revisara lo que pagaban. Dos años después, la Gaceta de Madrid, el diario oficial del Estado, publicó páginas enteras con aquellos casos, y en una de ellas figura Venus Azabarte, con un expediente de revisión de la renta de unas tierras ante el juzgado de Belmonte. Son unas pocas líneas, pero bastan para saber cómo se ganaba la vida el hijo del jornalero."
+     "x": "Su casa la compró Venus a Felipa Martínez, con papel de finales de febrero de 1912. Se entraba por la calle del Sepulcro, y por la espalda daba a la de Fray Luis de León. En 1911 tenía una mula y un asno. Entre noviembre de 1912 y abril de 1913 compró sus primeras tierras, una fanega en los Chorros y otra en los Ardelejos, junto a la que compró el mismo día su cuñado Aurelio."
+    },
+    {
+     "k": "p",
+     "x": "Además de lo suyo, Venus llevaba tierras en arriendo, como tantos labradores de entonces. Lo dice un papel de 1933. En abril de 1931 se había proclamado la Segunda República, y aquel verano un decreto permitió a los arrendatarios pedir al juez que revisara lo que pagaban. Dos años después, la Gaceta de Madrid, el diario oficial del Estado, publicó páginas enteras con aquellos casos, y en una de ellas figura Venus Azabarte, con un expediente de revisión de la renta de unas tierras ante el juzgado de Belmonte. Son unas pocas líneas, pero bastan para saber cómo se ganaba la vida el hijo del jornalero."
     },
     {
      "k": "ct",
@@ -5226,8 +5262,8 @@
      "x": "Encarnación murió en 1943, con algo más de sesenta años, y Venus tres años después, el 25 de mayo de 1946, en su casa de la calle Fray Luis de León, de una obstrucción intestinal. Fue a declararlo su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían. La memoria de la casa lo tiene por un hombre trabajador, bueno y respetado en todo el pueblo, el primer Venus de la familia y el patriarca de la rama de hoy. Pero antes de aquellos dos entierros llegó la guerra, y a la casa de la calle Fray Luis de León le tocó de lleno."
     }
    ],
-   "huella": "c92780a0c88636e7f33156ced8f106dafa26999a5010b8b6dd19afb756020713",
-   "chars": 28134
+   "huella": "552a74d86e2bc6d1a5de0ae552148a1ad566f42cd498814505b0e248f0e8b4cd",
+   "chars": 28531
   },
   {
    "clave": "lib:guerra",
@@ -5690,6 +5726,42 @@
     },
     {
      "k": "h",
+     "x": "El hermano con quien segaba Francisco"
+    },
+    {
+     "k": "p",
+     "x": "La familia recuerda que Francisco tenía un hermano con el que iba a segar, y lo llama Andrés. De un Andrés no ha aparecido ningún papel. Los del juzgado dan a Francisco tres hermanos, dos mujeres y un solo varón: Felipe, jornalero como él y vecino de la misma calle, que declaró la muerte de dos de sus hijos. Lo más probable es que el hermano de la siega fuera Felipe y que el nombre se cambiara en el recuerdo."
+    },
+    {
+     "k": "p",
+     "x": "De la casa de Felipe y de su mujer, Antonia Guijarro, se conoce ya más gente. Con toda probabilidad fueron hijos de Felipe Juan, Florencio y Prudencio Azabarte Guijarro, y los tres se casaron. Juan tuvo dos mujeres, Josefa Izquierdo y Benita Mongay; Florencio casó con Amparo Castillo, y Prudencio, con Raimunda Hergueta. Entre los tres tuvieron por lo menos dieciséis hijos. Seis constan en las actas; los otros diez los da el índice de defunciones del Registro, que no nombra a los padres, y lo que los une a ellos son los apellidos."
+    },
+    {
+     "k": "h",
+     "x": "Los asnos de Francisco y las casas de sus hijos"
+    },
+    {
+     "k": "p",
+     "x": "En agosto de 1905 el pueblo contó las bestias de labor, y a Francisco le anotaron tres asnos. Los tres seguían con él en 1911. Mula no le dan ninguna; la tenía su hijo Venus, en la misma calle, junto con un asno."
+    },
+    {
+     "k": "p",
+     "x": "Su casa la compró Venus a Felipa Martínez, con papel de finales de febrero de 1912. Se entraba por la calle del Sepulcro, y por la espalda daba a la de Fray Luis de León. Entre noviembre de 1912 y abril de 1913 compró sus primeras tierras, una fanega en los Chorros y otra en los Ardelejos, junto a la que compró el mismo día su cuñado Aurelio."
+    },
+    {
+     "k": "p",
+     "x": "En la primavera de 1914 Aurelio, el marido de Produana, compró a Rosalía Pacheco una casa en la calle de García Izquierdo, la misma calle en que moriría ella en 1957."
+    },
+    {
+     "k": "p",
+     "x": "La casa de Francisco no salió de la familia. Bonifacia heredó una parte de cinco, y ella y su marido, Desiderio Ortiz, compraron la de Venus y la de Produana. En 1919 el ayuntamiento lo puso al día, y tres quintas partes pasaron a nombre de Desiderio."
+    },
+    {
+     "k": "p",
+     "x": "Estos papeles dan la renta que se calculaba a cada finca para repartir la contribución, no lo que se pagó por ella."
+    },
+    {
+     "k": "h",
      "x": "La casa de la calle de Belmonte y las tierras de Francisco"
     },
     {
@@ -6041,8 +6113,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "6bed4d8bbf65b885a2f7ef47b8996b67f5abb1f560224c05ea6e2658035affd4",
-   "chars": 25581
+   "huella": "deda2cd0709002d1d0b05aab231909b63a38fd6f385cb7d59a5fc296bf0b07a8",
+   "chars": 27700
   },
   {
    "clave": "lib:epilogo",
@@ -6264,11 +6336,11 @@
     },
     {
      "k": "p",
-     "x": "Según se recuerda en la rama de la Boni, tuvo un solo hermano, Andrés, del que vienen «los Perreros», una familia de ganaderos del pueblo que siempre vivió bien. De los dos se recuerda que iban juntos a segar."
+     "x": "Según se recuerda en la rama de la Boni, tuvo un solo hermano, con el que iba a segar y del que vienen «los Perreros». La memoria lo llama Andrés. Lo más probable es que fuera Felipe, el único hermano varón que nombran los papeles, jornalero como él y vecino de su misma calle."
     },
     {
      "k": "p",
-     "x": "Los papeles del juzgado cuentan más hermanos de los que guardó la memoria. Carmen, nacida hacia 1838, se casó con Joaquín Martínez y murió viuda en 1910, en la calle de Santa Lucía, con setenta y dos años; su acta nombra a sus padres, don Pablo y doña María, igual que la de Francisco. Felipe, unos diez años menor que él y jornalero como él en la calle de Belmonte, la que en 1900 pasó a llamarse de Fray Luis de León, fue en 1885 a declarar la muerte de una hija de Francisco y se dijo su «tío carnal»; de él vienen los Azabarte Guijarro. Y hubo otra Carmen, más joven, casada con Ezequiel Asensio, que en 1888 inscribió a una hija, Consolación, cuando su madre, María, vivía todavía. De Andrés no ha aparecido todavía ningún papel."
+     "x": "Los papeles del juzgado cuentan más hermanos de los que guardó la memoria. Carmen, nacida hacia 1838, se casó con Joaquín Martínez y murió viuda en 1910, en la calle de Santa Lucía, con setenta y dos años; su acta nombra a sus padres, don Pablo y doña María, igual que la de Francisco. Felipe, unos diez años menor que él y jornalero como él en la calle de Belmonte, la que en 1900 pasó a llamarse de Fray Luis de León, fue en 1885 a declarar la muerte de una hija de Francisco y se dijo su «tío carnal»; de él vienen los Azabarte Guijarro, que tuvieron entre todos por lo menos dieciséis hijos. Y hubo otra Carmen, más joven, casada con Ezequiel Asensio, que en 1888 inscribió a una hija, Consolación, cuando su madre, María, vivía todavía. De un Andrés no ha aparecido ningún papel."
     },
     {
      "k": "p",
@@ -6276,7 +6348,7 @@
     },
     {
      "k": "p",
-     "x": "Al final de su vida tenía un par de mulas, unas tierras y una casilla —una casa pequeña de labor, en mitad del campo— que después fue de Venus, y la casilla se repartió entre los hijos. Murió el 8 de agosto de 1912, a las diez de la mañana, en su casa, de una «fiebre sinocal», que era como los médicos llamaban a una calentura continua, de las que no suben y bajan como las tercianas. De dónde le vino, el papel no lo dice. Tenía setenta y tres años. Había hecho testamento ante el notario Zapata. Esa misma tarde fue al juzgado a declarar la muerte no un pariente, sino un amigo: el alguacil Manuel Lorente Izquierdo, que vivía en la calle de Mendizábal."
+     "x": "Al final de su vida tenía unas tierras y una casilla —una casa pequeña de labor, en mitad del campo— que después fue de Venus, y la casilla se repartió entre los hijos. La familia lo recuerda también con un par de mulas; los papeles vistos hasta hoy le dan tres asnos, en 1905 y en 1911, y la mula se la dan a Venus. Murió el 8 de agosto de 1912, a las diez de la mañana, en su casa, de una «fiebre sinocal», que era como los médicos llamaban a una calentura continua, de las que no suben y bajan como las tercianas. De dónde le vino, el papel no lo dice. Tenía setenta y tres años. Había hecho testamento ante el notario Zapata. Esa misma tarde fue al juzgado a declarar la muerte no un pariente, sino un amigo: el alguacil Manuel Lorente Izquierdo, que vivía en la calle de Mendizábal."
     },
     {
      "k": "p",
@@ -6287,8 +6359,8 @@
      "x": "Allí siguen los dos, bajo la piedra que su hijo Venus labró con roca de la cueva de las canteras. La inscripción lo nombra «Francisco Azabarte Galindo», con el segundo apellido que las actas solo dejaban adivinar, repite el día de su muerte y sus setenta y tres años, y es de las más viejas que se conservan en el recinto. Se puede ir a verla. Y de aquel jornalero menudo que no se echaba atrás arrancan las ramas que hoy se reparten por el pueblo: los de Venus, los de la Boni, los de la Podruana, los Cabreros y los que salieron de su hija mayor."
     }
    ],
-   "huella": "7fbb6f44f494088e9be5dcbfe8d81ce49e511bf672ab59c1f5fd1339775abeed",
-   "chars": 7922
+   "huella": "6c30119afcbaa86d054e0c0d895bbb89ceeb441df3c3877eec89bcbe7dcda60f",
+   "chars": 8171
   },
   {
    "clave": "pj:P086",
@@ -6386,7 +6458,7 @@
     },
     {
      "k": "p",
-     "x": "La casa de Venus ocupaba el número 22 de la calle Fray Luis de León y la casa de atrás, la que da a la calle del Sepulcro. Con el tiempo se dividió para dejarla en herencia a varios de sus hijos, y hoy son dos casas. La parte de Fray Luis de León fue la de su hijo Emiliano, que crió allí a los suyos, y después la de su nieta Pilar, que la levantó de nuevo y vive en ella todavía."
+     "x": "La casa de Venus ocupaba el número 22 de la calle Fray Luis de León y la casa de atrás, la que da a la calle del Sepulcro. La había comprado a Felipa Martínez, con papel de finales de febrero de 1912. Entre noviembre de 1912 y abril de 1913 compró sus primeras tierras, una fanega en los Chorros y otra en los Ardelejos, junto a la que compró el mismo día su cuñado Aurelio. La casa se dividió con el tiempo para dejarla en herencia a varios de sus hijos, y hoy son dos casas. La parte de Fray Luis de León fue la de su hijo Emiliano, que crió allí a los suyos, y después la de su nieta Pilar, que la levantó de nuevo y vive en ella todavía."
     },
     {
      "k": "p",
@@ -6421,8 +6493,8 @@
      "x": "Murió el 25 de mayo de 1946, a las dos de la madrugada, en su casa de la calle de Fray Luis de León, de una obstrucción intestinal, viudo. Fue a declarar la muerte su yerno Rafael Picazo Díaz, y el acta nombra a los siete hijos que le vivían: Vicenta, Francisca, Florencia, Francisco, Venus, Julián y Emiliano. Cuando se cerró el cementerio viejo él ya no estaba, y, según se recuerda en casa, fueron sus hijos quienes pagaron el traslado de los restos de sus padres al nuevo, y de los suyos, que descansaban con ellos, con aquella misma piedra a cuestas; los llevó en el carro de la casa su nieto Francisco Gallardo Azabarte. No todas las familias lo costearon, y los cuerpos por los que nadie pagó siguen bajo lo que hoy es el parque. Los de Francisco y Vicenta no: descansan bajo la piedra que talló su hijo, con los dos nombres que él mismo grabó."
     }
    ],
-   "huella": "f0fa03dfd4482e76c915dde9eb0d5b19c9c0867c2c8cfec206f9daf124abc39f",
-   "chars": 9176
+   "huella": "8400eb6378c3b25904d616428010cfe770a320ad7eab22af0bca4b09aeb40cc7",
+   "chars": 9436
   },
   {
    "clave": "pj:P094",
@@ -6935,11 +7007,11 @@
     },
     {
      "k": "p",
-     "x": "Murió el 18 de agosto de 1957 en su casa de la calle de García Izquierdo, de senectud, como se decía entonces de la vejez, viuda y con setenta y dos años, así que había nacido hacia 1885. Dio parte de la muerte su sobrino Francisco, el hijo de Venus, y fue testigo don Francisco López Azabarte, con toda probabilidad el hijo de su hermana Vicenta: dos sobrinos de dos ramas de la casa junto a la tía. El acta le cuenta un solo hijo vivo, Aurelio. El nombre con que la llamaban, la casa de la cuesta y los hijos los ha guardado el pueblo, que fue el único que nunca dudó de cómo llamarla."
+     "x": "En la primavera de 1914 su marido, Aurelio, compró a Rosalía Pacheco una casa en la calle de García Izquierdo. En esa calle murió ella el 18 de agosto de 1957, de senectud, como se decía entonces de la vejez, viuda y con setenta y dos años, así que había nacido hacia 1885. Dio parte de la muerte su sobrino Francisco, el hijo de Venus, y fue testigo don Francisco López Azabarte, con toda probabilidad el hijo de su hermana Vicenta: dos sobrinos de dos ramas de la casa junto a la tía. El acta le cuenta un solo hijo vivo, Aurelio. El nombre con que la llamaban, la casa de la cuesta y los hijos los ha guardado el pueblo, que fue el único que nunca dudó de cómo llamarla."
     }
    ],
-   "huella": "3e31b9fe356b2d44f73f1171fb87ce82f06383632a258081642515622e2fb801",
-   "chars": 3401
+   "huella": "9a2a4c5928414cbc2dbeebcc4cdcef077d00980d66aa631a5b5712625251428e",
+   "chars": 3487
   },
   {
    "clave": "pj:P091",
@@ -6964,7 +7036,7 @@
     },
     {
      "k": "p",
-     "x": "Vivió y murió en la casa vieja de sus padres, la tercera desde la esquina yendo por las portadas de los Molina. Un cuñado no quiso venderle una portadilla que había al lado. Al heredar la casa encontró un montón de libretas del pan fiado que nadie había pagado —«no lo pagaban porque no podían», dice su nieto— y decidió que aquel negocio se acababa con ella. De su parte de la herencia salieron, según el mismo nieto, la mayoría de las tierras que después tuvo su casa."
+     "x": "Vivió y murió en la casa vieja de sus padres, la tercera desde la esquina yendo por las portadas de los Molina. Heredó de ella una parte de cinco, y en enero de 1915 su marido, Desiderio Ortiz, y ella compraron la de Venus y la de Produana. Un cuñado no quiso venderle una portadilla que había al lado. Al heredar la casa encontró un montón de libretas del pan fiado que nadie había pagado —«no lo pagaban porque no podían», dice su nieto— y decidió que aquel negocio se acababa con ella. De su parte de la herencia salieron, según el mismo nieto, la mayoría de las tierras que después tuvo su casa."
     },
     {
      "k": "p",
@@ -6979,8 +7051,8 @@
      "x": "Ese nieto es Juan Ortiz Pacheco «el Pollo», y el mote le viene del abuelo Desiderio y de su casa panadera. Todo lo que sabe se lo contó su padre, Juan Vicente, mientras iban juntos al campo —«yo era un preguntón», dice—, y a su padre se lo había contado ella. Gracias a esa cadena de tres voces, la rama de la Boni ha conservado la mitad de esta historia, la que la rama de Venus había olvidado."
     }
    ],
-   "huella": "ba7575424c43e02f9dc84fbb2f94bb0a6f710261920c1e76aa3213890ec0efd0",
-   "chars": 2638
+   "huella": "79d08948e79f730fa360e2f3bc085c677fb68fb4bcd6479691357c40b2ffb81a",
+   "chars": 2767
   },
   {
    "clave": "pj:P003",
@@ -7676,7 +7748,7 @@
     },
     {
      "k": "p",
-     "x": "Lo que la familia recuerda de su casa es poco, pero tiene nombre. Juan Ortiz Pacheco, bisnieto de Francisco, contó en septiembre de 2026 que Francisco tenía un hermano, Andrés, y que los dos iban juntos a segar. De Andrés vienen «los Perreros», ganaderos del pueblo que vivían bien. En la rama de la Boni se tenía a Andrés por el único hermano de Francisco, pero los papeles del juzgado añaden otros tres que la memoria no guardó: Carmen, nacida hacia 1838, que se casó con Joaquín Martínez; Felipe, unos diez años menor que Francisco, del que vienen los Azabarte Guijarro, y otra Carmen, más joven, casada con Ezequiel Asensio. De Andrés, en cambio, no ha aparecido todavía ningún papel."
+     "x": "Lo que la familia recuerda de su casa es poco. En la rama de la Boni se cuenta que Francisco tenía un solo hermano, al que llaman Andrés, que los dos iban juntos a segar y que de él vienen «los Perreros». Los papeles del juzgado dan a Francisco tres hermanos: Carmen, nacida hacia 1838, que se casó con Joaquín Martínez; Felipe, unos diez años menor que Francisco, del que vienen los Azabarte Guijarro, y otra Carmen, más joven, casada con Ezequiel Asensio. Ninguno nombra a un Andrés, y lo más probable es que el hermano de la siega fuera Felipe."
     },
     {
      "k": "p",
@@ -7687,8 +7759,8 @@
      "x": "Murió antes de agosto de 1871: aquel mes su mujer, María, fue al juzgado a declarar la muerte de una nieta y se dijo ya viuda, y en 1876 el acta de nacimiento de Venus lo da por difunto. Por Francisco, Pablo es el abuelo de Venus Azabarte Navarro y el bisabuelo de Emiliano y de sus hermanos, y con él la familia enlaza hacia atrás con Pedro, con los padres de Pedro y con el siglo dieciocho: era el eslabón que faltaba por soldar, y de él cuelga todo lo que hay más atrás."
     }
    ],
-   "huella": "fea3f2810f05e58753d3baefe0ea5a107b84ab4faa19980aca30dd693f76040e",
-   "chars": 3402
+   "huella": "393ba870645c75c8da9d9098dc583ddde86e6799ef1763a9f257781f2d817e9a",
+   "chars": 3261
   },
   {
    "clave": "pj:P088",
@@ -7717,7 +7789,7 @@
     },
     {
      "k": "p",
-     "x": "La memoria de la familia le atribuía dos hijos: Francisco, el que siguió la casa, y Andrés, del que vienen «los Perreros», ganaderos del pueblo. Iban juntos a segar, y así se recuerdan todavía en la rama de Bonifacia. Los papeles del juzgado le dan más: Carmen, la mayor de las hijas que se conocen, nacida hacia 1838 y casada con Joaquín Martínez; Felipe, nacido hacia 1850, del que vienen los Azabarte Guijarro, y otra Carmen, casada con Ezequiel Asensio, que en 1888 la hizo abuela una vez más. De Andrés no ha aparecido todavía ningún papel."
+     "x": "La memoria de la familia le atribuía dos hijos: Francisco, el que siguió la casa, y Andrés, con el que iba a segar. Los papeles del juzgado le dan cuatro. Además de Francisco están Carmen, la mayor de las hijas que se conocen, nacida hacia 1838 y casada con Joaquín Martínez; Felipe, nacido hacia 1850, del que vienen los Azabarte Guijarro, y otra Carmen, casada con Ezequiel Asensio, que en 1888 la hizo abuela una vez más. De un Andrés no ha aparecido ningún papel, y lo más probable es que fuera Felipe, con otro nombre en el recuerdo."
     },
     {
      "k": "p",
@@ -7728,8 +7800,8 @@
      "x": "No se sabe exactamente cuándo nació ni cuándo murió, ni cómo se llamaban sus padres; su segundo apellido, Fides, es el mismo de la madre de su nuera Vicenta, y quizá eran parientes. Pero su apellido sigue a la vista de todos: es el Galindo que su nieto Venus dejó escrito en la lápida que labró para sus padres, junto al nombre de Francisco Azabarte Galindo."
     }
    ],
-   "huella": "b7688106bfb725bc281951dddde76145972a506a2b01e7a65da1276da20bcb66",
-   "chars": 3251
+   "huella": "ab72dc658c1e7490b3e2ec0904085442b9161bb79cf6f3887620973922413367",
+   "chars": 3244
   },
   {
    "clave": "pj:P092",
