@@ -2,7 +2,7 @@
  "origen": "https://azabarte.com/",
  "edicion": "narrativa",
  "total_pistas": 96,
- "total_caracteres": 642713,
+ "total_caracteres": 645314,
  "pistas": [
   {
    "clave": "cap:sabemos",
@@ -2337,7 +2337,11 @@
     },
     {
      "k": "p",
-     "x": "El apellido siguió en la aldea siglo y medio. En 1857 todavía eran naturales de Cañada Juncosa una Gregoria Zabarte y sus padres, León Zabarte y Ana Lozoya, abuelos de un niño bautizado aquel año en Fuensanta."
+     "x": "El apellido no se marchó de la aldea. En 1857 todavía eran naturales de Cañada Juncosa una Gregoria Zabarte y sus padres, León Zabarte y Ana Lozoya, abuelos de un niño bautizado aquel año en Fuensanta."
+    },
+    {
+     "k": "p",
+     "x": "En 1879 y 1880 Juan Zabarte Lozoya, probablemente hijo de León y de Ana, declaró dieciséis tierras, una casa en la calle del Agua y la tercera parte de otra, y una tierra de un vecino estaba en el sitio llamado la Cueva Zabarte. En 1908 y 1909 el alcalde del pueblo fue un Juan Zabarte, que firmaba de su mano, y en 1915 un Juan Zabarte García, quizá el mismo, compró allí dos casas. Ninguno tiene parentesco probado con la familia de Las Pedroñeras."
     },
     {
      "k": "h",
@@ -2425,15 +2429,15 @@
     },
     {
      "k": "p",
-     "x": "Los papeles que pueden decidirlo existen, o existieron. En el Archivo Diocesano de Cuenca pueden estar el expediente que se abrió cuando Rodrigo se ordenó, con su genealogía, y el de la capellanía de Francisco Cantero, que solía nombrar a los parientes con derecho a ella. Y el libro de bautismos de Cañada Juncosa de 1715 a 1750, donde estarían los de Rodrigo, Antonio y Lucía y los de cualquier otro hijo de la casa, existía todavía en 1827, cuando un escribano de Alarcón lo tuvo en las manos. Su último bautizo es el de un niño cuya madre se llamaba Lucía Cantero: también había Cantero en la aldea. Si el libro se conserva, puede decir quiénes fueron los abuelos de aquellos niños. Y en los libros de Belmonte quedan dos partidas que pueden decidirlo antes: el bautizo de Francisco, con el nombre de su padre, y la boda de este con su mujer, una Parrilla, que diría de qué pueblo era él. Hasta entonces, lo de Francisco es una posibilidad con buenos motivos, no un parentesco."
+     "x": "Los papeles que pueden decidirlo existen, o existieron. En el Archivo Diocesano de Cuenca pueden estar el expediente que se abrió cuando Rodrigo se ordenó, con su genealogía, y el de la capellanía de Francisco Cantero, que solía nombrar a los parientes con derecho a ella. Y el libro de bautismos de Cañada Juncosa de 1715 a 1750, donde estarían los de Rodrigo, Antonio y Lucía y los de cualquier otro hijo de la casa, existía todavía en 1827, cuando un escribano de Alarcón lo tuvo en las manos. Su último bautizo es el de un niño cuya madre se llamaba Lucía Cantero: también había Cantero en la aldea. Si el libro se conserva, puede decir quiénes fueron los abuelos de aquellos niños. Los libros de Belmonte ya han dado el bautizo de Francisco, de 1728, y la boda de sus padres, de 1727, que no dice de qué pueblo venía la familia. Queda el entierro de Cristóbal Zavarte, el abuelo, que podría decirlo. Hasta entonces, lo de Francisco es una posibilidad con buenos motivos, no un parentesco."
     },
     {
      "k": "pull",
      "x": "Un Cantero a cada lado no hace un parentesco, pero dice dónde hay que buscarlo."
     }
    ],
-   "huella": "3bcab0e5db93d3c1f5d412f4d472d5df27ea177ec1ddd898b64a69ca02534c11",
-   "chars": 10776
+   "huella": "a2425e072f74d3865e4481b6f34b091cee24409c6b95c027c54b56a5fd57f698",
+   "chars": 11230
   },
   {
    "clave": "cap:camino",
@@ -3526,7 +3530,7 @@
     },
     {
      "k": "p",
-     "x": "Allí vivían, a comienzos del siglo dieciocho, Antonio Zabarte y Ana Villalba, «naturales ambos, y vecinos» del lugar, nacidos hacia 1700. Se les conoce porque los nombran como abuelos un bautizo de Cartagena de 1767 y una escritura de Madrid de 1802. Tenían casa en la aldea y tierras en los términos de alrededor, algunas aportadas por Ana, cuya familia era también del pueblo. De sus hijos se conocen tres, Rodrigo, Antonio y Lucía. Todavía a mediados del siglo diecinueve había Zabarte naturales de la aldea."
+     "x": "Allí vivían, a comienzos del siglo dieciocho, Antonio Zabarte y Ana Villalba, «naturales ambos, y vecinos» del lugar, nacidos hacia 1700. Se les conoce porque los nombran como abuelos un bautizo de Cartagena de 1767 y una escritura de Madrid de 1802. Tenían casa en la aldea y tierras en los términos de alrededor, algunas aportadas por Ana, cuya familia era también del pueblo. De sus hijos se conocen tres, Rodrigo, Antonio y Lucía."
     },
     {
      "k": "h",
@@ -3622,6 +3626,26 @@
     },
     {
      "k": "h",
+     "x": "Los Zabarte que siguieron en Cañada Juncosa"
+    },
+    {
+     "k": "p",
+     "x": "En la aldea, mientras tanto, el apellido siguió. En 1857 eran naturales de Cañada Juncosa una Gregoria Zabarte y sus padres, León Zabarte y Ana Lozoya, abuelos de un niño bautizado aquel año en Fuensanta."
+    },
+    {
+     "k": "p",
+     "x": "Entre 1879 y 1880 los vecinos tuvieron que declarar lo que poseían. Juan Zabarte Lozoya declaró dieciséis tierras, una casa de dos pisos en la calle del Agua y la tercera parte de otra en la del Príncipe; otro vecino firmó por él. Por los apellidos, lo más probable es que fuera hijo de León y de Ana, y hermano de Gregoria. Declararon también dos hombres con los mismos apellidos en el orden contrario, Juan de Mata y Pablo Lozoya Zabarte, seguramente hermanos, hijos de una Zabarte. Pablo tenía una de sus tierras en un sitio llamado la Cueva Zabarte: el apellido se había quedado hasta en el campo."
+    },
+    {
+     "k": "p",
+     "x": "En 1908 y en 1909 el alcalde del pueblo se llamaba Juan Zabarte, y firmaba de su mano los papeles del ayuntamiento. Es probable que fuera el Juan Zabarte García que en el otoño de 1915 compró dos casas, una en la calle de las Viñas, pegada a la que ya tenía, y otra en la del Desengaño. En 1941 seguía habiendo allí un vecino con ese apellido, heredado de su madre."
+    },
+    {
+     "k": "p",
+     "x": "Ninguno de ellos tiene parentesco probado con la familia de Las Pedroñeras, y por eso no están en su árbol. Pero el apellido, que se creía seguido en la aldea hasta mediados del siglo diecinueve, llega así hasta el veinte, con casas, tierras y un alcalde."
+    },
+    {
+     "k": "h",
      "x": "Un Cantero a cada lado"
     },
     {
@@ -3638,15 +3662,15 @@
     },
     {
      "k": "p",
-     "x": "Los papeles que pueden decidirlo existen, o existieron. En el Archivo Diocesano de Cuenca pueden estar el expediente que se abrió cuando Rodrigo se ordenó, con su genealogía, y el de la capellanía de Francisco Cantero, que solía nombrar a los parientes con derecho a ella. El libro de bautismos de Cañada Juncosa de 1715 a 1750, donde estarían los bautizos de los hijos de la casa, existía todavía en 1827, cuando el cura de la aldea se lo enseñó a un escribano de Alarcón. Su último bautizo es el de un niño cuya madre se llamaba Lucía Cantero: también había Cantero en la aldea. En cambio, las declaraciones casa por casa que mandó hacer en 1749 el marqués de la Ensenada, con las tierras de cada vecino, se perdieron casi todas en la provincia de Cuenca. Y en los libros de Belmonte quedan dos partidas que pueden decidirlo antes: el bautizo de Francisco, con el nombre de su padre, y la boda de este, que diría de qué pueblo era. Hasta que aparezca alguno de esos papeles, lo de Francisco es una posibilidad con buenos motivos, no un parentesco."
+     "x": "Los papeles que pueden decidirlo existen, o existieron. En el Archivo Diocesano de Cuenca pueden estar el expediente que se abrió cuando Rodrigo se ordenó, con su genealogía, y el de la capellanía de Francisco Cantero, que solía nombrar a los parientes con derecho a ella. El libro de bautismos de Cañada Juncosa de 1715 a 1750, donde estarían los bautizos de los hijos de la casa, existía todavía en 1827, cuando el cura de la aldea se lo enseñó a un escribano de Alarcón. Su último bautizo es el de un niño cuya madre se llamaba Lucía Cantero: también había Cantero en la aldea. En cambio, las declaraciones casa por casa que mandó hacer en 1749 el marqués de la Ensenada, con las tierras de cada vecino, se perdieron casi todas en la provincia de Cuenca. Los libros de Belmonte ya han dado el bautizo de Francisco, de 1728, y la boda de sus padres, de 1727, que no dice de qué pueblo venía la familia. Queda el entierro de Cristóbal Zavarte, el abuelo, que podría decirlo. Hasta que aparezca alguno de esos papeles, lo de Francisco es una posibilidad con buenos motivos, no un parentesco."
     },
     {
      "k": "p",
      "x": "Rodrigo firmó su «Zabarte y Cantero» en 1797. Pocos meses después, en enero de 1798, a treinta y ocho kilómetros de su aldea, un cura de Las Pedroñeras escribió en el libro de matrimonios un apellido casi igual al suyo, con una letra más. Antes de entrar en aquella iglesia conviene mirar el camino entero, y el trozo que todavía no se puede andar."
     }
    ],
-   "huella": "44e2f1fcab1e002b02936c1170c947723b7b382902d554c794405ac49098b2e4",
-   "chars": 12488
+   "huella": "0a9bfffe1faf533487e79ae3fcbc16fe6b7b3f1816e0471529b6ff07febd780a",
+   "chars": 13921
   },
   {
    "clave": "lib:puente",
@@ -5806,6 +5830,22 @@
     },
     {
      "k": "h",
+     "x": "Un alcalde Zabarte en Cañada Juncosa"
+    },
+    {
+     "k": "p",
+     "x": "De los Zabarte de Cañada Juncosa, la aldea del cura Rodrigo y del médico José Clemente, se perdía el rastro en 1857. Siguieron allí. En 1879 y 1880 Juan Zabarte Lozoya declaró dieciséis tierras, una casa de dos pisos en la calle del Agua y la tercera parte de otra, y en el campo había un sitio que se llamaba la Cueva Zabarte."
+    },
+    {
+     "k": "p",
+     "x": "En 1908 y en 1909 el alcalde del pueblo fue un Juan Zabarte. Probablemente es el Juan Zabarte García que en 1915 compró dos casas, una de ellas pegada a la suya."
+    },
+    {
+     "k": "p",
+     "x": "Ningún papel une todavía a esta familia con la de Las Pedroñeras. Lo que se sabe ahora es que no se extinguió: el apellido estuvo en la aldea dos siglos, y sus papeles llegan casi hasta hoy."
+    },
+    {
+     "k": "h",
      "x": "Un nieto en la Valldigna"
     },
     {
@@ -6117,8 +6157,8 @@
      "x": "Lo que falta está a la vista, y casi todo en el Registro Civil del pueblo: las bodas de los hermanos de Francisco, la de Venus con Encarnación y la de Julián, que pondrá fecha a las dos bodas de primos y dirá el nombre completo de su mujer; los nacimientos de las hijas, el de Camila, entre 1892 y 1893, y el de Encarnación; la muerte de María Galindo Fides, la del Julián de 1974, que nombrará a sus padres, el acta completa de Isidora y la de Eugenia, que dirá de qué murió. En Belmonte espera el entierro de Cristóbal Zavarte, el bisabuelo de Pedro, que puede decir de dónde llegó la familia; en Cuenca, el testamento de María Mateo y la dispensa que esperaban Antonio y María Javiera. En el archivo municipal espera el acuerdo de 1900 que cambió el nombre de la calle, y en Cuenca, los testamentos de los abuelos. La prueba de ADN de un varón que lleve el apellido por su padre diría, además, de dónde vino el primero. Cuando lleguen, este capítulo se escribirá de nuevo, y lo que traigan pasará a los capítulos donde cae."
     }
    ],
-   "huella": "2612a4da4cb2cbc6f2a258ddc54949012eb75e490fe06ce93b153d211de87419",
-   "chars": 27999
+   "huella": "b0f59627643149394bcbf3efb009067a2091f4caa9425ea6ded05893e23b0417",
+   "chars": 28713
   },
   {
    "clave": "lib:epilogo",
